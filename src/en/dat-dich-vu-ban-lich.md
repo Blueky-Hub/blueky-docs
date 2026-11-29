@@ -1,0 +1,3 @@
+---
+title: Tables and appointments
+---

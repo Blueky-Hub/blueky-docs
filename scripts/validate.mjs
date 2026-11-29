@@ -103,7 +103,7 @@ for (const l of langs) {
     const fm = /^---\r?\n([\s\S]*?)\r?\n---/.exec(text);
     if (!fm) { err(`src/${l}/${f}: missing frontmatter (--- title: … ---)`); continue; }
     if (!/^title\s*:\s*\S/m.test(fm[1])) err(`src/${l}/${f}: frontmatter needs a title`);
-    if (/^# /m.test(text.slice(fm[0].length))) warns.push(`src/${l}/${f}: starts with an H1 (the title is the H1; start at ##)`);
+    if (/^# /m.test(text.slice(fm[0].length).replace(/```[\s\S]*?```/g, ""))) warns.push(`src/${l}/${f}: starts with an H1 (the title is the H1; start at ##)`);
     for (const m of text.matchAll(/\/assets\/([A-Za-z0-9][A-Za-z0-9._-]*)/g)) {
       if (!existsSync(join(root, 'assets', m[1]))) err(`src/${l}/${f}: /assets/${m[1]} does not exist`);
     }

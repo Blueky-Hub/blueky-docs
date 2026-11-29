@@ -1,26 +1,47 @@
 ---
-title: Giới thiệu về tài liệu này
-description: Hướng dẫn ngắn về việc sản phẩm làm được gì, dành cho ai và nên đọc gì tiếp theo để bắt đầu trong vài phút.
-icon: book
+title: Giới thiệu Blueky plugin và các addon
+description: Blueky plugin là bộ plugin WordPress gồm một plugin chính và bảy addon. Xem nó làm được gì, dành cho ai và nên đọc gì tiếp theo.
 ---
 
-## Bạn sẽ làm được gì
+Blueky plugin là bộ plugin WordPress giúp bạn quản lý site ở một chỗ: thương hiệu, nội dung, thư viện ảnh, giao diện và kết nối AI. Khi cần thêm tính năng như đa ngôn ngữ, bán hàng hay đặt tour, bạn bật thêm đúng addon cần dùng, không phải cài cả đống plugin rời.
 
-Tài liệu này đưa bạn từ con số không đến một bộ cài hoạt động. Bạn sẽ cài ứng dụng, mở lần đầu và biết các tính năng chính nằm ở đâu. Mỗi trang chỉ có một mục tiêu, một danh sách bước ngắn và cách kiểm tra đã làm đúng, nên bạn có thể dừng bất cứ lúc nào rồi quay lại mà không bị lạc.
+## Blueky plugin gồm những gì
 
-::: note Nội dung mẫu
-Đây là trang mẫu. Hãy chạy skill `blueky` để mô tả sản phẩm trong `brief.md`, rồi thay các trang này bằng trang thật với `blueky-write-docs`.
-:::
+Bộ này có hai lớp:
 
-![Màn hình chính của ứng dụng](/assets/man-hinh-chinh.png)
+- **Plugin chính** (cài đầu tiên): khung quản trị Blueky với thanh bên riêng, màn **Tổng quan**, **Hồ sơ thương hiệu**, **Cài đặt**, kho addon, cập nhật và **Mã bản quyền (License Key)**. Kèm các module có sẵn như **Phễu nội dung**, **Quy trình xuất bản**, **Thư viện**, **Nén hình ảnh**, **Kết nối site**, **Dọn WordPress**, **Blueky Labs** và các module chỉnh header, footer, màu, font cho giao diện Blocksy.
+- **Addon**: tính năng thêm, cài từ Kho addon khi bạn cần. Một mã bản quyền dùng cho plugin chính và mọi addon, nhưng mã phải có gồm addon đó thì mới cài được.
+
+| Addon | Làm được gì | Cần có sẵn |
+|---|---|---|
+| Blueky Languages | Chạy site nhiều ngôn ngữ không cần WPML hay Polylang: bản dịch cho trang, **Phễu nội dung** và Booking, địa chỉ `/en/`, hreflang, nút chuyển ngôn ngữ | |
+| Blueky Docs | Trang tài liệu có mục lục và tìm kiếm | |
+| Blueky Lite | Nhận thanh toán chuyển khoản QR, tự xác nhận khi tiền về | Chỉ cho site không có WooCommerce |
+| Blueky Support | Cổng phiếu hỗ trợ để khách mở và theo dõi yêu cầu | WooCommerce, FluentCommunity hoặc Blueky Lite (một trong ba) |
+| Blueky Community | Thêm cho cổng cộng đồng: khối trải nghiệm, điểm và cấp độ, hành trình thành viên, thẻ thành viên, gói trả phí | FluentCommunity |
+| Blueky Booking | Đặt tour, đặt bàn nhà hàng, đặt lịch tư vấn online | WooCommerce |
+| Blueky SSO | Dùng tài khoản WordPress của site để đăng nhập vào các app riêng, kèm vai trò | |
 
 ## Dành cho ai
 
-Tài liệu viết cho người chưa từng dùng sản phẩm. Nếu đã quen, bạn có thể nhảy thẳng tới trang cài đặt cho hệ điều hành của mình và bỏ qua phần còn lại.
+- **Chủ site và người quản trị WordPress**: bạn dùng WordPress cơ bản, không viết code, và muốn biết mỗi màn hình để làm gì.
+- **Người làm web cho khách**: bạn cần cài, kết nối và cấu hình nhanh, và cần hiểu giới hạn của từng phần.
 
-## Bước tiếp theo
+Nếu bạn chỉ cần một blog đơn giản mà không có kế hoạch bán hàng, đa ngôn ngữ hay cộng đồng, plugin chính đã đủ dùng; các addon chỉ cần khi bạn có nhu cầu tương ứng.
+
+## Đọc gì tiếp theo
+
+Cài và nhập mã bản quyền trước, sau đó làm quen với giao diện quản trị, rồi mới đến addon bạn cần.
 
 ::: cards 2
-- [Cài trên Windows](cai-dat-windows) {cpu} — Tải về và chạy bộ cài
-- [Cài trên macOS](cai-dat-mac) {package} — Kéo ứng dụng vào Applications
+- [](cai-dat) {download} — Cài plugin, nhập mã bản quyền, bật addon, kết nối AI.
+- [](lam-quen-blueky-tong-quan) {layout-dashboard} — Thanh bên, màn Tổng quan, Hướng dẫn nhanh và Hỗ trợ Blueky.
+- [](da-ngon-ngu-tong-quan) {languages} — Site nhiều ngôn ngữ.
+- [](trang-tai-lieu-tong-quan) {book-open} — Trang tài liệu có tìm kiếm.
+- [](ban-hang-tong-quan) {banknote} — Thanh toán chuyển khoản QR.
+- [](ho-tro-khach-hang-tong-quan) {headset} — Phiếu hỗ trợ và cổng khách.
+- [](cong-dong-tong-quan) {handshake} — Mở rộng cổng cộng đồng.
+- [](dat-dich-vu-tong-quan) {calendar-days} — Đặt tour, bàn, lịch hẹn.
+- [](dang-nhap-sso-tong-quan) {log-in} — Một tài khoản cho nhiều app.
+- [](noi-dung-tong-quan) {file-text} — Cây trang, menu, phễu nội dung và xuất bản.
 :::

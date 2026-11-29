@@ -183,6 +183,6 @@ Summarise this page in three bullets.
 
 ## Icon names (frontmatter `icon:` and card `{icon}`)
 
-book-open book notebook-text newspaper file-text file folder layers layout-dashboard list list-checks clipboard-list rocket compass map map-pin mountain tent footprints plane bus bed utensils ticket receipt credit-card wallet shopping-cart tag gift calendar clock sun cloud-rain leaf camera image video mail message-circle phone globe languages link download upload cloud server database code terminal cpu bot sparkles zap lightbulb circle-help info triangle-alert circle-check shield lock key-round user users settings wrench plug puzzle package git-branch chart-column trending-up palette pencil share-2 filter star heart bookmark flag bell trophy graduation-cap house search
+book-open book notebook-text newspaper file-text file folder layers layout-dashboard list list-checks clipboard-list rocket compass map map-pin mountain tent footprints plane bus bed utensils ticket receipt credit-card wallet shopping-cart tag gift calendar clock sun cloud-rain leaf camera image video mail message-circle phone globe languages link download upload cloud server database code terminal cpu bot sparkles zap lightbulb circle-help info triangle-alert circle-check shield lock key-round user users settings wrench plug puzzle package git-branch chart-column trending-up palette pencil share-2 filter star heart bookmark flag bell trophy graduation-cap house search calendar-days banknote headset handshake log-in
 
 Use only these names (Lucide icons); an unknown name shows no icon.

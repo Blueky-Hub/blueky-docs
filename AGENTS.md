@@ -60,3 +60,6 @@ Get the installer from the [downloads page](downloads).
 Double-click the file and follow the prompts.
 :::
 ```
+
+## Blueky
+Trước khi viết bài cho Blueky đọc `.agent/skills/blueky-write-docs/references/blueky-docs-structure.md` (cây sidebar, icon addon, quy tắc khoá và slug).

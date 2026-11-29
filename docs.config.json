@@ -1,14 +1,374 @@
 {
-  "languages": ["vi", "en"],
+  "languages": [
+    "vi",
+    "en"
+  ],
   "default": "vi",
   "conflict": "repo",
   "sets": [
     {
-      "slug": "bat-dau",
-      "title": { "vi": "Bắt đầu", "en": "Get started" },
+      "slug": "blueky",
+      "title": {
+        "vi": "Blueky",
+        "en": "Blueky"
+      },
       "pages": [
         "gioi-thieu",
-        { "page": "cai-dat", "pages": ["cai-dat-windows", "cai-dat-mac"] }
+        "cai-dat",
+        {
+          "page": "lam-quen-blueky",
+          "pages": [
+            "lam-quen-blueky-tong-quan",
+            "lam-quen-blueky-man-tong-quan",
+            "lam-quen-blueky-thanh-ben",
+            "lam-quen-blueky-thanh-tren",
+            "lam-quen-blueky-huong-dan-nhanh",
+            "lam-quen-blueky-trang-cai-dat",
+            "lam-quen-blueky-ho-so-cua-ban",
+            "lam-quen-blueky-thanh-vien",
+            "lam-quen-blueky-ho-tro"
+          ]
+        },
+        {
+          "page": "thuong-hieu",
+          "pages": [
+            "thuong-hieu-tong-quan",
+            "thuong-hieu-ban-la-ai",
+            "thuong-hieu-nguoi-tao-site",
+            "thuong-hieu-ban-gi-cho-ai",
+            "thuong-hieu-thiet-ke",
+            "thuong-hieu-website-lien-he",
+            "thuong-hieu-dien-nhanh-ai",
+            "thuong-hieu-mau-nhap-xuat",
+            "thuong-hieu-theo-ngon-ngu",
+            "thuong-hieu-giong-van",
+            "thuong-hieu-mcp",
+            "thuong-hieu-tien-do-huong-dan"
+          ]
+        },
+        {
+          "page": "noi-dung",
+          "pages": [
+            "noi-dung-tong-quan",
+            {
+              "page": "noi-dung-cay",
+              "pages": [
+                "noi-dung-trang",
+                "noi-dung-sap-xep",
+                "noi-dung-sua-nhanh",
+                "noi-dung-markdown",
+                "noi-dung-bang"
+              ]
+            },
+            {
+              "page": "noi-dung-phieu",
+              "pages": [
+                "noi-dung-phieu-bai",
+                "noi-dung-phieu-so-do",
+                "noi-dung-xuat-ban",
+                "noi-dung-bai-seo"
+              ]
+            },
+            "noi-dung-menu",
+            "noi-dung-menu-muc",
+            "noi-dung-khoi"
+          ]
+        },
+        {
+          "page": "thu-vien-hinh-anh",
+          "pages": [
+            "thu-vien-hinh-anh-tong-quan",
+            "thu-vien-hinh-anh-anh",
+            "thu-vien-hinh-anh-chi-tiet-anh",
+            "thu-vien-hinh-anh-don-anh",
+            "thu-vien-hinh-anh-video",
+            "thu-vien-hinh-anh-ket-noi-mang",
+            "thu-vien-hinh-anh-nen-anh",
+            "thu-vien-hinh-anh-album"
+          ]
+        },
+        {
+          "page": "giao-dien-blocksy",
+          "pages": [
+            "giao-dien-blocksy-tong-quan",
+            "giao-dien-blocksy-dong-bo-mau",
+            "giao-dien-blocksy-header",
+            "giao-dien-blocksy-footer",
+            "giao-dien-blocksy-tuy-chon",
+            "giao-dien-blocksy-tuy-chinh",
+            "giao-dien-blocksy-sao-luu"
+          ]
+        },
+        {
+          "page": "cong-cu-trang-web",
+          "pages": [
+            "cong-cu-trang-web-tong-quan",
+            {
+              "page": "cong-cu-trang-web-don-wordpress",
+              "pages": [
+                "cong-cu-trang-web-don-wordpress-tong-quan",
+                "cong-cu-trang-web-an-toan-quan-tri",
+                "cong-cu-trang-web-thuong-hieu-quan-tri",
+                "cong-cu-trang-web-cong-cu-noi-dung",
+                "cong-cu-trang-web-xuat-ban",
+                "cong-cu-trang-web-link-ra-ngoai"
+              ]
+            },
+            "cong-cu-trang-web-xem-nhu",
+            "cong-cu-trang-web-thanh-blueky",
+            "cong-cu-trang-web-bao-ve-superadmin",
+            "cong-cu-trang-web-chay-ngam"
+          ]
+        },
+        {
+          "page": "blueky-labs",
+          "pages": [
+            "blueky-labs-tong-quan",
+            "blueky-labs-thu-nghiem-moi",
+            "blueky-labs-danh-sach",
+            "blueky-labs-chi-tiet",
+            "blueky-labs-do-ket-qua",
+            "blueky-labs-gop-vao-addon",
+            "blueky-labs-yeu-cau",
+            "blueky-labs-bao-cao",
+            "blueky-labs-claude"
+          ]
+        },
+        {
+          "page": "cai-dat-he-thong",
+          "pages": [
+            "cai-dat-he-thong-tong-quan",
+            {
+              "page": "cai-dat-he-thong-ban-quyen",
+              "pages": [
+                "cai-dat-he-thong-ma-ban-quyen",
+                "cai-dat-he-thong-addon",
+                "cai-dat-he-thong-cap-nhat",
+                "cai-dat-he-thong-thay-doi"
+              ]
+            },
+            {
+              "page": "cai-dat-he-thong-ket-noi",
+              "pages": [
+                "cai-dat-he-thong-ket-noi-mcp",
+                "cai-dat-he-thong-cai-dat-ai",
+                "cai-dat-he-thong-ket-noi-site"
+              ]
+            },
+            {
+              "page": "cai-dat-he-thong-trang-web",
+              "pages": [
+                "cai-dat-he-thong-thong-tin-trang-web",
+                "cai-dat-he-thong-duong-dan",
+                "cai-dat-he-thong-thiet-yeu-truoc-seo"
+              ]
+            },
+            "cai-dat-he-thong-cong-cu"
+          ]
+        },
+        {
+          "page": "da-ngon-ngu",
+          "pages": [
+            "da-ngon-ngu-tong-quan",
+            "da-ngon-ngu-bat-dau",
+            "da-ngon-ngu-ngon-ngu",
+            "da-ngon-ngu-noi-dung",
+            "da-ngon-ngu-ban-dich",
+            "da-ngon-ngu-dich-ai",
+            "da-ngon-ngu-nut-chuyen",
+            "da-ngon-ngu-menu",
+            "da-ngon-ngu-dia-chi-seo",
+            {
+              "page": "da-ngon-ngu-nang-cao",
+              "pages": [
+                "da-ngon-ngu-field-acf",
+                "da-ngon-ngu-ten-site-seo",
+                "da-ngon-ngu-chuyen-tu-wpml"
+              ]
+            }
+          ]
+        },
+        {
+          "page": "trang-tai-lieu",
+          "pages": [
+            "trang-tai-lieu-tong-quan",
+            "trang-tai-lieu-cau-truc",
+            "trang-tai-lieu-soan-bai",
+            "trang-tai-lieu-khoi-markdown",
+            "trang-tai-lieu-giao-dien",
+            "trang-tai-lieu-da-ngon-ngu",
+            "trang-tai-lieu-doc-tren-web",
+            {
+              "page": "trang-tai-lieu-github",
+              "pages": [
+                "trang-tai-lieu-github-cai-dat",
+                "trang-tai-lieu-github-xung-dot"
+              ]
+            },
+            {
+              "page": "trang-tai-lieu-ai",
+              "pages": [
+                "trang-tai-lieu-seo-llms",
+                "trang-tai-lieu-mcp"
+              ]
+            }
+          ]
+        },
+        {
+          "page": "ban-hang",
+          "pages": [
+            "ban-hang-tong-quan",
+            {
+              "page": "ban-hang-nhom-thu-tien",
+              "pages": [
+                "ban-hang-thanh-toan",
+                "ban-hang-tao-yeu-cau",
+                "ban-hang-giao-dich",
+                "ban-hang-khach-nhan-gi"
+              ]
+            },
+            {
+              "page": "ban-hang-nhom-san-pham",
+              "pages": [
+                "ban-hang-san-pham",
+                "ban-hang-thue-bao",
+                "ban-hang-khach-hang"
+              ]
+            },
+            {
+              "page": "ban-hang-nhom-cai-dat",
+              "pages": [
+                "ban-hang-ket-noi-sepay",
+                "ban-hang-cai-dat",
+                "ban-hang-ai-funnelkit"
+              ]
+            }
+          ]
+        },
+        {
+          "page": "ho-tro-khach-hang",
+          "pages": [
+            "ho-tro-khach-hang-tong-quan",
+            "ho-tro-khach-hang-xu-ly-phieu",
+            "ho-tro-khach-hang-trang-thai-uu-tien",
+            "ho-tro-khach-hang-phong-ban-nhan-vien",
+            "ho-tro-khach-hang-quy-tac-phieu",
+            "ho-tro-khach-hang-cong-ho-tro",
+            "ho-tro-khach-hang-khach-gui-yeu-cau",
+            "ho-tro-khach-hang-email-thong-bao",
+            "ho-tro-khach-hang-ai-mcp",
+            {
+              "page": "ho-tro-khach-hang-live-chat",
+              "pages": [
+                "ho-tro-khach-hang-live-chat-tong-quan",
+                "ho-tro-khach-hang-live-chat-kenh",
+                "ho-tro-khach-hang-live-chat-nut",
+                "ho-tro-khach-hang-live-chat-khung-chat",
+                "ho-tro-khach-hang-live-chat-tro-ly-ai",
+                "ho-tro-khach-hang-live-chat-tin-nhan",
+                "ho-tro-khach-hang-live-chat-loi-moi",
+                "ho-tro-khach-hang-live-chat-hien-thi",
+                "ho-tro-khach-hang-live-chat-so-lieu",
+                "ho-tro-khach-hang-live-chat-ngon-ngu"
+              ]
+            }
+          ]
+        },
+        {
+          "page": "cong-dong",
+          "pages": [
+            "cong-dong-tong-quan",
+            "cong-dong-bat-dau",
+            {
+              "page": "cong-dong-giao-dien",
+              "pages": [
+                "cong-dong-trai-nghiem",
+                "cong-dong-bang-tin",
+                "cong-dong-soan-bai",
+                "cong-dong-hoc-su-kien",
+                "cong-dong-dien-thoai",
+                "cong-dong-toc-do",
+                "cong-dong-so-lieu",
+                "cong-dong-cho-gop-y"
+              ]
+            },
+            {
+              "page": "cong-dong-diem-cap",
+              "pages": [
+                "cong-dong-cap-do",
+                "cong-dong-chao-mung",
+                "cong-dong-lo-trinh",
+                "cong-dong-nguoi-la",
+                "cong-dong-hanh-trinh"
+              ]
+            },
+            {
+              "page": "cong-dong-ban-khoa",
+              "pages": [
+                "cong-dong-khoa-tra-phi",
+                "cong-dong-the-thanh-vien",
+                "cong-dong-goi-thue-bao"
+              ]
+            },
+            "cong-dong-xem-nhu",
+            "cong-dong-shortcode"
+          ]
+        },
+        {
+          "page": "dat-dich-vu",
+          "pages": [
+            "dat-dich-vu-tong-quan",
+            "dat-dich-vu-loai-dat-cho",
+            {
+              "page": "dat-dich-vu-tour",
+              "pages": [
+                "dat-dich-vu-tour-bai-tour",
+                "dat-dich-vu-tour-gia",
+                "dat-dich-vu-tour-thanh-toan-them",
+                "dat-dich-vu-tour-truong-nhap",
+                "dat-dich-vu-tour-form",
+                "dat-dich-vu-tour-lich"
+              ]
+            },
+            {
+              "page": "dat-dich-vu-ban-lich",
+              "pages": [
+                "dat-dich-vu-nha-hang",
+                "dat-dich-vu-tu-van",
+                "dat-dich-vu-form-ban-lich",
+                "dat-dich-vu-don-ban-lich",
+                "dat-dich-vu-goi-mon",
+                "dat-dich-vu-don-goi-mon"
+              ]
+            },
+            {
+              "page": "dat-dich-vu-bao-gia",
+              "pages": [
+                "dat-dich-vu-bao-gia-danh-sach",
+                "dat-dich-vu-bao-gia-soan",
+                "dat-dich-vu-bao-gia-trang-khach",
+                "dat-dich-vu-bao-gia-cai-dat"
+              ]
+            },
+            "dat-dich-vu-thanh-toan",
+            "dat-dich-vu-email",
+            "dat-dich-vu-mcp",
+            "dat-dich-vu-su-co"
+          ]
+        },
+        {
+          "page": "dang-nhap-sso",
+          "pages": [
+            "dang-nhap-sso-tong-quan",
+            "dang-nhap-sso-bat-dau",
+            "dang-nhap-sso-ung-dung",
+            "dang-nhap-sso-thiet-lap",
+            "dang-nhap-sso-ket-noi",
+            "dang-nhap-sso-du-lieu-app",
+            "dang-nhap-sso-webhook",
+            "dang-nhap-sso-su-co"
+          ]
+        }
       ]
     }
   ]
