@@ -48,4 +48,4 @@ Với site có nhiều ảnh và không bật thùng rác, hãy sao lưu trướ
 
 ## Bước tiếp theo
 
-Để ngăn ảnh nặng tích tụ từ đầu, bật [Nén hình ảnh](thu-vien-hinh-anh-nen-anh). Quay lại [Thư viện ảnh](thu-vien-hinh-anh-anh) để xem lưới ảnh còn lại.
+Để ngăn ảnh nặng tích tụ từ đầu, bật [Nén ảnh](thu-vien-hinh-anh-nen-anh). Quay lại [Thư viện ảnh](thu-vien-hinh-anh-anh) để xem lưới ảnh còn lại.

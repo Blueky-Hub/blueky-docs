@@ -54,4 +54,4 @@ Nếu bạn viết bài Docs bằng Markdown, khối này viết là `::: album`
 
 ## Bước tiếp theo
 
-Chuẩn bị video trước ở [Thư viện video](thu-vien-hinh-anh-video), và giữ ảnh nhẹ bằng [Nén hình ảnh](thu-vien-hinh-anh-nen-anh).
+Chuẩn bị video trước ở [Thư viện video](thu-vien-hinh-anh-video), và giữ ảnh nhẹ bằng [Nén ảnh](thu-vien-hinh-anh-nen-anh).

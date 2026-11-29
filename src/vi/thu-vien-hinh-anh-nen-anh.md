@@ -1,10 +1,10 @@
 ---
 title: Tối ưu hoá và tải lên hình ảnh
 slug: optimize-and-upload-images
-description: Tải ảnh lên đúng cách, bật Nén hình ảnh để ảnh JPG, PNG tự chuyển sang WebP nhẹ hơn, chọn mức chất lượng và hiểu ảnh nào được giữ nguyên.
+description: Tải ảnh lên đúng cách, bật Nén ảnh để ảnh JPG, PNG tự chuyển sang WebP nhẹ hơn, chọn mức chất lượng và hiểu ảnh nào được giữ nguyên.
 ---
 
-Ảnh nặng làm cả site chậm. Blueky giải quyết ở hai chỗ: lúc bạn tải ảnh lên, module **Nén hình ảnh** tự chuyển JPG và PNG sang WebP; lúc trang hiển thị, ảnh chèn bằng đường dẫn vẫn nhận kích thước và tải lười đúng cách. Trang này nói cách dùng cả hai và vài thói quen tải ảnh nên có.
+Ảnh nặng làm cả site chậm. Blueky giải quyết ở hai chỗ: lúc bạn tải ảnh lên, module **Nén ảnh** tự chuyển JPG và PNG sang WebP; lúc trang hiển thị, ảnh chèn bằng đường dẫn vẫn nhận kích thước và tải lười đúng cách. Trang này nói cách dùng cả hai và vài thói quen tải ảnh nên có.
 
 ## Tải ảnh lên đúng cách
 
@@ -20,12 +20,12 @@ Mở ảnh trong Thư viện và mô tả nó bằng một câu ngắn ở ô **
 :::
 
 ::: tip Giữ ảnh dưới 200 KB
-Ảnh lớn làm chậm cả site. Giảm kích thước trước khi tải, và để Nén hình ảnh lo phần còn lại. Ảnh JPG, PNG tự nén sang WebP khi tải lên nếu **Nén hình ảnh** đang bật.
+Ảnh lớn làm chậm cả site. Giảm kích thước trước khi tải, và để Nén ảnh lo phần còn lại. Ảnh JPG, PNG tự nén sang WebP khi tải lên nếu **Nén ảnh** đang bật.
 :::
 
-## Bật và chỉnh Nén hình ảnh
+## Bật và chỉnh Nén ảnh
 
-Mở **Cài đặt > Nén hình ảnh** (chỉ quản trị viên).
+Mở **Cài đặt > Nén ảnh** (chỉ quản trị viên).
 
 ::: steps
 @step Bật tự nén

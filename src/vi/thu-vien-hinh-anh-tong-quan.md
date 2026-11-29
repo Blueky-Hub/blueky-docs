@@ -14,7 +14,7 @@ Nhóm này gom mọi việc liên quan đến ảnh và video trên site: một 
 | **Dọn ảnh không dùng** | Nút trên thanh của tab Ảnh | Quét ảnh không còn nơi nào dùng rồi xoá hoặc chuyển vào thùng rác |
 | **Thư viện** tab **Video** | Cùng màn Thư viện | Gom video YouTube, TikTok, Reel Facebook và Instagram; theo dõi kênh |
 | Kết nối tài khoản | Hộp **Thêm video** | Cho site đọc video của chính bạn trên TikTok, Facebook, Instagram |
-| **Nén hình ảnh** | Cài đặt > **Nén hình ảnh** | Ảnh JPG, PNG tải lên tự chuyển sang WebP |
+| **Nén ảnh** | Cài đặt > **Nén ảnh** | Ảnh JPG, PNG tải lên tự chuyển sang WebP |
 | Ảnh trong nội dung | Chạy ngầm, không có màn hình | Ảnh chèn bằng đường dẫn vẫn được tối ưu khi hiển thị |
 | Khối **Album ảnh và video** | Trình soạn khối, nhóm Blueky | Một khung lớn và hàng ảnh nhỏ để chọn |
 
@@ -23,7 +23,7 @@ Bạn cần quyền tải tệp lên (`upload_files`, có sẵn từ vai trò t�
 ## Bắt đầu từ đâu
 
 - Mới có site và cần đưa ảnh lên: mở [Thư viện ảnh](thu-vien-hinh-anh-anh), kéo ảnh vào, rồi điền mô tả ở [Chi tiết ảnh](thu-vien-hinh-anh-chi-tiet-anh).
-- Site chậm vì ảnh nặng: bật và chỉnh [Nén hình ảnh](thu-vien-hinh-anh-nen-anh).
+- Site chậm vì ảnh nặng: bật và chỉnh [Nén ảnh](thu-vien-hinh-anh-nen-anh).
 - Thư viện đã đầy ảnh cũ: dùng [Dọn ảnh không dùng](thu-vien-hinh-anh-don-anh).
 - Muốn có một kho video: xem [Thư viện video](thu-vien-hinh-anh-video).
 
@@ -33,8 +33,8 @@ Bạn cần quyền tải tệp lên (`upload_files`, có sẵn từ vai trò t�
 - [Dọn ảnh không dùng](thu-vien-hinh-anh-don-anh) {filter} — Quét và xoá ảnh thừa an toàn
 - [Thư viện video](thu-vien-hinh-anh-video) {video} — YouTube, TikTok, Reel, kênh và playlist
 - [Kết nối TikTok, Facebook, Instagram](thu-vien-hinh-anh-ket-noi-mang) {link} — Tự đồng bộ video của bạn
-- [Nén hình ảnh và tải ảnh lên](thu-vien-hinh-anh-nen-anh) {zap} — WebP, chất lượng, mẹo đặt tên
+- [Nén ảnh và tải ảnh lên](thu-vien-hinh-anh-nen-anh) {zap} — WebP, chất lượng, mẹo đặt tên
 - [Album ảnh và video](thu-vien-hinh-anh-album) {layers} — Khối album trong trang
 :::
 
-Khi ảnh và video đã sẵn sàng, đưa chúng vào trang bằng [Album ảnh và video](thu-vien-hinh-anh-album). Muốn bật hay tắt module Thư viện và Nén hình ảnh, xem [Cài đặt](cai-dat).
+Khi ảnh và video đã sẵn sàng, đưa chúng vào trang bằng [Album ảnh và video](thu-vien-hinh-anh-album). Muốn bật hay tắt module Thư viện và Nén ảnh, xem [Cài đặt](cai-dat).

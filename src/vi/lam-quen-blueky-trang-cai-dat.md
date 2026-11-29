@@ -42,7 +42,7 @@ Phần **Tất cả cài đặt** là các thẻ có biểu tượng và một d
 
 | Nhóm | Gồm |
 |---|---|
-| **Trang web** | **Hồ sơ thương hiệu** (khi đã đủ), **Thông tin trang web**, **Trang chủ & hiển thị**, **Cài đặt AI**, **Menu**, **Nén hình ảnh**, **Dọn WordPress**, **Kết nối site** |
+| **Trang web** | **Hồ sơ thương hiệu** (khi đã đủ), **Thông tin trang web**, **Trang chủ & hiển thị**, **Cài đặt AI**, **Menu**, **Nén ảnh**, **Dọn WordPress**, **Kết nối site** |
 | **SEO** | **Cài đặt SEO** |
 | **Addon & module** | Trang cài đặt của từng addon đã bật |
 | **Tài khoản & thành viên** | **Hồ sơ của bạn**, **Thành viên**, **Hỗ trợ Blueky** |
@@ -59,7 +59,7 @@ Khi bạn mở một trang cài đặt, bên trái có cột **Cài đặt** ("M
 - **Trang web**: các trang hay dùng của site, như **Menu** và trang ngôn ngữ của addon Blueky Languages khi site có.
 - **Tài khoản & thành viên**: **Hồ sơ của bạn** và **Thành viên**.
 - **Addon & module**: **Addon Blueky**, **Kết nối site**, **Cập nhật**, **Mã bản quyền**. Nhóm này thu gọn, tự mở khi bạn đang ở một trang trong nhóm hoặc khi có cập nhật hay thiếu mã.
-- **Thiết lập một lần**: **Hồ sơ thương hiệu**, **Thông tin trang web**, **Trang chủ & hiển thị**, **Cài đặt SEO**, **Nén hình ảnh**, **Cài đặt AI**, **Cấu trúc đường dẫn**. Cũng thu gọn.
+- **Thiết lập một lần**: **Hồ sơ thương hiệu**, **Thông tin trang web**, **Trang chủ & hiển thị**, **Cài đặt SEO**, **Nén ảnh**, **Cài đặt AI**, **Cấu trúc đường dẫn**. Cũng thu gọn.
 - Cuối cột, tách riêng: **Công cụ** (xuất và nhập cài đặt) và **Hỗ trợ Blueky**.
 
 Trang **Thay đổi** không có dòng trong cột này; mở nó bằng nút **Thay đổi** trên thanh trên.

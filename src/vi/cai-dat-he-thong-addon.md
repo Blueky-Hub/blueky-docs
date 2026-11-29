@@ -54,7 +54,7 @@ Các addon trong kho và điều kiện của chúng:
 
 Trang này có hai bảng. Bảng **Addon** gồm các cột **Addon**, **Phiên bản**, **Cài dạng** (**Plugin (cập nhật được)** hoặc **Nạp từ repo**) và **Trang**; cột **Trang** dẫn tới các màn hình của addon. Bảng **Module** (thu gọn, có số đếm) gồm **Module**, **Chức năng**, **Ability MCP** (các ability AI gọi được, xem [MCP](cai-dat-he-thong-ket-noi-mcp)) và **Trạng thái** (**Đang bật**, hoặc **Tắt (filter blueky_modules)** khi lập trình viên đã tắt).
 
-Module đi kèm Blueky: Phễu nội dung, Quy trình xuất bản, Thư viện, Nén hình ảnh, Ảnh trong nội dung, Dọn WordPress, Kết nối site, Blueky Labs và các module Blocksy. Riêng [Kết nối site](cai-dat-he-thong-ket-noi-site) có bài riêng.
+Module đi kèm Blueky: Phễu nội dung, Quy trình xuất bản, Thư viện, Nén ảnh, Ảnh trong nội dung, Dọn WordPress, Kết nối site, Blueky Labs và các module Blocksy. Riêng [Kết nối site](cai-dat-he-thong-ket-noi-site) có bài riêng.
 
 ## Gặp lỗi
 

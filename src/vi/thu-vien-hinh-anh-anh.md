@@ -42,7 +42,7 @@ Hộp xác nhận ghi rõ: xoá vĩnh viễn n tệp, không khôi phục đư�
 
 - Thư viện nhận tệp ảnh, video, âm thanh và PDF. Tệp không phải ảnh vẫn được tải lên nhưng không hiện trong lưới: thông báo sẽ nhắc xem ở màn Phương tiện của WordPress.
 - Tệp lớn hơn giới hạn của máy chủ bị từ chối với thông báo "quá lớn".
-- Ảnh JPG, PNG tải lên ở đây được nén sang WebP nếu bạn đang bật [Nén hình ảnh](thu-vien-hinh-anh-nen-anh).
+- Ảnh JPG, PNG tải lên ở đây được nén sang WebP nếu bạn đang bật [Nén ảnh](thu-vien-hinh-anh-nen-anh).
 - Lưới chỉ vẽ phần đang nhìn thấy và tải thêm khi bạn cuộn, nên thư viện hàng chục nghìn ảnh vẫn mượt.
 
 ## Bước tiếp theo

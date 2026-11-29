@@ -45,7 +45,7 @@ Nút **Thay tệp** chỉ xuất hiện khi bạn bật công tắc **Thay tệp
 2. Đọc hộp xác nhận: tệp gốc bị ghi đè và không khôi phục được; link và ID giữ nguyên.
 3. Chờ **Đang thay…**, rồi thông báo **Đã thay tệp. Link và ID giữ nguyên.**
 
-Tệp mới phải cùng loại với tệp cũ; sai loại thì Blueky báo "Tải lên tệp cùng loại". Ngoại lệ: ảnh WebP (do [Nén hình ảnh](thu-vien-hinh-anh-nen-anh) tạo) nhận được JPG hoặc PNG mới và được nén lại với chất lượng đang cài. Các cỡ ảnh thu nhỏ được tạo lại, và đệm LiteSpeed của các link đó được xoá nếu site dùng LiteSpeed Cache.
+Tệp mới phải cùng loại với tệp cũ; sai loại thì Blueky báo "Tải lên tệp cùng loại". Ngoại lệ: ảnh WebP (do [Nén ảnh](thu-vien-hinh-anh-nen-anh) tạo) nhận được JPG hoặc PNG mới và được nén lại với chất lượng đang cài. Các cỡ ảnh thu nhỏ được tạo lại, và đệm LiteSpeed của các link đó được xoá nếu site dùng LiteSpeed Cache.
 
 ::: tip Khi nào dùng
 Dùng Thay tệp khi một ảnh đã nằm trong nhiều bài và bạn chỉ muốn đổi bản ảnh, không phải sửa từng bài.
@@ -53,4 +53,4 @@ Dùng Thay tệp khi một ảnh đã nằm trong nhiều bài và bạn chỉ m
 
 ## Bước tiếp theo
 
-Quay lại [Thư viện ảnh](thu-vien-hinh-anh-anh) để xử lý nhiều ảnh cùng lúc, hoặc xem cách giữ ảnh nhẹ ở [Nén hình ảnh và tải ảnh lên](thu-vien-hinh-anh-nen-anh).
+Quay lại [Thư viện ảnh](thu-vien-hinh-anh-anh) để xử lý nhiều ảnh cùng lúc, hoặc xem cách giữ ảnh nhẹ ở [Nén ảnh và tải ảnh lên](thu-vien-hinh-anh-nen-anh).

@@ -9,7 +9,7 @@ Bước **Thiết kế** có một thẻ **Logo & màu** gồm logo, favicon, m�
 
 ::: steps
 @step Chọn logo và favicon
-Ở **Logo** và **Favicon**, bấm **Chọn** (hoặc **Đổi**) để lấy ảnh từ Thư viện. Bấm **Bỏ** để gỡ ảnh. Logo và favicon là của WordPress nên đổi ở đây cũng đổi ở Tuỳ biến giao diện.
+Ở **Logo** và **Favicon**, bấm **Chọn** (hoặc **Đổi**) để lấy ảnh từ Thư viện. Bấm **Bỏ** để gỡ ảnh. Logo và favicon là của WordPress nên đổi ở đây cũng đổi ở Tuỳ chỉnh giao diện.
 
 @step Để Blueky lấy màu chủ đạo
 Lần đầu chưa lưu màu, Blueky tự lấy màu từ logo (hoặc favicon), ô **Màu chủ đạo** ghi "lấy từ logo". Muốn lấy lại về sau, bấm **Lấy màu theo logo**: Blueky hỏi trước khi thay bảng màu.

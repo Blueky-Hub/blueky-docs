@@ -42,7 +42,7 @@ Màn Blueky: **Tổng quan**, **Hồ sơ thương hiệu**, **Cài đặt**, **A
 
 Màn nội dung: **Phễu nội dung** (kèm **Sơ đồ phễu**), **Quy trình xuất bản**, **Trang**, **Thư viện** (kèm **Thêm tệp mới**), **Menu**.
 
-Màn cài đặt: **Thông tin trang web**, **Trang chủ & hiển thị**, **Cài đặt SEO**, **Cài đặt AI**, **Cấu trúc đường dẫn**, **Nén hình ảnh**, **Hồ sơ của bạn**, **Thành viên** (kèm màn thêm và sửa người dùng).
+Màn cài đặt: **Thông tin trang web**, **Trang chủ & hiển thị**, **Cài đặt SEO**, **Cài đặt AI**, **Cấu trúc đường dẫn**, **Nén ảnh**, **Hồ sơ của bạn**, **Thành viên** (kèm màn thêm và sửa người dùng).
 
 Nếu bạn dùng FunnelKit, các trang **Phễu bán hàng** và **Tự động hoá** cũng có khung này. Addon tự khai báo hướng dẫn cho các trang của mình, nên bạn sẽ thấy khung ở nhiều trang addon.
 

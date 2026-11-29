@@ -13,7 +13,7 @@ Bên dưới là mục **Tất cả cài đặt**, chia thành các cụm thẻ:
 
 | Cụm | Các thẻ | Xem bài |
 |---|---|---|
-| **Trang web** | **Hồ sơ thương hiệu** (khi đã đủ), **Thông tin trang web**, **Trang chủ & hiển thị**, **Cài đặt AI**, **Menu**, **Nén hình ảnh**, **Dọn WordPress**, **Kết nối site**, **Đa ngôn ngữ** (addon Languages) | [Cài đặt chung](cai-dat-he-thong-thong-tin-trang-web) |
+| **Trang web** | **Hồ sơ thương hiệu** (khi đã đủ), **Thông tin trang web**, **Trang chủ & hiển thị**, **Cài đặt AI**, **Menu**, **Nén ảnh**, **Dọn WordPress**, **Kết nối site**, **Đa ngôn ngữ** (addon Languages) | [Cài đặt chung](cai-dat-he-thong-thong-tin-trang-web) |
 | **SEO** | **Cài đặt SEO** | nhóm bài về SEO |
 | **Addon & module** | Trang cài đặt của từng addon đã bật | [Addon](cai-dat-he-thong-addon) |
 | **Tài khoản & thành viên** | **Hồ sơ của bạn**, **Thành viên**, **Hỗ trợ Blueky** | [Hồ sơ và Thành viên](lam-quen-blueky-ho-so-cua-ban) |

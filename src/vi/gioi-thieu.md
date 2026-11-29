@@ -9,7 +9,7 @@ Blueky plugin là bộ plugin WordPress giúp bạn quản lý site ở một ch
 
 Bộ này có hai lớp:
 
-- **Plugin chính** (cài đầu tiên): khung quản trị Blueky với thanh bên riêng, màn **Tổng quan**, **Hồ sơ thương hiệu**, **Cài đặt**, kho addon, cập nhật và **Mã bản quyền (License Key)**. Kèm các module có sẵn như **Phễu nội dung**, **Quy trình xuất bản**, **Thư viện**, **Nén hình ảnh**, **Kết nối site**, **Dọn WordPress**, **Blueky Labs** và các module chỉnh header, footer, màu, font cho giao diện Blocksy.
+- **Plugin chính** (cài đầu tiên): khung quản trị Blueky với thanh bên riêng, màn **Tổng quan**, **Hồ sơ thương hiệu**, **Cài đặt**, kho addon, cập nhật và **Mã bản quyền (License Key)**. Kèm các module có sẵn như **Phễu nội dung**, **Quy trình xuất bản**, **Thư viện**, **Nén ảnh**, **Kết nối site**, **Dọn WordPress**, **Blueky Labs** và các module chỉnh header, footer, màu, font cho giao diện Blocksy.
 - **Addon**: tính năng thêm, cài từ Kho addon khi bạn cần. Một mã bản quyền dùng cho plugin chính và mọi addon, nhưng mã phải có gồm addon đó thì mới cài được.
 
 | Addon | Làm được gì | Cần có sẵn |
