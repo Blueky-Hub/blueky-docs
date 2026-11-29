@@ -1,5 +1,6 @@
 ---
 title: Chọn trang đăng nhập và dữ liệu gửi cho app
+nav_title: Trang đăng nhập
 description: Bật tắt đăng nhập một lần, quyết định có tin mọi email không, chọn trang đăng nhập và chọn dữ liệu cộng đồng gửi cho app trong mục Thiết lập.
 ---
 

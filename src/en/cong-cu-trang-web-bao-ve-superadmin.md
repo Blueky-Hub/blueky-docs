@@ -1,5 +1,6 @@
 ---
 title: Superadmin protection for the Blueky plugin
+nav_title: Superadmin protection
 description: Why only a Blueky superadmin can change superadmin accounts and deactivate, delete or update the Blueky plugin, and what to do when you see a block message.
 ---
 

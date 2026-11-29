@@ -1,5 +1,6 @@
 ---
 title: The Brand Profile for each language
+nav_title: By language
 description: Add a separate profile for each language of your site: name, slogan, description and intro per language, while colors, logo and contact are shared. Up to 10.
 ---
 

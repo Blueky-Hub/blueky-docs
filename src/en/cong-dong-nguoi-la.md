@@ -1,5 +1,6 @@
 ---
 title: Invite visitors to join and sign up
+nav_title: Invite visitors
 description: Set up invitations for logged-out visitors, new accounts that join spaces, courses and FluentCRM lists on their own, and a single login gate.
 ---
 

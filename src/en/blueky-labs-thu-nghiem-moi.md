@@ -1,5 +1,6 @@
 ---
 title: Create a new experiment in Blueky Labs
+nav_title: Create an experiment
 description: "Create a CSS, JS, PHP or HTML experiment: pick the code type and addon, paste the code, write a one-line description and press Save and turn on to run it live."
 ---
 

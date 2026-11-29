@@ -1,5 +1,6 @@
 ---
 title: When Blueky Booking sends email and to whom
+nav_title: Emails sent
 description: The list of emails guests and administrators get for new, confirmed and cancelled bookings, quotes, invoices and tour reminders, and where to set the recipient.
 ---
 

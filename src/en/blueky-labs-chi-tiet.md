@@ -1,5 +1,6 @@
 ---
 title: Preview, edit and roll back an experiment
+nav_title: Preview and roll back
 description: The detail page of one experiment: preview on desktop and phone, read every save, go back to an older version, add notes and mark it as merged.
 ---
 

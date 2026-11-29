@@ -1,5 +1,6 @@
 ---
 title: Xem như thành viên hoặc người lạ
+nav_title: Xem như thành viên
 description: Quản trị viên xem cổng cộng đồng đúng như thành viên (chọn cấp độ, thẻ, space) hoặc người chưa đăng nhập thấy, không phải đăng xuất.
 ---
 

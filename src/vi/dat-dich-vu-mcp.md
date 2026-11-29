@@ -1,5 +1,6 @@
 ---
 title: Ability MCP của Blueky Booking cho trợ lý AI
+nav_title: Ability MCP
 description: Các ability MCP để trợ lý AI xem và đổi loại đặt chỗ, duyệt đơn đặt bàn, xem đơn gọi món, lập hoặc sửa báo giá và tính giá tour, kèm quyền cần có.
 ---
 

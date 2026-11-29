@@ -1,5 +1,6 @@
 ---
 title: Hỗ trợ Blueky: gửi yêu cầu và xem trả lời
+nav_title: Hỗ trợ
 slug: submit-support-request
 description: Gửi yêu cầu kèm ảnh chụp cho đội Blueky ngay trong quản trị, tìm lời giải trong tài liệu trước, theo dõi trả lời và đóng yêu cầu khi đã xong.
 ---

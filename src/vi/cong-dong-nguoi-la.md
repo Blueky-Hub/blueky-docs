@@ -1,5 +1,6 @@
 ---
 title: Mời người lạ tham gia và đăng ký tài khoản
+nav_title: Mời người lạ
 description: Cài lời mời cho người chưa đăng nhập, tài khoản mới tự vào nhóm, khoá học, danh sách FluentCRM và một cổng đăng nhập duy nhất.
 ---
 

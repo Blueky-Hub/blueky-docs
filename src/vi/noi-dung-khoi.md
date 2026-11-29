@@ -1,5 +1,6 @@
 ---
 title: "Khối nội dung Blueky: ghi chú, bước, tab, thẻ, video"
+nav_title: Khối nội dung Blueky
 description: Bảng tra các khối thuộc nhóm Blueky trong trình soạn thảo, gồm ghi chú, các bước, tab, lưới thẻ, thẻ trạng thái, lời nhắc AI, video và album.
 ---
 

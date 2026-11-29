@@ -1,5 +1,6 @@
 ---
 title: Thẻ thành viên, gắn thẻ và mở space theo thẻ
+nav_title: Thẻ thành viên
 description: Tạo thẻ có tên và màu, gắn cho thành viên, cho thẻ tự mở space hoặc khoá học và hiện nội dung trên trang chỉ cho người có thẻ.
 ---
 

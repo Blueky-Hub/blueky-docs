@@ -1,5 +1,6 @@
 ---
 title: Hồ sơ thương hiệu theo từng ngôn ngữ
+nav_title: Theo ngôn ngữ
 description: Thêm hồ sơ riêng cho mỗi ngôn ngữ của site: tên, slogan, mô tả và giới thiệu viết riêng, còn màu, logo và liên hệ dùng chung. Tối đa 10 ngôn ngữ.
 ---
 

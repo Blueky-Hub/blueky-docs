@@ -1,5 +1,6 @@
 ---
 title: View your site as a logged-out visitor
+nav_title: View as visitor
 description: Use View as to see a page exactly as a stranger who is not logged in, right in your current tab with no private window, then click Back to return.
 ---
 

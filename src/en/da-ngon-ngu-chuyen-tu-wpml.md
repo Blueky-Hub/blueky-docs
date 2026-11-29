@@ -1,5 +1,6 @@
 ---
 title: Move from WPML or Polylang to Blueky
+nav_title: Migrate from WPML
 description: Test run, then move languages, translations, menus and site name from WPML or Polylang into Blueky Languages and turn the old plugin off safely.
 ---
 

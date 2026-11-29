@@ -1,5 +1,6 @@
 ---
 title: Sửa mục menu, thêm liên kết và Mega menu
+nav_title: Mục menu và Mega menu
 description: Thêm trang, bài, chuyên mục và liên kết vào menu, kéo để đổi thứ tự hoặc tạo mục con, đổi nhãn tại chỗ và dựng Mega menu nhiều cột với Blocksy.
 ---
 

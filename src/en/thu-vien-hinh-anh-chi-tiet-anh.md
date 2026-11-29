@@ -1,5 +1,6 @@
 ---
 title: Image details, alt text and replacing a file
+nav_title: Image details
 description: View an image full screen, edit its title, alt text and caption, copy the link, download it and replace the file while keeping its ID and URL.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: The Blueky top bar and the floating bar on your site
+nav_title: Top bar
 description: The top bar buttons on Blueky screens (Check for updates, Changelog, Guide, Focus mode) and the floating Blueky bar you get when viewing your website.
 ---
 

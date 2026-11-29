@@ -1,5 +1,6 @@
 ---
 title: Blocksy option catalog, CSS and extensions
+nav_title: Options, CSS, extensions
 description: Look up every Blocksy Customizer option, edit Additional CSS with backups, and turn Blocksy Companion extensions on or off through AI.
 ---
 

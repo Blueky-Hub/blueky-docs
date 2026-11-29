@@ -1,5 +1,6 @@
 ---
 title: "Blueky Labs: thử ý tưởng trên site thật"
+nav_title: Tổng quan
 description: Blueky Labs cho bạn thử một thay đổi CSS, JS hoặc PHP trên site thật, đo kết quả, quay lại bản cũ và gửi gộp vào addon khi có hiệu quả.
 ---
 

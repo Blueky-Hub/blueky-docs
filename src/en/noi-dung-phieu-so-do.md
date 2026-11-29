@@ -1,5 +1,6 @@
 ---
 title: "Funnel map: see the readers' path"
+nav_title: Funnel map
 description: See every funnel on one screen, which article leads to which and to what product page, and set a default product page for the Love articles.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Đặt nút chuyển ngôn ngữ trên site
+nav_title: Nút chuyển ngôn ngữ
 description: Đưa nút chuyển ngôn ngữ vào header Blocksy, menu hoặc bằng shortcode, chọn kiểu hiển thị và hiểu gợi ý ngôn ngữ cho khách.
 ---
 

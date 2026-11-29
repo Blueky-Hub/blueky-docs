@@ -1,5 +1,6 @@
 ---
 title: Gamify and levels that unlock features
+nav_title: Unlockable levels
 description: Set the level members need to post, send direct messages or open a free course, plus the unlock box and the rank on the Leaderboard.
 ---
 

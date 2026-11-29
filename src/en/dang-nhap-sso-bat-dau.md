@@ -1,5 +1,6 @@
 ---
 title: Let apps sign in with your site accounts
+nav_title: Get started
 description: Follow the To do block in Blueky SSO to install FluentAuth, turn on single sign-on, add your first app and check that the app can sign people in.
 ---
 

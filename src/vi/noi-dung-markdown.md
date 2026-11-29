@@ -1,5 +1,6 @@
 ---
 title: Soạn bài và sắp cây bằng Markdown
+nav_title: Soạn bằng Markdown
 description: Bật công cụ Markdown, sửa nội dung từng mục trong thẻ Nội dung (Markdown) và sắp cả cây bằng Dàn ý Markdown, kể cả khi nhờ AI viết giúp.
 ---
 

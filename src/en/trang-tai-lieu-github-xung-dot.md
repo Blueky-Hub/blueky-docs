@@ -1,5 +1,6 @@
 ---
 title: Conflicts and deletes in GitHub sync
+nav_title: Sync conflicts
 description: Understand who wins when the site and GitHub both edit a doc, handle the Needs your attention box, kept drafts and safe ways to delete files or docs.
 ---
 

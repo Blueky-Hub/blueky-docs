@@ -1,5 +1,6 @@
 ---
 title: Bước 3: Logo, favicon và màu thương hiệu
+nav_title: Logo và màu
 description: Chọn logo và favicon, lấy màu chủ đạo từ logo, đặt màu nhấn phụ, kiểm tra màu nút ở chế độ sáng và tối rồi áp màu vào giao diện, kể cả Blocksy.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Gửi yêu cầu hỗ trợ trên cổng dành cho khách hàng
+nav_title: Gửi yêu cầu hỗ trợ
 description: Hướng dẫn khách hàng đăng nhập, gửi yêu cầu hỗ trợ kèm ảnh chụp, theo dõi trả lời, trả lời thêm và đóng hoặc mở lại yêu cầu.
 ---
 

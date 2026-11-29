@@ -1,5 +1,6 @@
 ---
 title: Bật loại đặt chỗ trong Cài đặt đặt chỗ
+nav_title: Bật loại đặt chỗ
 description: Tích loại đặt chỗ site nhận, bật tắt từng chức năng và chọn tuỳ chọn thanh toán tour. Menu và loại bài tự hiện hoặc ẩn theo lựa chọn của bạn.
 ---
 

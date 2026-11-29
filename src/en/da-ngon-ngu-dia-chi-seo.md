@@ -1,5 +1,6 @@
 ---
 title: Language addresses, hreflang and multilingual SEO
+nav_title: URLs and SEO
 description: See how the addon sets /en/ addresses per language and adds hreflang, the lang attribute, canonical, sitemap and redirects so Google reads translations right.
 ---
 

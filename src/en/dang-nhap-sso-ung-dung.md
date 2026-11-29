@@ -1,5 +1,6 @@
 ---
 title: Add and manage the apps that can sign in
+nav_title: Manage apps
 description: Add an app, enter its return address, choose who can sign in and the app type, get the secret, make a new one or delete the app in Blueky SSO.
 ---
 

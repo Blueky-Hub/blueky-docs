@@ -1,5 +1,6 @@
 ---
 title: Step 4: Sales page, Truth vault and contact
+nav_title: Sales page and contact
 description: Set your sales page, Truth vault and contact details (email, phone, address) in the last step of the profile, using suggestions from your site and WooCommerce.
 ---
 

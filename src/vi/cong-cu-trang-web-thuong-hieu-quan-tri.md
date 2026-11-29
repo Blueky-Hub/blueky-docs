@@ -1,5 +1,6 @@
 ---
 title: Thương hiệu trong khu quản trị WordPress
+nav_title: Thương hiệu khu quản trị
 description: Đặt logo và màu thương hiệu lên trang đăng nhập, logo ở thanh quản trị và dòng chữ chân trang quản trị bằng khung Thương hiệu trong quản trị.
 ---
 

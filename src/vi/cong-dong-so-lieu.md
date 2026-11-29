@@ -1,5 +1,6 @@
 ---
 title: Số liệu cộng đồng và chấm xanh trực tuyến
+nav_title: Số liệu cộng đồng
 description: Hiện hàng Thành viên, Trực tuyến, Quản trị ở khung Giới thiệu và chấm xanh trên ảnh đại diện người vừa vào cộng đồng.
 ---
 

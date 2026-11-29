@@ -1,5 +1,6 @@
 ---
 title: Shortcode số liệu cộng đồng và khoá học
+nav_title: Shortcode số liệu
 description: Bảng shortcode hiện số thành viên, bài đăng, khoá học, học viên, tiến độ trên trang WordPress, kèm nút Sao chép và lưu đệm 5 phút.
 ---
 

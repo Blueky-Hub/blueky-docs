@@ -1,5 +1,6 @@
 ---
 title: The Labs experiment list and its tabs
+nav_title: Experiment list
 description: The Blueky Labs screen lists every experiment under the In progress, Waiting to merge, Merged and Report tabs, with status and Edit, Off, On, Delete buttons.
 ---
 

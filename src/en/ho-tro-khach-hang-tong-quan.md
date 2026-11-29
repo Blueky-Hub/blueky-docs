@@ -1,5 +1,6 @@
 ---
 title: Blueky Support overview: tickets and live chat
+nav_title: Overview
 description: Blueky Support puts support tickets, a customer portal and live chat in one place. See what the addon does and which page to read first.
 ---
 

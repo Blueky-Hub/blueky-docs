@@ -1,5 +1,6 @@
 ---
 title: Live chat stats: opens, gift taps, contacts and orders
+nav_title: Stats
 description: Read the Live chat Stats tab: the four main numbers, the visitor journey across 5 groups, the 14-day chart and how each figure is counted.
 ---
 

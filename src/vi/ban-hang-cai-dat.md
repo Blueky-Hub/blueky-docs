@@ -1,5 +1,6 @@
 ---
 title: Cài đặt chung và thuê bao của Bán hàng
+nav_title: Cài đặt chung
 description: Các cài đặt chung của Bán hàng: chế độ thử, tiền tố mã, email cho khách, người nhận báo khi tiền về và thời hạn báo, ân hạn, tự kết thúc của thuê bao.
 ---
 

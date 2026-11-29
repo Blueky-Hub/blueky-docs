@@ -1,5 +1,6 @@
 ---
 title: What Blueky Booking is and where to start
+nav_title: Overview
 description: Blueky Booking lets guests book tours, restaurant tables and consultations on your site. See what it does, what it needs and what to read first.
 ---
 

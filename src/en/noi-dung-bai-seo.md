@@ -1,5 +1,6 @@
 ---
 title: Customer-first SEO article standard
+nav_title: SEO article standard
 slug: customer-first-seo-article-standard
 description: A checklist for a Content funnel article before it goes live: the right stage, SEO title and description, an image with alt text and the next article linked.
 ---

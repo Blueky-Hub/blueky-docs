@@ -1,5 +1,6 @@
 ---
 title: Phòng ban và nhân viên hỗ trợ: chia phiếu tự động
+nav_title: Phòng ban và nhân viên
 description: Tạo phòng ban, chọn nhân viên cho từng phòng và hiểu cách phiếu mới tự giao cho người ít việc nhất trong phòng ban.
 ---
 

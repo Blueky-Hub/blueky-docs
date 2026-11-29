@@ -1,5 +1,6 @@
 ---
 title: Thanh trên Blueky và thanh nổi khi xem trang web
+nav_title: Thanh trên
 description: Các nút trên thanh trên của màn Blueky (Kiểm tra cập nhật, Thay đổi, Xem hướng dẫn, Chế độ tập trung) và thanh Blueky nổi khi bạn xem trang web.
 ---
 

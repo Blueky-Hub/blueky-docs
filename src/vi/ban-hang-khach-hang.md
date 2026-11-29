@@ -1,5 +1,6 @@
 ---
 title: Khách hàng: ai đã mua và còn nợ
+nav_title: Khách hàng
 description: Danh sách khách hàng gom từ mọi khoản thanh toán và thuê bao theo email hoặc số điện thoại, để tìm khách, xem tổng đã trả và thu tiếp.
 ---
 

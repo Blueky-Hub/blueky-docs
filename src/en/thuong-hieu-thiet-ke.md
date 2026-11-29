@@ -1,5 +1,6 @@
 ---
 title: Step 3: Logo, favicon and brand colors
+nav_title: Logo and colors
 description: Choose your logo and favicon, take the main color from the logo, set an accent color, check button colors in light and dark mode and apply them to Blocksy.
 ---
 

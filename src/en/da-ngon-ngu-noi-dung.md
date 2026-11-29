@@ -1,5 +1,6 @@
 ---
 title: Choose which content has one version per language
+nav_title: Translatable content
 description: Pick the content types and categories that get translations, and decide whether a tour's price, season and deposit stay the same in every language.
 ---
 

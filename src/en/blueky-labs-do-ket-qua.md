@@ -1,5 +1,6 @@
 ---
 title: Measure the results of a Labs experiment
+nav_title: Measure results
 description: Set the main event, the share of visitors who see it, the baseline before turning on and the end date, then compare the experiment group with the control group.
 ---
 

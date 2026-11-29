@@ -1,5 +1,6 @@
 ---
 title: Fill the brand profile with AI from text or links
+nav_title: Fill with AI
 description: Paste text, a link to your About page or scan the site so AI drafts the Brand Profile. You review every field, then click Save; AI never saves for you.
 ---
 

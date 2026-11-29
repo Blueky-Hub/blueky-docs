@@ -1,5 +1,6 @@
 ---
 title: Bán khoá học trả phí bằng Mua ngay và QR
+nav_title: Bán khoá học
 description: Bán khoá học bằng mã QR VietQR qua Blueky Lite, đặt màn hình khoá, nhóm của khoá, nút Nâng cấp; tiền về là học viên tự vào khoá và nhóm.
 ---
 

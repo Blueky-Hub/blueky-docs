@@ -1,5 +1,6 @@
 ---
 title: Fix SSO login problems
+nav_title: Fix SSO problems
 description: The messages users can see when signing in to an app through Blueky SSO, the usual causes and how to fix each case.
 ---
 

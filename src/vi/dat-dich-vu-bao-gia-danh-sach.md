@@ -1,5 +1,6 @@
 ---
 title: Báo giá và hoá đơn: danh sách và theo dõi trạng thái
+nav_title: Danh sách và trạng thái
 description: Tạo báo giá hoặc hoá đơn, gửi link cho khách chấp nhận và thanh toán online, rồi theo dõi trạng thái, số tiền còn thu và tìm phiếu theo số, tên hoặc email.
 ---
 

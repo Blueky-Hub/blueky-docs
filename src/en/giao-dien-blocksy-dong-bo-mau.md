@@ -1,5 +1,6 @@
 ---
 title: Sync colors and fonts with Blocksy
+nav_title: Sync colors and fonts
 description: The Brand profile writes colors and fonts into the Blocksy palette and typography, with a table of which slot holds which role in light and dark mode.
 ---
 

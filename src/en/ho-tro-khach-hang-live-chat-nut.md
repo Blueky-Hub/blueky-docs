@@ -1,5 +1,6 @@
 ---
 title: Live chat button: icon, colour, position and open links
+nav_title: Chat button
 description: Adjust the floating chat button: how it opens, icon, text, colour, effect, position, devices, and links or a shortcode that open chat from other buttons.
 ---
 

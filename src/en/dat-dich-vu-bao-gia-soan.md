@@ -1,5 +1,6 @@
 ---
 title: Writing quotes and invoices step by step
+nav_title: Write a quote
 description: Fill in the customer, tour, product lines, fees, tax and how they pay once, in two payments or recurring, then save, email and convert a quote to an invoice.
 ---
 

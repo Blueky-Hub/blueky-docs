@@ -1,5 +1,6 @@
 ---
 title: Lịch đặt tour: xem đơn theo ngày đi
+nav_title: Lịch đặt tour
 description: Xem đơn đặt tour dạng Lịch tháng hoặc Danh sách, lọc Sắp đi hay Tất cả đơn tour, mở đơn và xem số tiền còn phải thu sau cọc. Cần WooCommerce.
 ---
 

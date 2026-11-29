@@ -1,5 +1,6 @@
 ---
 title: Blueky Support: send a request and read replies
+nav_title: Support
 slug: submit-support-request
 description: Send the Blueky team a request with screenshots right from the admin, search the guides first, follow replies and close the request once it is solved.
 ---

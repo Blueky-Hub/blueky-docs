@@ -1,5 +1,6 @@
 ---
 title: Live chat display: which pages show the button and to whom
+nav_title: Where it shows
 description: Choose whether Live chat shows on every page, only some pages or all but some, who sees the button, and where it hides itself such as cart, checkout, Docs.
 ---
 

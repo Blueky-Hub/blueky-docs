@@ -1,5 +1,6 @@
 ---
 title: Hành trình, đi thử như người mới và đếm lượt bấm
+nav_title: Hành trình người mới
 description: Trang Hành trình có ba tab gồm các chặng để đi thử như người mới, ghi chú để lại trên trang và lượt bấm vào chỗ bị khoá trong 30 ngày.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Optimize and upload images
+nav_title: Optimize images
 slug: optimize-and-upload-images
 description: Upload images the right way, turn on WebP images so JPG and PNG convert to lighter WebP, pick a quality level and know which images are left alone.
 ---

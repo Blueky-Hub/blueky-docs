@@ -1,5 +1,6 @@
 ---
 title: Lời mời Live chat: thẻ nhận quà, bong bóng mời và cộng đồng
+nav_title: Lời mời
 description: Thêm thẻ nhận quà, bong bóng mời hiện đúng lúc và thẻ cộng đồng vào Live chat để biến khách chưa sẵn sàng mua thành người liên hệ.
 ---
 

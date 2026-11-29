@@ -1,5 +1,6 @@
 ---
 title: Khối và cú pháp Markdown của Docs
+nav_title: Khối và cú pháp
 description: Tra cú pháp Markdown và các khối Docs như ghi chú, bước, tab, thẻ, video, album để viết bài đẹp mà không cần code.
 ---
 

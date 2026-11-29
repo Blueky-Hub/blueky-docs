@@ -1,5 +1,6 @@
 ---
 title: Đăng nhập SSO là gì và bắt đầu từ đâu
+nav_title: Tổng quan
 description: Dùng tài khoản WordPress của site để đăng nhập vào các app riêng của bạn, kèm vai trò. Xem Blueky SSO làm được gì và đọc gì trước.
 ---
 

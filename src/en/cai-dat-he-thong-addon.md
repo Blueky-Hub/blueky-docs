@@ -1,5 +1,6 @@
 ---
 title: Install and manage addons (Add-on store)
+nav_title: Add-on store
 description: Install, activate and update Blueky addons from the Add-on store, see the addons and modules running on the Blueky Add-ons table, and read each status.
 ---
 

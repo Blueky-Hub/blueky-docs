@@ -1,5 +1,6 @@
 ---
 title: Set up docs sync with GitHub
+nav_title: Set up GitHub
 description: Create a GitHub repo from the template, enter it in Docs settings, preview, sync, pick a schedule or webhook and paste a token to push edits.
 ---
 

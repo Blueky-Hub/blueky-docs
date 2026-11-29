@@ -1,5 +1,6 @@
 ---
 title: Sửa nhanh một trang hoặc bài ngay trong cây
+nav_title: Sửa nhanh
 description: Mở ngăn Sửa nhanh để đổi tiêu đề, đường dẫn, ảnh bìa, trạng thái và SEO, rồi xuất bản, nhân bản, chia sẻ link xem trước hoặc xoá mục.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: What Live chat is and how to turn on the chat button
+nav_title: Overview
 description: Live chat is a floating button that sends visitors to WhatsApp, Messenger, Zalo or a chat box with an AI assistant. See the 3 modes and 4 setup steps.
 ---
 

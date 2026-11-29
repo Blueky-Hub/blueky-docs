@@ -1,5 +1,6 @@
 ---
 title: Giọng văn: tông giọng, từ nên dùng và xưng hô
+nav_title: Giọng văn
 description: Các mục giọng văn của hồ sơ thương hiệu: tông giọng có sẵn, từ nên dùng hoặc tránh, xưng hô, văn nói, tên riêng, và cách đặt chúng qua kết nối AI.
 ---
 

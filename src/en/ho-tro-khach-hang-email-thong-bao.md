@@ -1,5 +1,6 @@
 ---
 title: Support ticket notification emails for customers and staff
+nav_title: Notification emails
 description: Switch each customer and staff email on or off for new tickets, replies, status changes and assignments, and see the subject of every email.
 ---
 

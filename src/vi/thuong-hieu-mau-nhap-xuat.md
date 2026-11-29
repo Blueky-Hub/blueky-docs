@@ -1,5 +1,6 @@
 ---
 title: Mẫu hồ sơ, Copy Markdown, xuất và nhập JSON
+nav_title: Mẫu, xuất và nhập
 description: Tải mẫu hồ sơ Google Docs, Word hoặc Markdown để điền sẵn, chép hồ sơ ra Markdown, xuất nhập tệp JSON để sao lưu hoặc chuyển sang site khác.
 ---
 

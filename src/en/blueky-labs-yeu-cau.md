@@ -1,5 +1,6 @@
 ---
 title: Send requests and notes to the developer
+nav_title: Send requests and notes
 description: Ask the developer for a feature or a fix inside Blueky Labs, follow it through the Waiting, In progress and Done tabs, and keep Markdown notes for the team.
 ---
 

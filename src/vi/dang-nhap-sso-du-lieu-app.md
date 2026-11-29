@@ -1,5 +1,6 @@
 ---
 title: Dữ liệu app nhận được khi người dùng đăng nhập
+nav_title: Dữ liệu app nhận
 description: Danh sách đầy đủ các trường Blueky SSO gửi cho app theo từng phạm vi, nguồn dữ liệu, điều kiện để có và những gì không bao giờ được gửi.
 ---
 

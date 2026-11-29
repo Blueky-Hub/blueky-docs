@@ -1,5 +1,6 @@
 ---
 title: Cài đặt và kích hoạt Blueky
+nav_title: Cài đặt
 description: Cài plugin Blueky, nhập Mã bản quyền, bật addon và nối AI với trang web. Làm lần lượt từng bước, mất khoảng 10 phút.
 ---
 

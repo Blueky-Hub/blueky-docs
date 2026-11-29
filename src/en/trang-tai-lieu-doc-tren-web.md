@@ -1,5 +1,6 @@
 ---
 title: What visitors see on the docs site
+nav_title: Reading on the web
 description: See the sidebar, the On this page table of contents, the link map, Ctrl K search and the buttons visitors use when reading docs at /docs/.
 ---
 

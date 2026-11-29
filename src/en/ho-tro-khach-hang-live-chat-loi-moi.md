@@ -1,5 +1,6 @@
 ---
 title: Live chat invites: gift card, invite bubble and community
+nav_title: Invites
 description: Add a gift card, a timely invite bubble and a community card to Live chat to turn visitors who are not ready to buy into contacts.
 ---
 

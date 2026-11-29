@@ -1,5 +1,6 @@
 ---
 title: Sửa footer Blocksy bằng AI
+nav_title: Sửa footer bằng AI
 description: Nhờ AI đổi hàng, cột và nội dung widget của footer Blocksy. Blueky sao lưu trước mỗi lần ghi, kể cả nội dung widget, và khôi phục được.
 ---
 

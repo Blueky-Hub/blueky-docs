@@ -1,5 +1,6 @@
 ---
 title: Overview of Blueky site tools
+nav_title: Overview
 description: Tools to tidy the WordPress admin, view your site as a visitor, copy settings between sites and keep the Blueky plugin safe and fast.
 ---
 

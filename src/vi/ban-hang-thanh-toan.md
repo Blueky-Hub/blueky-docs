@@ -1,5 +1,6 @@
 ---
 title: Quản lý khoản thanh toán
+nav_title: Quản lý thanh toán
 description: Xem, lọc và xử lý từng khoản thanh toán: sao chép link, gửi lại email, đánh dấu đã thanh toán, huỷ, mở lại, chạy lại việc sau thanh toán.
 ---
 

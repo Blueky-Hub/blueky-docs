@@ -1,5 +1,6 @@
 ---
 title: Khách thấy và nhận gì khi thanh toán
+nav_title: Khách nhận được gì
 description: Trang thanh toán có mã VietQR, trang quản lý thuê bao của khách và các email Bán hàng gửi đi, khi nào mỗi email được gửi và cách tắt chúng.
 ---
 

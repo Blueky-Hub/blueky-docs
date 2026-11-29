@@ -1,5 +1,6 @@
 ---
 title: Mở cửa cho tiếng thứ hai trong 10 phút
+nav_title: Bắt đầu nhanh
 description: Làm theo hướng dẫn 5 màn và hành trình 3 chặng để site có ngôn ngữ thứ hai, dịch trang chủ thành bản nháp rồi xem thử như khách.
 ---
 

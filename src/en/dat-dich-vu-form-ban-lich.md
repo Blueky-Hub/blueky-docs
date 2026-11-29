@@ -1,5 +1,6 @@
 ---
 title: Table and appointment forms for guests
+nav_title: Guest forms
 description: See what guests fill in on the table or consultation form, how it only shows free times, the spam limits and how to place it with the bk_reservation shortcode.
 ---
 

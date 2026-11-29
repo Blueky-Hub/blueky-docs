@@ -1,5 +1,6 @@
 ---
 title: Table and appointment bookings and how to confirm them
+nav_title: Confirm bookings
 description: View table, consultation and non-WooCommerce tour bookings by day, filter by kind or status, then confirm, cancel or close each booking.
 ---
 

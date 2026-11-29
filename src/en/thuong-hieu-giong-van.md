@@ -1,5 +1,6 @@
 ---
 title: Voice: tone, words to use and how to address readers
+nav_title: Voice
 description: The voice items of the brand profile: ready-made tones, words to use or avoid, how to address readers, proper names, and how to set them over the AI connection.
 ---
 

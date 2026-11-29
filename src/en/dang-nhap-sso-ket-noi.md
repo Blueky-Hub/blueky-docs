@@ -1,5 +1,6 @@
 ---
 title: Connection addresses and the signing key
+nav_title: Connection endpoints
 description: Blueky SSO's Discovery, Issuer, JWKS, Client ID, secret and signing key explained in plain words, so site owners and developers can wire up an app fast.
 ---
 

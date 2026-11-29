@@ -1,5 +1,6 @@
 ---
 title: "Cài đặt chung: thông tin và trang chủ"
+nav_title: Thông tin và trang chủ
 slug: general-website-settings
 description: Điền tên site, khẩu hiệu, email quản trị, ngôn ngữ và múi giờ ở Thông tin trang web, rồi chọn trang chủ và số bài mỗi trang ở Trang chủ và hiển thị.
 ---

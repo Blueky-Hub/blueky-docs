@@ -1,5 +1,6 @@
 ---
 title: Làm quen với giao diện quản trị Blueky
+nav_title: Tổng quan
 description: Tìm hiểu khung quản trị Blueky: thanh bên, màn Tổng quan, Hướng dẫn nhanh, hồ sơ cá nhân và nơi gửi yêu cầu hỗ trợ tới đội Blueky.
 ---
 

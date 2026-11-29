@@ -1,5 +1,6 @@
 ---
 title: Multilingual docs setup
+nav_title: Multilingual docs
 description: Declare languages, create draft translations for one doc or the whole tree, name doc sets per language and switch multilingual on or off.
 ---
 

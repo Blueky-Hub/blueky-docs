@@ -1,5 +1,6 @@
 ---
 title: Awaiting feedback, track posts that need a mentor
+nav_title: Awaiting feedback
 description: Label posts in submit-work and Q&A topics as Awaiting feedback so mentors see unanswered posts and mark them as resolved.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Soạn bài bằng Markdown trong cổng cộng đồng
+nav_title: Soạn bài bằng Markdown
 description: Quản trị viên soạn bài bằng Markdown có tô màu cú pháp, xem trước, lưu nháp rồi chèn vào khung Tạo bài đăng của FluentCommunity.
 ---
 

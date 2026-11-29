@@ -1,5 +1,6 @@
 ---
 title: Bước 4: Trang bán hàng, Kho sự thật và liên hệ
+nav_title: Bán hàng và liên hệ
 description: Khai báo trang bán hàng, Kho sự thật và thông tin liên hệ (email, điện thoại, địa chỉ) ở bước cuối của hồ sơ, dùng gợi ý có sẵn từ site và WooCommerce.
 ---
 

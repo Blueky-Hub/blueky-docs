@@ -1,5 +1,6 @@
 ---
 title: Readable lessons, event box and compact calendar
+nav_title: Lessons and events
 description: Turn on readable lessons, lesson anchors, the event box and the compact Calendar page on the Lessons and events tab of Experience.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Danh sách thử nghiệm và các tab của Labs
+nav_title: Danh sách thử nghiệm
 description: Màn Blueky Labs liệt kê mọi thử nghiệm theo tab Đang làm, Chờ gộp, Đã gộp và Báo cáo, kèm trạng thái và các nút Sửa, Tắt, Bật, Xoá, Gửi gộp.
 ---
 

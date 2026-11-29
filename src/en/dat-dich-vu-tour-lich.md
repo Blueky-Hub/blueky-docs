@@ -1,5 +1,6 @@
 ---
 title: The bookings calendar: tour orders by tour date
+nav_title: Bookings calendar
 description: See tour orders as a month Calendar or a List, filter Upcoming or All bookings, open an order and see the balance still due after a deposit. Needs WooCommerce.
 ---
 

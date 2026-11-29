@@ -1,5 +1,6 @@
 ---
 title: Quick guide: read the guidance right on each page
+nav_title: Quick guide
 description: The Quick guide box on the right of Blueky screens lists a few steps for that page. Turn it on or off, open more reading and see which pages have it.
 ---
 

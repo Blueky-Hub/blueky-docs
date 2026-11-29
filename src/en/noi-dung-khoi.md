@@ -1,5 +1,6 @@
 ---
 title: "Blueky content blocks: notes, steps, tabs, cards, video"
+nav_title: Blueky content blocks
 description: A lookup of the blocks in the Blueky group of the editor, including notes, steps, tabs, card grids, status cards, AI prompts, video and albums.
 ---
 

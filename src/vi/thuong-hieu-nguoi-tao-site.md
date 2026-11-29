@@ -1,5 +1,6 @@
 ---
 title: Người tạo site và người cùng làm
+nav_title: Người tạo site
 description: Giới thiệu người đứng sau site: chọn tài khoản, ảnh, vai trò, tiểu sử, chứng nhận, liên kết, và thêm tối đa 10 người cùng làm cho trang Giới thiệu.
 ---
 

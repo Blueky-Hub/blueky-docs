@@ -1,5 +1,6 @@
 ---
 title: Prices, dates, pick-up and extras for a tour
+nav_title: Prices and extras
 description: Enter private-tour price tiers, group price, child rates, guest limits, start times, pick-up points and extras in the Blueky Tour Booking box.
 ---
 

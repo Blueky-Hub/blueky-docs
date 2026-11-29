@@ -1,5 +1,6 @@
 ---
 title: Kết nối hai site Blueky bằng mã
+nav_title: Kết nối hai site
 description: Nối site bán hàng với blog bằng mã kết nối để gắn link tour, sản phẩm vào bài viết và xem lượt khách, đơn hàng đến từ mỗi kết nối.
 ---
 

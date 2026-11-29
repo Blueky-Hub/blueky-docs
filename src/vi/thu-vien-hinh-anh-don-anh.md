@@ -1,5 +1,6 @@
 ---
 title: Dọn ảnh không dùng khỏi Thư viện
+nav_title: Dọn ảnh không dùng
 description: Quét ảnh không còn nơi nào dùng, xem danh sách và dung lượng sẽ giải phóng, bỏ chọn ảnh muốn giữ rồi xoá hoặc chuyển vào thùng rác.
 ---
 

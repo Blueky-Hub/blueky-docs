@@ -1,5 +1,6 @@
 ---
 title: Đọc và ghi hồ sơ thương hiệu qua MCP
+nav_title: Đọc và ghi qua MCP
 description: Hai ability MCP của Blueky cho Claude đọc và cập nhật hồ sơ thương hiệu: tham số, quyền cần có, phần nào đổi được và những lưu ý khi ghi màu, người tạo.
 ---
 

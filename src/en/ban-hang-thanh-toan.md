@@ -1,5 +1,6 @@
 ---
 title: Manage payments in the Payments tab
+nav_title: Manage payments
 description: See, filter and handle each payment: copy the link, email it again, mark it as paid, cancel, reopen, or re-run the actions that follow a payment.
 ---
 

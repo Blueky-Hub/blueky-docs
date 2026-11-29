@@ -1,5 +1,6 @@
 ---
 title: Community and course number shortcodes
+nav_title: Number shortcodes
 description: A table of shortcodes that show member, post, course, student and progress numbers on a WordPress page, with a Copy button and a 5-minute cache.
 ---
 

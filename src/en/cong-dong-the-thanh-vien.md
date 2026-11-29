@@ -1,5 +1,6 @@
 ---
 title: Member tags, tagging and opening spaces by tag
+nav_title: Member tags
 description: Create tags with a name and color, add them to members, let a tag open spaces or courses on its own and show page content only to people with a tag.
 ---
 

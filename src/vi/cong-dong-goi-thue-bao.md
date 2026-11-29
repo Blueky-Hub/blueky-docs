@@ -1,5 +1,6 @@
 ---
 title: Gói thuê bao mở space và khoá học tự động
+nav_title: Gói thuê bao
 description: Gắn space hoặc khoá học vào gói thuê bao Blueky Lite để khách trả phí tự vào cộng đồng và tự bị gỡ ra khi thuê bao tạm khoá hoặc kết thúc.
 ---
 

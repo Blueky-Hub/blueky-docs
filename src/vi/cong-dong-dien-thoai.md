@@ -1,5 +1,6 @@
 ---
 title: Điện thoại kiểu ứng dụng và Tin nhắn ở đầu trang
+nav_title: Giao diện điện thoại
 description: Bật giao diện điện thoại kiểu ứng dụng, mời bạn bè và đưa biểu tượng Tin nhắn lên đầu trang cho thành viên đã đăng nhập.
 ---
 

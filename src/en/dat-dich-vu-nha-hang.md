@@ -1,5 +1,6 @@
 ---
 title: Restaurants: opening hours, capacity and table booking
+nav_title: Restaurants
 description: Create one post per restaurant or branch and set opening hours, time step, capacity and maximum party size so the table form only shows times with room.
 ---
 

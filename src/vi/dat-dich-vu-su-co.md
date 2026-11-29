@@ -1,5 +1,6 @@
 ---
 title: Xử lý lỗi đặt chỗ thường gặp
+nav_title: Lỗi thường gặp
 description: Gặp thông báo lỗi trên form đặt tour, đặt bàn, gọi món hay màn báo giá? Xem nguyên nhân thật của từng thông báo và các bước sửa theo từng trường hợp.
 ---
 

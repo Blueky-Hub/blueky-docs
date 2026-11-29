@@ -1,5 +1,6 @@
 ---
 title: Bảng tin gọn, nút Đăng bài và bình luận
+nav_title: Bảng tin và bình luận
 description: Bật Bảng tin gọn, nút Đăng bài, thanh soạn thảo, lưu và chia sẻ bình luận, thông báo gọn, khung Giới thiệu cho cổng cộng đồng.
 ---
 

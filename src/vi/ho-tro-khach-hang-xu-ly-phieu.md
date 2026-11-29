@@ -1,5 +1,6 @@
 ---
 title: Xử lý phiếu hỗ trợ: xem, trả lời và giao phiếu
+nav_title: Xử lý phiếu hỗ trợ
 description: Mở danh sách phiếu, lọc phiếu cần trả lời, gửi trả lời cho khách hàng, ghi chú nội bộ cho đồng nghiệp và giao phiếu cho người khác.
 ---
 

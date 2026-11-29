@@ -1,5 +1,6 @@
 ---
 title: Open a second language in 10 minutes
+nav_title: Quick start
 description: Follow the 5-screen guide and the 3-stage journey to give your site a second language, translate the home page into a draft and see it as a visitor.
 ---
 

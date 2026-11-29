@@ -53,6 +53,9 @@ const quality = (l, f, key, fmText, body) => {
   const status = field('status') || 'publish';
   const title = field('title');
   const desc = field('description');
+  const navTitle = field('nav_title');
+  if (!navTitle) warns.push(`${at}: no nav_title (short sidebar name, at most 5 words)`);
+  else if (navTitle.split(/\s+/).length > 5) warns.push(`${at}: nav_title has ${navTitle.split(/\s+/).length} words (at most 5)`);
   const dup = (kind, value) => {
     if (!value) return;
     const k = l + '|' + value.toLowerCase();

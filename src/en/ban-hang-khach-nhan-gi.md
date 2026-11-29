@@ -1,5 +1,6 @@
 ---
 title: What customers see and get when they pay
+nav_title: What customers get
 description: The payment page with its VietQR code, the customer's subscription page and the emails Sales sends, when each one goes out and how to switch them off.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Link xem trước bản nháp và tự đăng bài lỡ lịch
+nav_title: Link xem trước bản nháp
 description: Gửi link xem trước cho người chưa đăng nhập duyệt bản nháp, đặt số ngày hết hạn, và để Blueky tự đăng các bài hẹn giờ mà WP-Cron bỏ lỡ.
 ---
 

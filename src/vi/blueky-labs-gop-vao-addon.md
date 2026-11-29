@@ -1,5 +1,6 @@
 ---
 title: Gửi gộp thử nghiệm vào addon
+nav_title: Gộp vào addon
 description: Khi một thử nghiệm có hiệu quả, bấm Gửi gộp để người gộp đưa mã vào addon; theo dõi Chờ gộp, Cần sửa, Đã gộp và dùng Copy cho LLM.
 ---
 

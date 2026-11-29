@@ -1,5 +1,6 @@
 ---
 title: Change site-wide fonts, colors and buttons
+nav_title: Fonts, colors, buttons
 description: Read and write Blocksy site-wide Customizer options such as fonts, palette, buttons and radius, with key and value type checks before writing.
 ---
 

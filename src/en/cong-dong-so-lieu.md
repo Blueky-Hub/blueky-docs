@@ -1,5 +1,6 @@
 ---
 title: Community numbers and the online dot
+nav_title: Community numbers
 description: Show a Members, Online, Admins row in the About card and a green dot on the avatars of people who were in the community in the last minutes.
 ---
 

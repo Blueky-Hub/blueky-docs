@@ -1,5 +1,6 @@
 ---
 title: Nút Live chat: biểu tượng, màu, vị trí và liên kết mở chat
+nav_title: Nút chat
 description: Chỉnh nút chat nổi: cách mở, biểu tượng, chữ, màu, hiệu ứng, vị trí, thiết bị, và dùng liên kết hoặc shortcode để mở chat từ nút khác.
 ---
 

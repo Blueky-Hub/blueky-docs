@@ -1,5 +1,6 @@
 ---
 title: Nhân bản trang, bài và thay tệp trong Thư viện
+nav_title: Nhân bản và thay tệp
 description: Bật Nhân bản trang, bài để tạo bản nháp từ nội dung có sẵn, và Thay tệp trong Thư viện để đổi tệp mà vẫn giữ ID và link.
 ---
 

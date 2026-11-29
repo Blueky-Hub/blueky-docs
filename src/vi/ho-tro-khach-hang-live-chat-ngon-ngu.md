@@ -1,5 +1,6 @@
 ---
 title: Live chat đa ngôn ngữ: cài đặt riêng cho mỗi ngôn ngữ
+nav_title: Đa ngôn ngữ
 description: Mỗi ngôn ngữ của site có thể có kênh, nút, quà và lời mời riêng. Chọn ngôn ngữ chính, thêm hoặc xoá bộ ngôn ngữ và sửa chữ có sẵn trong 13 ngôn ngữ.
 ---
 

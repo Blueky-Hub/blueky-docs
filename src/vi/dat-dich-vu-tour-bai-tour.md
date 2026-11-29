@@ -1,5 +1,6 @@
 ---
 title: Bài tour và nội dung trang tour
+nav_title: Bài tour
 description: Tạo mỗi tour một bài, điền giới thiệu, lịch trình, mục bao gồm và hỏi đáp để Blueky tự dựng trang tour kèm form đặt tour ở cột bên phải.
 ---
 

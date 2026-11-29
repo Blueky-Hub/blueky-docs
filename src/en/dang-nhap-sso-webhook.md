@@ -1,5 +1,6 @@
 ---
 title: Tell apps about changes with webhooks
+nav_title: Webhooks
 description: Set a webhook address on a Server app so the site tells it at once when a member changes role, space, course or profile, is blocked or deleted, and test it.
 ---
 

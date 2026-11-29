@@ -1,5 +1,6 @@
 ---
 title: Giá, ngày, điểm đón và dịch vụ thêm của tour
+nav_title: Giá và dịch vụ thêm
 description: Nhập bậc giá tour riêng, giá ghép đoàn, giá trẻ em, giới hạn khách, giờ khởi hành, điểm đón và dịch vụ thêm trong hộp Blueky Tour Booking.
 ---
 

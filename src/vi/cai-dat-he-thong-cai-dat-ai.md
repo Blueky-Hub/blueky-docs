@@ -1,5 +1,6 @@
 ---
 title: Nhập khoá API cho Cài đặt AI
+nav_title: Cài đặt AI
 description: Dán khoá API của Anthropic, Google hoặc OpenAI một lần ở Cài đặt AI để mọi plugin dùng chung, kiểm tra khoá đã dùng được chưa và giữ khoá an toàn.
 ---
 

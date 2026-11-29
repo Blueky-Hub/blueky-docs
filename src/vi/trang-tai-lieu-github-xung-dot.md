@@ -1,5 +1,6 @@
 ---
 title: Xung đột và việc xoá khi đồng bộ GitHub
+nav_title: Xung đột khi đồng bộ
 description: Hiểu bên nào thắng khi cả site và GitHub cùng sửa một bài, xử lý khung Cần bạn xử lý, bản nháp được giữ và cách xoá tệp hoặc bài an toàn.
 ---
 

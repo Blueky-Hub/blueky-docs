@@ -1,5 +1,6 @@
 ---
 title: Sales settings: test mode, emails, subscriptions
+nav_title: General settings
 description: The general Sales settings: test mode, code prefix, customer emails, who is told when money arrives, and the due, grace and end periods of subscriptions.
 ---
 

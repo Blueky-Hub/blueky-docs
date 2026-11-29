@@ -1,5 +1,6 @@
 ---
 title: Khách đọc tài liệu ngoài site
+nav_title: Đọc tài liệu trên web
 description: Xem thanh bên, mục lục Ý chính bài viết, bản đồ liên kết, tìm Ctrl K và các nút khách dùng khi đọc tài liệu tại /docs/.
 ---
 

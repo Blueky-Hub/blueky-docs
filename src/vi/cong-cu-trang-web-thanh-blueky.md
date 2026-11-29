@@ -1,5 +1,6 @@
 ---
 title: Thanh Blueky ngoài trang web
+nav_title: Thanh Blueky
 description: Thanh nổi ở đáy trang khi bạn đăng nhập, để về quản trị, sửa trang đang xem, xem như khách, xem trên điện thoại và thu gọn khi cần.
 ---
 

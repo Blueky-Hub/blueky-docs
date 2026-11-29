@@ -1,5 +1,6 @@
 ---
 title: Export and import Blueky settings
+nav_title: Export and import
 description: Download the settings of Blueky and its addons into one JSON file, review it, import it on another site, undo the last import and see what does not travel.
 ---
 

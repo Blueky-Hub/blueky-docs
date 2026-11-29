@@ -1,5 +1,6 @@
 ---
 title: Bước 1: Thương hiệu, ngành và giới thiệu
+nav_title: Thương hiệu và ngành
 description: Nhập tên, slogan, ngành, mô tả site và giới thiệu nhanh ở bước Bạn là ai, hoặc lấy sẵn từ Tiêu đề, Khẩu hiệu và trang Giới thiệu đang có.
 ---
 

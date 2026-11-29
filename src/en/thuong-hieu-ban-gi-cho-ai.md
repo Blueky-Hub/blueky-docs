@@ -1,5 +1,6 @@
 ---
 title: Step 2: Product, customer and what makes you different
+nav_title: Product and customers
 description: Pick featured products and describe the target customer, their pain, what makes you different and true stories so AI writes for the right people.
 ---
 

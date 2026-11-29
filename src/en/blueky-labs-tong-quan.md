@@ -1,5 +1,6 @@
 ---
 title: "Blueky Labs: try ideas on your live site"
+nav_title: Overview
 description: Blueky Labs lets you try a CSS, JS or PHP change on your live site, measure it, go back to an older version and send what works to be merged into an addon.
 ---
 

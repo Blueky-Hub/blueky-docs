@@ -1,5 +1,6 @@
 ---
 title: Sửa trường nhập của Tour trong ACF
+nav_title: Trường nhập trong ACF
 description: Chuyển ba nhóm ô nhập của Tour sang ACF để đổi nhãn, thứ tự và thêm bớt ô mà bản cập nhật addon không ghi đè, hoặc quay về mặc định khi cần.
 ---
 

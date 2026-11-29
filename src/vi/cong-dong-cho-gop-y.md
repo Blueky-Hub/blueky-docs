@@ -1,5 +1,6 @@
 ---
 title: Chờ góp ý, theo dõi bài cần người hướng dẫn
+nav_title: Chờ góp ý
 description: Gắn nhãn Chờ góp ý cho bài ở các chủ đề nộp bài, hỏi đáp để người hướng dẫn thấy bài nào chưa trả lời và đánh dấu đã giải quyết.
 ---
 

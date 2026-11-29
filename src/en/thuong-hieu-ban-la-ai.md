@@ -1,5 +1,6 @@
 ---
 title: Step 1: Brand, industry and intro
+nav_title: Brand and industry
 description: Enter your name, slogan, industry, site description and quick intro in the Who you are step, or pull them from the Site Title, Tagline and About page.
 ---
 

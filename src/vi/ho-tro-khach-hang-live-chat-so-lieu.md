@@ -1,5 +1,6 @@
 ---
 title: Số liệu Live chat: lượt mở, bấm quà, liên hệ và đơn hàng
+nav_title: Số liệu
 description: Đọc thẻ Số liệu của Live chat: bốn số chính, hành trình khách truy cập qua 5 nhóm, biểu đồ 14 ngày và cách mỗi con số được đếm.
 ---
 

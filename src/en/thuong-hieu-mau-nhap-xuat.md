@@ -1,5 +1,6 @@
 ---
 title: Profile template, Copy Markdown, JSON export and import
+nav_title: Template and export
 description: Download a Google Docs, Word or Markdown profile template to fill in first, copy the profile as Markdown, and export or import JSON to back it up or move it.
 ---
 

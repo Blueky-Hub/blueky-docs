@@ -1,5 +1,6 @@
 ---
 title: Labs report on speed and measurements
+nav_title: Labs report
 description: "The Report tab of Blueky Labs sums up experiments in progress, waiting and merged, the time of one round and the measurable rate; download CSV or copy for AI."
 ---
 

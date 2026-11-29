@@ -1,5 +1,6 @@
 ---
 title: Tổng quan Thư viện và hình ảnh
+nav_title: Tổng quan
 description: Nơi quản lý ảnh và video của site: tải lên, lọc, sửa mô tả, dọn ảnh không dùng, tự nén ảnh sang WebP và chèn album vào trang.
 ---
 

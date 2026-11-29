@@ -28,3 +28,10 @@ Cài đặt               (trang đơn hoặc nhóm nhỏ: cài plugin, License 
 2. Viết vi trước, rồi en (cùng khoá, cùng cấu trúc). Không chụp ảnh, không chèn ảnh (chưa có); không bịa số liệu, giá, mặc định.
 3. Thêm nhóm vào `docs.config.json`, chạy `node scripts/validate.mjs` trong kho docs, sửa lỗi và cảnh báo.
 4. Đối chiếu cuối: mỗi tab/trang/tính năng trong danh sách có đúng một trang (hoặc một đoạn có tiêu đề) nhắc tên nhãn thật.
+
+## Tên ở sidebar (`nav_title`)
+- Sidebar và nút Trước/Kế tiếp dùng `nav_title`, không dùng `title`. **Tối đa 5 chữ** (cả vi và en), ngắn mà đủ nghĩa như tài liệu của Claude: cụm danh từ hoặc động từ + đối tượng ("Cài đặt", "Gửi yêu cầu hỗ trợ", "Link xem trước"), không dấu hai chấm, không câu phụ, không lặp tên nhóm cha.
+- Mục đầu tiên: `Introduction` / `Giới thiệu`; mục kế: `Installation` / `Cài đặt`.
+- Nhóm (trang cha rỗng) cũng có `nav_title`; bài Tổng quan của mọi nhóm dùng `Overview` / `Tổng quan`.
+- Nếu là tên một màn hình, tab hoặc cài đặt thì dùng đúng nhãn giao diện (`docs/ui-inventory/`). `title` vẫn dài đủ cho H1 và SEO.
+- `nav_title` cần Blueky Docs 0.1.56 trở lên (đồng bộ đọc và ghi khoá này).

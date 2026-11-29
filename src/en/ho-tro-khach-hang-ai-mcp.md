@@ -1,5 +1,6 @@
 ---
 title: Manage support tickets with an AI assistant over MCP
+nav_title: AI assistant via MCP
 description: Five MCP abilities let an AI assistant read support settings, list and read tickets, draft replies, leave internal notes and update tickets.
 ---
 

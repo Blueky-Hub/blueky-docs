@@ -1,5 +1,6 @@
 ---
 title: Tổng quan Blueky Support: phiếu hỗ trợ và live chat
+nav_title: Tổng quan
 description: Blueky Support gom phiếu hỗ trợ, cổng dành cho khách hàng và live chat vào một nơi. Xem addon làm được gì và nên bắt đầu từ trang nào.
 ---
 

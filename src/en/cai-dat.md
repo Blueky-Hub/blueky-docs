@@ -1,5 +1,6 @@
 ---
 title: Install and activate Blueky
+nav_title: Installation
 description: Install the Blueky plugin, enter your License Key, turn on the addons you need and connect AI to your site. Takes about ten minutes.
 ---
 

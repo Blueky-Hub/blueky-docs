@@ -1,5 +1,6 @@
 ---
 title: Update Blueky and its addons safely
+nav_title: Safe updates
 description: Check for updates, update one Blueky plugin or all of them, learn how 12-hour auto-updates work and how Blueky restores a plugin after an interrupted update.
 ---
 

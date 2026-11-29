@@ -1,5 +1,6 @@
 ---
 title: Cập nhật Blueky và addon an toàn
+nav_title: Cập nhật an toàn
 description: Kiểm tra bản mới, cập nhật từng plugin Blueky hoặc tất cả, hiểu tự cập nhật 12 giờ một lần và cách Blueky khôi phục plugin khi cập nhật bị ngắt.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Docs structure and the Truth vault
+nav_title: Docs structure
 description: Use the drag-and-drop tree to create doc sets, add docs, set the order, nest sub-pages and edit the whole vault as a Markdown outline.
 ---
 

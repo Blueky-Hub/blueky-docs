@@ -1,5 +1,6 @@
 ---
 title: "General settings: site info and homepage"
+nav_title: Site info and homepage
 slug: general-website-settings
 description: Fill in the site name, tagline, admin email, language and time zone under Site info, then pick the homepage and posts per page under Homepage and display.
 ---

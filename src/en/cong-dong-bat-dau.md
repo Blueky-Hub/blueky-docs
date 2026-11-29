@@ -1,5 +1,6 @@
 ---
 title: Get started with Blueky Community
+nav_title: Get started
 description: Check the requirements, open the Community page in Blueky, turn on your first block in Experience, then preview the portal with View as.
 ---
 

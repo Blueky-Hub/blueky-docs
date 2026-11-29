@@ -1,5 +1,6 @@
 ---
 title: Tổng quan giao diện Blocksy
+nav_title: Tổng quan
 description: Nhờ AI chỉnh header, footer, màu, font và CSS của site dùng theme Blocksy qua Blueky, có sao lưu tự động và khôi phục được.
 ---
 

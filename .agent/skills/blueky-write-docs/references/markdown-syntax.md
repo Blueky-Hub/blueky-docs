@@ -17,7 +17,7 @@ hide_toc: true
 ## First section
 ```
 
-Keys: `title` (required); `slug` (URL slug, default = file name); `status` (`publish` default, `draft`, `private`, `pending`); `description` (shown under the title and used for SEO); `icon` (name from the list at the end); `hide_toc` (`true` hides the table of contents). Other keys (`seo_title`, `seo_description`, `related`, …) are kept and written back untouched. Never put comments after a value: everything after the colon is the value.
+Keys: `title` (required); `slug` (URL slug, default = file name); `status` (`publish` default, `draft`, `private`, `pending`); `nav_title` (short name in the sidebar and Previous/Next links, at most 5 words; the page keeps `title` as its H1), `description` (shown under the title and used for SEO); `icon` (name from the list at the end); `hide_toc` (`true` hides the table of contents). Other keys (`seo_title`, `seo_description`, `related`, …) are kept and written back untouched. Never put comments after a value: everything after the colon is the value.
 
 Do not repeat the title as `# H1`; start at `##`. Frontmatter values: plain text, `true`/`false`, or `[a, b]`. Quote text that contains `:` or starts with a symbol (`"Fix: the thing"`).
 

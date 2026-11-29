@@ -1,5 +1,6 @@
 ---
 title: Write posts in Markdown inside the community portal
+nav_title: Write in Markdown
 description: Administrators write posts in Markdown with syntax coloring, preview and saved drafts, then insert them into the FluentCommunity Create post box.
 ---
 

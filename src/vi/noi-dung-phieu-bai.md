@@ -1,5 +1,6 @@
 ---
 title: "Phễu nội dung: bài viết theo ba tầng Biết, Tin, Yêu"
+nav_title: Phễu nội dung
 description: Chia bài viết thành các phễu, mỗi phễu có ba tầng Biết, Tin, Yêu, nối bài này tới bài kia và dẫn người đọc về đúng trang bán hàng.
 ---
 

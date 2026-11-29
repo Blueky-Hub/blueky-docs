@@ -1,5 +1,6 @@
 ---
 title: Hồ sơ của bạn: tên, mật khẩu và ngôn ngữ quản trị
+nav_title: Hồ sơ của bạn
 description: Chỉnh tên hiển thị, tiểu sử, mật khẩu, màu quản trị và ngôn ngữ của riêng bạn, và bật công cụ Markdown cho AI ở trang Hồ sơ của bạn.
 ---
 

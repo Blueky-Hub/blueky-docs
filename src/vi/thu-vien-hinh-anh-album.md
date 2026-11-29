@@ -1,5 +1,6 @@
 ---
 title: Album ảnh và video trong trang
+nav_title: Album ảnh và video
 description: Chèn khối Album ảnh và video để hiện ảnh, video YouTube, TikTok, Vimeo, Loom... trong một khung lớn với hàng ảnh nhỏ bên dưới để chọn.
 ---
 

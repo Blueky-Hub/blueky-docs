@@ -1,5 +1,6 @@
 ---
 title: "Danh sách dạng bảng: lọc và xử lý hàng loạt"
+nav_title: Danh sách dạng bảng
 description: Lọc theo trạng thái và phễu, tìm theo tiêu đề hoặc nội dung rồi xuất bản, chuyển về nháp, xoá hoặc khôi phục nhiều mục trong một lần.
 ---
 

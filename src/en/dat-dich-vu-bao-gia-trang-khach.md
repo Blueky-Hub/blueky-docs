@@ -1,5 +1,6 @@
 ---
 title: The customer's quote page: view, accept and pay
+nav_title: Customer page
 description: See what customers see when they open a quote or invoice link, how they accept a quote with their name, pay a deposit or in full, and manage a subscription.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Trang Cài đặt: Bắt đầu từ đây và cột cài đặt
+nav_title: Trang Cài đặt
 description: Trang Cài đặt gom mọi cài đặt của site: khung Bắt đầu từ đây, thẻ theo nhóm, cột cài đặt bên trái và chấm đỏ báo cập nhật hoặc thiếu mã bản quyền.
 ---
 

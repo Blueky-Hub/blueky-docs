@@ -1,5 +1,6 @@
 ---
 title: What Blueky does in the background to keep the site fast
+nav_title: Background tasks
 description: Blueky clears the page cache when the design changes, slims post lists, loads its screens faster and moves addons to new folder names on its own.
 ---
 

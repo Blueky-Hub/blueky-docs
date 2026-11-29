@@ -1,5 +1,6 @@
 ---
 title: Handle tickets: view, reply and assign
+nav_title: Handle tickets
 description: Open the ticket list, filter tickets that need a reply, answer customers, leave internal notes for your team and hand a ticket to someone else.
 ---
 

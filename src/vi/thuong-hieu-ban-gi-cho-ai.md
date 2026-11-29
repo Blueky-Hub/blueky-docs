@@ -1,5 +1,6 @@
 ---
 title: Bước 2: Sản phẩm, khách hàng và điểm khác biệt
+nav_title: Sản phẩm và khách hàng
 description: Chọn sản phẩm nổi bật, khai báo khách hàng mục tiêu, nỗi đau, điểm khác biệt và câu chuyện thật để AI viết đúng người, đúng việc, không bịa.
 ---
 

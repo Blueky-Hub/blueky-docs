@@ -1,5 +1,6 @@
 ---
 title: What data apps receive when someone signs in
+nav_title: Data apps receive
 description: The full list of fields Blueky SSO sends an app per scope, where each comes from, when it is included and what is never sent.
 ---
 

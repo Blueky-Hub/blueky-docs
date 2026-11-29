@@ -1,5 +1,6 @@
 ---
 title: Dọn WordPress: các công tắc và cách hoạt động
+nav_title: Các công tắc dọn dẹp
 description: Dọn WordPress là trang cài đặt gom các công tắc an toàn và gọn quản trị của Blueky; xem cách mở, lưu, nhường plugin ASE và FluentAuth.
 ---
 

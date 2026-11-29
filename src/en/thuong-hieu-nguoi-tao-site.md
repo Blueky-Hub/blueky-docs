@@ -1,5 +1,6 @@
 ---
 title: Site creator and co-creators
+nav_title: Site creators
 description: Introduce the people behind the site: pick the account, photo, role, bio, credentials and links, and add up to 10 co-creators for your About page.
 ---
 

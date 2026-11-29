@@ -1,5 +1,6 @@
 ---
 title: Live chat channels: WhatsApp, Messenger, Zalo and more
+nav_title: Contact channels
 description: Add up to 10 messaging channels to Live chat, know what to enter for each, reorder them, highlight one, and set custom text and ready-made messages.
 ---
 

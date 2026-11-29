@@ -1,5 +1,6 @@
 ---
 title: Multilingual Live chat: settings for each language
+nav_title: Multilingual
 description: Each site language can have its own channels, button, gift and invite. Pick the main language, add or remove a set and edit built-in texts in 13 languages.
 ---
 

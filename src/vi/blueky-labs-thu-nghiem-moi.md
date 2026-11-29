@@ -1,5 +1,6 @@
 ---
 title: Tạo thử nghiệm mới trong Blueky Labs
+nav_title: Tạo thử nghiệm mới
 description: "Tạo một thử nghiệm CSS, JS, PHP hoặc HTML: chọn loại mã và addon, dán mã, ghi một dòng mô tả thay đổi rồi bấm Lưu và bật để chạy trên site thật."
 ---
 

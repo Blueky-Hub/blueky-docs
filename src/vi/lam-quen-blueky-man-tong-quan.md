@@ -1,5 +1,6 @@
 ---
 title: Màn Tổng quan của Blueky: việc cần làm và số liệu
+nav_title: Màn Tổng quan
 slug: blueky-one-dashboard
 description: Màn Tổng quan là trang đầu của Blueky: việc còn thiếu, số addon, module, cập nhật, kết nối AI và bảng plugin đang chạy trên site.
 ---

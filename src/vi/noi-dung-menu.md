@@ -1,5 +1,6 @@
 ---
 title: "Menu: tạo menu và chọn chỗ hiện trên site"
+nav_title: Menu
 description: Tạo menu mới, thêm sẵn các trang chính, bật chỗ hiện như đầu trang, chân trang hay điện thoại, và làm menu riêng cho từng ngôn ngữ.
 ---
 

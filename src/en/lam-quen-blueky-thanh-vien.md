@@ -1,5 +1,6 @@
 ---
 title: Members: invite people, change roles, remove access
+nav_title: Members
 description: Manage who can sign in to your site: see the list, add new users, change roles, remove access and pick the lowest role that does the job.
 ---
 

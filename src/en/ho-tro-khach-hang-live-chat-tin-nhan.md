@@ -1,5 +1,6 @@
 ---
 title: Where Live chat messages go: tickets, email and FluentCRM
+nav_title: Where messages go
 description: When a visitor leaves a message in the chat box it becomes a support ticket or an email to you, and can be saved to FluentCRM with a tag.
 ---
 

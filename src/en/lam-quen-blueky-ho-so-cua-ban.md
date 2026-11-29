@@ -1,5 +1,6 @@
 ---
 title: Your profile: name, password and admin language
+nav_title: Your profile
 description: Edit your display name, bio, password, admin colors and language, and turn on the Markdown tools for AI, all on the Your profile page.
 ---
 

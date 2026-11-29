@@ -1,5 +1,6 @@
 ---
 title: Translate pages with AI into drafts
+nav_title: Translate with AI
 description: Connect AI, set the voice and model, then translate a page into a draft in parts; learn to continue after an error and to translate a draft again.
 ---
 

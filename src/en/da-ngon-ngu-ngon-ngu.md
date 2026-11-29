@@ -1,5 +1,6 @@
 ---
 title: Add, remove and change the main language
+nav_title: Manage languages
 description: Add a language in the Languages panel, remove one you no longer use and set the main language; understand /code/ addresses and what happens to content.
 ---
 

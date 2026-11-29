@@ -1,5 +1,6 @@
 ---
 title: Việc cần làm trước khi bật SEO
+nav_title: Việc cần làm trước SEO
 slug: essential-website-setup-before-seo
 description: Danh sách kiểm tra gồm hồ sơ thương hiệu, thông tin trang web, trang chủ, hiển thị với Google và đường dẫn để SEO có nền tốt trước khi bạn chỉnh tiêu đề, mô tả.
 ---

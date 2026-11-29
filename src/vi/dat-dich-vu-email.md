@@ -1,5 +1,6 @@
 ---
 title: Email Blueky Booking gửi đi khi nào và tới ai
+nav_title: Email gửi đi
 description: Danh sách email khách và quản trị nhận khi có đơn mới, xác nhận, huỷ, báo giá, hoá đơn, nhắc ngày đi tour, cùng chỗ nhập địa chỉ nhận thông báo.
 ---
 

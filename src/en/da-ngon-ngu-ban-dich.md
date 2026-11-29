@@ -1,5 +1,6 @@
 ---
 title: Create and manage translations of each page
+nav_title: Manage translations
 description: Use the Language box, the Language column and the filter to add translations, follow Missing, Draft, Published and Needs update, and detach a version.
 ---
 

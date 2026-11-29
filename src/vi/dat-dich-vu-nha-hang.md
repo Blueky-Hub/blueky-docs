@@ -1,5 +1,6 @@
 ---
 title: Nhà hàng: giờ mở cửa, sức chứa và đặt bàn
+nav_title: Nhà hàng
 description: Tạo mỗi nhà hàng hoặc chi nhánh một bài, đặt giờ mở cửa, bước giờ, sức chứa và số khách tối đa để form đặt bàn chỉ hiện những giờ còn chỗ.
 ---
 

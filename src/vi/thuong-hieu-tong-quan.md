@@ -1,5 +1,6 @@
 ---
 title: Hồ sơ thương hiệu: điền một lần, dùng mãi
+nav_title: Tổng quan
 slug: configure-brand-identity-website
 description: Hồ sơ thương hiệu lưu tên, logo, màu, sản phẩm và giọng của site để AI viết đúng chất và màu chủ đạo áp cho cả site. Bắt đầu từ đâu, điền gì.
 ---

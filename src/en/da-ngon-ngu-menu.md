@@ -1,5 +1,6 @@
 ---
 title: A separate menu for each language
+nav_title: Menus per language
 description: Create a menu for one language in the Blueky Menus screen, or share the main menu so its links switch to each page's translation by themselves.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Tạo yêu cầu thanh toán
+nav_title: Tạo yêu cầu thanh toán
 description: Nhập số tiền, nội dung và thông tin khách rồi tạo yêu cầu thanh toán một lần hoặc định kỳ, gửi link cho khách qua email hoặc tin nhắn.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Publishing process: the Ideas, Write, Edit board"
+nav_title: Publishing process
 slug: write-and-publish-blog-posts
 description: Follow each article through the three columns Ideas, Write and Edit on a drag-and-drop board, share a preview link and publish when it has images and content.
 ---

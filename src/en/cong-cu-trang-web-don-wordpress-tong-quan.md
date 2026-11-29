@@ -1,5 +1,6 @@
 ---
 title: WordPress clean-up: switches and how they work
+nav_title: Clean-up switches
 description: WordPress clean-up is the Blueky settings page of safe and quieter-admin switches; learn how to open and save it and how it defers to ASE and FluentAuth.
 ---
 

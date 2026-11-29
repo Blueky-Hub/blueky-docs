@@ -1,5 +1,6 @@
 ---
 title: Tổng quan Trang tài liệu
+nav_title: Tổng quan
 description: Blueky Docs dựng trang tài liệu có mục lục, tìm kiếm Ctrl K và đồng bộ GitHub; xem nó làm được gì và bắt đầu từ đâu.
 ---
 

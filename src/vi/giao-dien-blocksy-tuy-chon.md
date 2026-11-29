@@ -1,5 +1,6 @@
 ---
 title: Đổi font, màu và nút toàn site Blocksy
+nav_title: Font, màu và nút
 description: Đọc và ghi các tuỳ chọn Customizer toàn site của Blocksy như font, bảng màu, nút, bo góc, có kiểm tra khoá và kiểu giá trị trước khi ghi.
 ---
 

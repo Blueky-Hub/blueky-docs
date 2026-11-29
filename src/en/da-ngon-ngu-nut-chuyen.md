@@ -1,5 +1,6 @@
 ---
 title: Place the language switcher on your site
+nav_title: Language switcher
 description: Put the language switcher in a Blocksy header, a menu or a shortcode, choose its display style and understand the language hint for visitors.
 ---
 

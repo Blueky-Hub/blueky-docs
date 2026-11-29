@@ -1,5 +1,6 @@
 ---
 title: Tốc độ và sửa lỗi cho cổng cộng đồng
+nav_title: Tốc độ và sửa lỗi
 description: Bốn khối giúp cổng tải nhẹ hơn và sửa lỗi khi cộng đồng nằm trong thư mục con, gồm trình phát video, nạp khối, bản dịch, đường Tin nhắn.
 ---
 

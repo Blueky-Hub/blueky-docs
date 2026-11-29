@@ -1,5 +1,6 @@
 ---
 title: Việc Blueky tự làm ngầm cho site chạy nhanh
+nav_title: Tác vụ chạy ngầm
 description: Blueky tự xoá bộ nhớ đệm trang khi giao diện đổi, gọn danh sách bài, nạp nhanh màn Blueky và tự chuyển addon sang tên thư mục mới.
 ---
 

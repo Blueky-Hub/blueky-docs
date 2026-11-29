@@ -1,5 +1,6 @@
 ---
 title: "Cấu trúc trang: sắp xếp trang theo vai trò"
+nav_title: Cấu trúc trang
 slug: how-to-create-and-design-pages
 description: Xem mọi trang của site trong một cây kéo thả, chia thành Trang lõi và ba nhóm Biết, Tin, Yêu, rồi thêm, lồng và xuất bản trang tại chỗ.
 ---

@@ -1,5 +1,6 @@
 ---
 title: Trang báo giá của khách: xem, chấp nhận và thanh toán
+nav_title: Trang của khách
 description: Xem khách mở link báo giá hoặc hoá đơn thấy gì, chấp nhận báo giá bằng họ tên, trả cọc hay trả đủ, quản lý thuê bao, và khi nào link báo không khả dụng.
 ---
 

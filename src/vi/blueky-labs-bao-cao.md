@@ -1,5 +1,6 @@
 ---
 title: Báo cáo Labs về tốc độ và số đo
+nav_title: Báo cáo Labs
 description: Tab Báo cáo của Blueky Labs tổng hợp số thử nghiệm đang làm, chờ gộp, đã gộp, thời gian một vòng, tỉ lệ đo được và thư Labs; tải CSV hoặc copy cho AI.
 ---
 

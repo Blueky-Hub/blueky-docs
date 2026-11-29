@@ -1,5 +1,6 @@
 ---
 title: SEO and llms.txt for the docs site
+nav_title: SEO and llms.txt
 description: Docs adds meta descriptions, schema, a sitemap and llms.txt Markdown files so Google and AI read your docs more easily with no setup.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Field ACF: dịch riêng hay dùng chung"
+nav_title: Field ACF
 description: Chọn cho từng field ACF là mỗi ngôn ngữ một bản chữ riêng hay giống nhau ở mọi ngôn ngữ như giá, ngày, ảnh; biết điều gì bị ghi đè khi lưu.
 ---
 

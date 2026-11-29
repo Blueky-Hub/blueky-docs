@@ -1,5 +1,6 @@
 ---
 title: Edit the Blocksy footer with AI
+nav_title: Edit footer with AI
 description: Ask AI to change the rows, columns and widget content of the Blocksy footer. Blueky backs up before every write, widgets included, and can restore.
 ---
 

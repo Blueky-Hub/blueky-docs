@@ -1,5 +1,6 @@
 ---
 title: Site name, tagline and SEO titles per language
+nav_title: Site name and SEO
 description: Set the site name, tagline and SEO title templates for 404, search and archive pages per secondary language so tabs and Google show the right language.
 ---
 

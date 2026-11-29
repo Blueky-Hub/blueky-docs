@@ -1,5 +1,6 @@
 ---
 title: Kéo thả để sắp xếp và lồng trang trong cây
+nav_title: Kéo thả sắp xếp
 description: Dùng tay kéo hoặc bàn phím để đổi chỗ, lồng trang con và chuyển mục sang nhóm khác; thứ tự chỉ đổi trên site khi bạn bấm Lưu.
 ---
 

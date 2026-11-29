@@ -1,5 +1,6 @@
 ---
 title: Read and write the brand profile over MCP
+nav_title: Read and write via MCP
 description: Two Blueky MCP abilities let Claude read and update the brand profile: parameters, required permissions, what can change and cautions when writing colors.
 ---
 

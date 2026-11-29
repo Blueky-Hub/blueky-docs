@@ -1,5 +1,6 @@
 ---
 title: Blocksy theme overview
+nav_title: Overview
 description: Ask AI to change the header, footer, colors, fonts and CSS of a Blocksy site through Blueky, with automatic backups you can restore.
 ---
 

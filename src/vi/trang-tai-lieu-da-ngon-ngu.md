@@ -1,5 +1,6 @@
 ---
 title: Tài liệu nhiều ngôn ngữ
+nav_title: Tài liệu đa ngôn ngữ
 description: Khai báo ngôn ngữ, tạo bản dịch nháp từng bài hoặc cả cây, đặt tên bộ theo ngôn ngữ và bật tắt đa ngôn ngữ cho Trang tài liệu.
 ---
 

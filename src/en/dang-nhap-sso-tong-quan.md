@@ -1,5 +1,6 @@
 ---
 title: What SSO login is and where to start
+nav_title: Overview
 description: Use your WordPress site's accounts to sign in to your own apps, with roles passed along. See what Blueky SSO does and which pages to read first.
 ---
 

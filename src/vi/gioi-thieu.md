@@ -1,5 +1,6 @@
 ---
 title: Giới thiệu Blueky plugin và các addon
+nav_title: Giới thiệu
 description: Blueky plugin là bộ plugin WordPress gồm một plugin chính và bảy addon. Xem nó làm được gì, dành cho ai và nên đọc gì tiếp theo.
 ---
 

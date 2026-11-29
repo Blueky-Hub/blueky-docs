@@ -1,5 +1,6 @@
 ---
 title: Use AI and FunnelKit with Sales
+nav_title: AI and FunnelKit
 description: The MCP abilities that let an AI assistant create and handle payments, products and subscriptions, and the events and merge tags FunnelKit Automations uses.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: The Blueky Dashboard: to-do items and quick numbers
+nav_title: Dashboard
 slug: blueky-one-dashboard
 description: The Dashboard is the first Blueky page: what is still missing, your addon, module and update counts, the AI connection and the plugins running on your site.
 ---

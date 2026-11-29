@@ -1,5 +1,6 @@
 ---
 title: Brand in the WordPress admin
+nav_title: Admin branding
 description: Put your logo and brand color on the login page, a logo in the admin top bar and your own footer text with the Brand in admin box.
 ---
 

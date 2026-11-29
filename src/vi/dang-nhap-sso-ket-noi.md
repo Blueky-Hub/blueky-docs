@@ -1,5 +1,6 @@
 ---
 title: Địa chỉ kết nối và khoá ký cho lập trình viên
+nav_title: Địa chỉ kết nối
 description: Giải thích Discovery, Issuer, JWKS, Client ID, secret và khoá ký của Blueky SSO bằng lời thường, để chủ site và lập trình viên nối app nhanh.
 ---
 

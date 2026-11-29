@@ -1,5 +1,6 @@
 ---
 title: Kênh Live chat: WhatsApp, Messenger, Zalo và các kênh khác
+nav_title: Kênh liên hệ
 description: Thêm tối đa 10 kênh nhắn tin cho Live chat, biết cần nhập gì cho từng kênh, sắp xếp thứ tự, tô nổi, đặt chữ riêng và tin nhắn soạn sẵn.
 ---
 

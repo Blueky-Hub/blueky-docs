@@ -1,5 +1,6 @@
 ---
 title: Xem nhật ký thay đổi từng phiên bản
+nav_title: Nhật ký thay đổi
 description: Đọc nhật ký thay đổi của Blueky và các addon, lọc theo ngày bằng lịch chọn ngày, hiểu các nhãn Thêm, Sửa đổi, Sửa lỗi, Bỏ và mở đúng trang có thay đổi.
 ---
 

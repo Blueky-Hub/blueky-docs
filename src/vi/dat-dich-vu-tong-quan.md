@@ -1,5 +1,6 @@
 ---
 title: Blueky Booking là gì và bắt đầu từ đâu
+nav_title: Tổng quan
 description: Blueky Booking cho khách đặt tour, đặt bàn nhà hàng và đặt lịch tư vấn ngay trên site. Xem việc nó làm được, điều kiện cần và đọc gì trước.
 ---
 

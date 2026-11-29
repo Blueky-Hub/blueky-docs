@@ -1,5 +1,6 @@
 ---
 title: Media album for images and videos in a page
+nav_title: Image and video album
 description: Insert the Media album block to show images and YouTube, TikTok, Vimeo, Loom videos in one large frame with a row of thumbnails to pick from.
 ---
 

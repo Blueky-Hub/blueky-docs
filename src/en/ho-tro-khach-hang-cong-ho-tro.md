@@ -1,5 +1,6 @@
 ---
 title: Support portal: where customers send and follow tickets
+nav_title: Support portal
 description: The support portal is a standalone page where customers send requests and read replies. Set its address, colour and entry points from the shop or community.
 ---
 

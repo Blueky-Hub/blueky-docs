@@ -1,5 +1,6 @@
 ---
 title: "Table view: filter and handle items in bulk"
+nav_title: Table view
 description: Filter by status and funnel, search titles or content, then publish, move to draft, trash or restore many items in a single step.
 ---
 

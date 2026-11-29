@@ -1,5 +1,6 @@
 ---
 title: Clean feed, Post button and comments in the portal
+nav_title: Feed and comments
 description: Turn on the Clean feed, Post button, Formatting bar, saving and sharing comments, compact notifications and the About card for your community portal.
 ---
 

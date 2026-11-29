@@ -1,5 +1,6 @@
 ---
 title: Gọi món: thực đơn có giỏ hàng cho nhà hàng
+nav_title: Gọi món
 description: Chọn danh mục sản phẩm làm thực đơn của nhà hàng, bật hình thức ăn tại bàn, mang về hay giao hàng, rồi để khách gọi món và thanh toán qua WooCommerce.
 ---
 

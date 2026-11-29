@@ -1,5 +1,6 @@
 ---
 title: Dịch vụ tư vấn: lịch làm việc và khung giờ hẹn
+nav_title: Dịch vụ tư vấn
 description: Tạo mỗi dịch vụ tư vấn một bài, đặt giờ làm việc, thời lượng buổi, hình thức gặp và chủ đề để khách đặt lịch hẹn không bị trùng giờ.
 ---
 

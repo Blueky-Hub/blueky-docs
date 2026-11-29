@@ -1,5 +1,6 @@
 ---
 title: Đơn gọi món: theo dõi và chuyển trạng thái
+nav_title: Đơn gọi món
 description: Theo dõi đơn gọi món hôm nay, xem món, bàn, hình thức nhận và ghi chú, rồi bấm Đang làm, Xong hoặc Huỷ cho từng đơn. Cần WooCommerce.
 ---
 

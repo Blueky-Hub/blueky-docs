@@ -1,5 +1,6 @@
 ---
 title: Cách thu tiền, giữ chỗ và điều kiện WooCommerce
+nav_title: Thanh toán và giữ chỗ
 description: Biết từng loại đặt chỗ thu tiền qua WooCommerce hay Blueky Lite, khi nào cần WooCommerce, chỗ được giữ bao lâu và điều gì xảy ra khi khách không trả.
 ---
 

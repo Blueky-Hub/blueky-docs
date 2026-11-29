@@ -1,5 +1,6 @@
 ---
 title: Blueky Settings overview
+nav_title: Overview
 description: The Settings page holds every setting of your site in one place. See the groups, the first jobs to do and the guides that match each card.
 ---
 

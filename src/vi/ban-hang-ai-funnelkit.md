@@ -1,5 +1,6 @@
 ---
 title: Dùng AI và FunnelKit với Bán hàng
+nav_title: AI và FunnelKit
 description: Danh sách ability MCP để trợ lý AI tạo và xử lý khoản thanh toán, sản phẩm, thuê bao; và sự kiện cùng merge tag để FunnelKit Automations gửi email thuê bao.
 ---
 

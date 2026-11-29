@@ -1,5 +1,6 @@
 ---
 title: Xem thử, sửa và quay lại bản cũ của thử nghiệm
+nav_title: Xem thử và quay lại
 description: Trang chi tiết một thử nghiệm: xem thử trên máy tính và điện thoại, xem từng lần lưu, quay lại bản cũ, ghi chú quan sát và đánh dấu đã gộp.
 ---
 

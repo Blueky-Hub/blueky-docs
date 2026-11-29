@@ -1,5 +1,6 @@
 ---
 title: Sell paid courses with Buy now and QR
+nav_title: Sell courses
 description: Sell courses with a VietQR code through Blueky Lite, set the lock screen, course spaces and Upgrade button; once paid, learners join automatically.
 ---
 

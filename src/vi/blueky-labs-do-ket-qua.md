@@ -1,5 +1,6 @@
 ---
 title: Đo kết quả của một thử nghiệm trong Labs
+nav_title: Đo kết quả
 description: Khai báo sự kiện chính, phần trăm khách thấy thử nghiệm, mốc trước khi bật và hạn đo, rồi so nhóm có thử nghiệm với nhóm đối chứng.
 ---
 

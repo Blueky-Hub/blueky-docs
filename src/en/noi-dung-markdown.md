@@ -1,5 +1,6 @@
 ---
 title: Write posts and arrange the tree in Markdown
+nav_title: Write in Markdown
 description: Switch on the Markdown tools, edit each item in the Content (Markdown) tab and reorder the whole tree with the Markdown outline, also when AI writes for you.
 ---
 

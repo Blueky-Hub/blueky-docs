@@ -1,5 +1,6 @@
 ---
 title: Form đặt bàn và lịch hẹn của khách
+nav_title: Form cho khách
 description: Xem khách điền gì trên form đặt bàn hoặc lịch tư vấn, cách form chỉ hiện giờ còn chỗ, giới hạn chống spam và cách đặt form bằng shortcode bk_reservation.
 ---
 

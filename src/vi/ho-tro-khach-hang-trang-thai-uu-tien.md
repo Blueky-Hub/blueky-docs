@@ -1,5 +1,6 @@
 ---
 title: Trạng thái và mức ưu tiên của phiếu hỗ trợ
+nav_title: Trạng thái và ưu tiên
 description: Bảng ý nghĩa 6 trạng thái và 4 mức ưu tiên, nhãn nhân viên và khách hàng thấy, và các lần phiếu tự đổi trạng thái.
 ---
 

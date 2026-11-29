@@ -1,5 +1,6 @@
 ---
 title: Tổng quan Bán hàng: thu tiền bằng QR ngân hàng
+nav_title: Tổng quan
 description: Bán hàng (Blueky Lite) cho site không có WooCommerce thu tiền bằng mã VietQR, tự xác nhận khi tiền về và hỗ trợ sản phẩm, thuê bao, khách hàng.
 ---
 

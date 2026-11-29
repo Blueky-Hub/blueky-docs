@@ -1,5 +1,6 @@
 ---
 title: Roadmap page with the bkc_roadmap shortcode
+nav_title: Roadmap page
 description: Build a Roadmap page for members with stages, level rewards, next steps and companions using the bkc_roadmap shortcode and Gamify settings.
 ---
 

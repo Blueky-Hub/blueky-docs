@@ -1,5 +1,6 @@
 ---
 title: Sửa header Blocksy bằng AI
+nav_title: Sửa header bằng AI
 description: Nhờ AI đọc và sắp xếp lại header Blocksy: logo, menu, nút, header trong suốt hoặc dính. Mỗi lần sửa có sao lưu và khôi phục được.
 ---
 

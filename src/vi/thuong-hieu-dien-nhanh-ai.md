@@ -1,5 +1,6 @@
 ---
 title: Điền nhanh hồ sơ bằng AI từ văn bản hoặc link
+nav_title: Điền nhanh bằng AI
 description: Dán văn bản, link trang giới thiệu hoặc quét chính site để AI điền nháp hồ sơ thương hiệu. Bạn xem lại từng ô rồi mới bấm Lưu; AI không tự ghi.
 ---
 

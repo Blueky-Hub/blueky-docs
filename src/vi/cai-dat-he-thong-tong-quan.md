@@ -1,5 +1,6 @@
 ---
 title: Tổng quan trang Cài đặt Blueky
+nav_title: Tổng quan
 description: Trang Cài đặt gom mọi thiết lập của trang web ở một chỗ. Xem các cụm, việc nên làm trước và nhóm bài hướng dẫn tương ứng.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Thêm và quản lý app được đăng nhập
+nav_title: Quản lý app
 description: Thêm app, nhập địa chỉ quay về, chọn ai được đăng nhập và loại app, lấy secret, đổi secret hoặc xoá app trong mục App của Blueky SSO.
 ---
 

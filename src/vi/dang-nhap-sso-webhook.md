@@ -1,5 +1,6 @@
 ---
 title: Báo cho app khi thành viên thay đổi bằng webhook
+nav_title: Webhook
 description: Đặt địa chỉ webhook cho app loại Máy chủ để site báo ngay khi thành viên đổi vai trò, space, khoá học, hồ sơ, bị khoá hoặc bị xoá, và gửi thử.
 ---
 

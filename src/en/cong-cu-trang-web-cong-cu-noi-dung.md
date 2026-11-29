@@ -1,5 +1,6 @@
 ---
 title: Duplicate pages, posts and replace Library files
+nav_title: Duplicate and replace
 description: Switch on Duplicate pages and posts to make a draft from existing content, and Replace file in Library to swap a file but keep its ID and link.
 ---
 

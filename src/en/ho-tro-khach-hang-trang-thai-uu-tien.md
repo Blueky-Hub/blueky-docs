@@ -1,5 +1,6 @@
 ---
 title: Ticket statuses and priorities explained
+nav_title: Statuses and priorities
 description: What the 6 statuses and 4 priorities mean, the labels staff and customers see, and the moments a ticket changes status on its own.
 ---
 

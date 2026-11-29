@@ -1,5 +1,6 @@
 ---
 title: Chọn nội dung có bản dịch riêng từng tiếng
+nav_title: Nội dung cần dịch
 description: Chọn loại nội dung và chuyên mục được dịch, và quyết định giá, mùa, đặt cọc của tour giống nhau ở mọi tiếng hay không.
 ---
 

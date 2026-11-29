@@ -1,5 +1,6 @@
 ---
 title: Live chat là gì và cách bật nút chat trên site
+nav_title: Tổng quan
 description: Live chat là nút nổi đưa khách truy cập sang WhatsApp, Messenger, Zalo hoặc khung chat có trợ lý AI. Xem 3 chế độ và cách bật trong 4 bước.
 ---
 

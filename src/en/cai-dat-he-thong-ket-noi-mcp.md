@@ -1,5 +1,6 @@
 ---
 title: Connect Claude and AI agents to your site
+nav_title: MCP connection
 description: Install MCP Adapter and Enable Abilities for MCP, turn on Claude sign-in or use an Application Password for Claude Desktop, Code and Cursor, then see abilities.
 ---
 

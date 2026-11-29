@@ -1,5 +1,6 @@
 ---
 title: Tổng quan nhóm Nội dung của Blueky
+nav_title: Tổng quan
 description: Nhóm Nội dung gồm cây trang, phễu bài viết, quy trình xuất bản, menu và bộ khối. Xem từng phần làm gì và nên bắt đầu từ đâu.
 ---
 

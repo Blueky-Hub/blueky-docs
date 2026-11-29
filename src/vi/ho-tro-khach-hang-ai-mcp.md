@@ -1,5 +1,6 @@
 ---
 title: Quản lý phiếu hỗ trợ bằng trợ lý AI qua MCP
+nav_title: Trợ lý AI qua MCP
 description: Năm ability MCP cho phép trợ lý AI đọc cài đặt hỗ trợ, liệt kê và đọc phiếu, soạn trả lời, ghi chú nội bộ và cập nhật phiếu.
 ---
 

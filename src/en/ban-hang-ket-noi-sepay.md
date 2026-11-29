@@ -1,5 +1,6 @@
 ---
 title: Connect SePay to receive money
+nav_title: Connect SePay
 description: Connect SePay with one button or fill in the bank, account number and webhook by hand, choose the receiving account and turn on QR transfers for your site.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Send a support request on the customer portal
+nav_title: Send a support request
 description: A guide for customers to log in, send a support request with screenshots, follow replies, answer back, and close or reopen a request.
 ---
 

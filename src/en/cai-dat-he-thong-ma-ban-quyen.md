@@ -1,5 +1,6 @@
 ---
 title: Enter and manage your License Key
+nav_title: License Key
 description: Paste your License Key to get updates and install addons, check the connection, remove the key when you change domain and fix a rejected key.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Manage subscriptions and recurring payments
+nav_title: Subscriptions
 description: A subscription creates a new payment each period, emails a QR link before it is due and suspends when overdue. Track, mark paid, change the date, cancel or end.
 ---
 

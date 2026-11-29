@@ -1,5 +1,6 @@
 ---
 title: "Page structure: arrange pages by their role"
+nav_title: Page structure
 slug: how-to-create-and-design-pages
 description: See every page of the site in one drag-and-drop tree split into Core pages and the Know, Trust and Love groups, then add, nest and publish pages in place.
 ---

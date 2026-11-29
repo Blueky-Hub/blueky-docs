@@ -1,5 +1,6 @@
 ---
 title: Tour posts and the tour page
+nav_title: Tour posts
 description: Create one post per tour and fill in the overview, itinerary, inclusions and FAQ so Blueky builds the tour page with the booking form on the right.
 ---
 

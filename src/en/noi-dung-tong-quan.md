@@ -1,5 +1,6 @@
 ---
 title: Overview of the Blueky Content group
+nav_title: Overview
 description: The Content group covers the page tree, content funnel, publishing process, menus and block set. See what each part does and where to start.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Link ra ngoài mở tab mới và thêm nofollow
+nav_title: Link ra ngoài
 description: Tự cho link sang tên miền khác mở tab mới, thêm noopener và nofollow, miễn một số tên miền, và đánh dấu từng mục menu mở tab mới.
 ---
 

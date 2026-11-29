@@ -1,5 +1,6 @@
 ---
 title: Menu riêng cho từng ngôn ngữ
+nav_title: Menu theo ngôn ngữ
 description: Tạo menu riêng cho một ngôn ngữ ở màn Menu của Blueky, hoặc dùng chung menu chính để các link tự sang bản dịch của trang.
 ---
 

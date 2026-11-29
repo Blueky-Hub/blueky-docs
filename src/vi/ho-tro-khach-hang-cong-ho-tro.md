@@ -1,5 +1,6 @@
 ---
 title: Cổng hỗ trợ: trang để khách hàng gửi và theo dõi phiếu
+nav_title: Cổng hỗ trợ
 description: Cổng hỗ trợ là trang riêng của khách hàng để gửi yêu cầu và xem trả lời. Đặt đường dẫn, màu, lối vào từ cửa hàng hoặc cộng đồng.
 ---
 

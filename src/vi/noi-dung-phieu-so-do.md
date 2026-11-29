@@ -1,5 +1,6 @@
 ---
 title: "Sơ đồ phễu: xem đường đi của người đọc"
+nav_title: Sơ đồ phễu
 description: Xem mọi phễu trên một màn hình, bài nào nối tới bài nào và tới trang sản phẩm nào, rồi đặt trang sản phẩm chung cho các bài Yêu.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Trợ lý AI trong Live chat trả lời từ tài liệu của bạn
+nav_title: Trợ lý AI
 description: Bật trợ lý AI cho khung chat: điều kiện cần có, cách nó chỉ trả lời từ tài liệu Docs, khi nào chuyển cho bạn và các giới hạn chống lạm dụng.
 ---
 

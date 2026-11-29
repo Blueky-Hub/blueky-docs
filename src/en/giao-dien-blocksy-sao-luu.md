@@ -1,5 +1,6 @@
 ---
 title: Back up and restore the Blocksy design
+nav_title: Back up and restore
 description: How Blueky backs up before AI edits the Blocksy header, footer, options or CSS, how many copies it keeps and how to restore one.
 ---
 

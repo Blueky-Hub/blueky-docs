@@ -1,5 +1,6 @@
 ---
 title: Email thông báo của phiếu hỗ trợ cho khách và nhân viên
+nav_title: Email thông báo
 description: Bật hoặc tắt từng email gửi khách hàng và nhân viên khi có phiếu mới, trả lời, đổi trạng thái hay giao phiếu, và xem tiêu đề từng email.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Form đặt tour của khách và shortcode bk_booking
+nav_title: Form đặt tour
 description: Xem khách chọn ngày, số khách, điểm đón và thanh toán trên form đặt tour thế nào, khác nhau ra sao giữa site có và không có WooCommerce, và cách đặt form.
 ---
 

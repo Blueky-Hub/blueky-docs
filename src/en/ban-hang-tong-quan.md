@@ -1,5 +1,6 @@
 ---
 title: Sales overview: take payments by bank QR code
+nav_title: Overview
 description: Sales (Blueky Lite) lets a site without WooCommerce take VietQR payments, confirms them when money arrives, and adds products, subscriptions and customers.
 ---
 

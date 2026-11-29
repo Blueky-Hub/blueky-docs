@@ -1,5 +1,6 @@
 ---
 title: Read the changelog of each version
+nav_title: Changelog
 description: Read the changelog of Blueky and addons, filter it by day with the date picker, understand the Add, Edit, Fix and Delete tags and open the page.
 ---
 

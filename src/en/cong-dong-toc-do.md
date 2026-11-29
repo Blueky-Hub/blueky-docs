@@ -1,5 +1,6 @@
 ---
 title: Speed and fixes for the community portal
+nav_title: Speed and fixes
 description: Four blocks that make the portal load lighter and fix errors when the community sits in a subfolder, from the video player to translations and Messages.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Community overview: extend your FluentCommunity portal"
+nav_title: Overview
 description: Blueky Community adds interface blocks, points and levels, member tags, QR course sales and a View as mode to your FluentCommunity portal.
 ---
 

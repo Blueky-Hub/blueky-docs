@@ -1,5 +1,6 @@
 ---
 title: "Menus: create a menu and choose where it shows"
+nav_title: Menus
 description: Create a new menu, add the main pages up front, switch on where it shows such as header, footer or phones, and make a separate menu per language.
 ---
 

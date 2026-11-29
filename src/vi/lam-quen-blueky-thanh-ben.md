@@ -1,5 +1,6 @@
 ---
 title: Thanh bên Blueky: các nhóm, menu logo và khối người dùng
+nav_title: Thanh bên
 description: Hiểu thanh bên của Blueky: menu logo Đi nhanh, các nhóm mục, huy hiệu, khối người dùng ở chân thanh, cách ẩn thanh bên và đổi sáng tối.
 ---
 

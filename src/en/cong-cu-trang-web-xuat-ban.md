@@ -1,5 +1,6 @@
 ---
 title: Draft preview links and missed schedules
+nav_title: Draft preview links
 description: Send a preview link so people without an account can review a draft, set when it expires, and let Blueky publish scheduled posts WP-Cron missed.
 ---
 

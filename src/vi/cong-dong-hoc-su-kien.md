@@ -1,5 +1,6 @@
 ---
 title: Bài học dễ đọc, hộp sự kiện và trang Lịch gọn
+nav_title: Bài học và sự kiện
 description: Bật bài học dễ đọc, neo trong bài, hộp sự kiện và trang Lịch gọn ở tab Học và sự kiện của Trải nghiệm.
 ---
 

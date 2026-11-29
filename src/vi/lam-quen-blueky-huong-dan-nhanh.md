@@ -1,5 +1,6 @@
 ---
 title: Hướng dẫn nhanh: đọc hướng dẫn ngay trên từng trang
+nav_title: Hướng dẫn nhanh
 description: Khung Hướng dẫn nhanh bên phải mỗi màn Blueky liệt kê vài bước làm đúng trang đó. Cách bật tắt, mở bài đọc thêm và trang nào có sẵn khung này.
 ---
 

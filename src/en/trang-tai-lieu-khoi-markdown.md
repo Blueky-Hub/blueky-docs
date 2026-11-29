@@ -1,5 +1,6 @@
 ---
 title: Docs blocks and Markdown syntax
+nav_title: Blocks and syntax
 description: Look up the Markdown syntax and Docs blocks such as notes, steps, tabs, cards, video and albums to write good-looking pages without code.
 ---
 

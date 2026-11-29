@@ -1,5 +1,6 @@
 ---
 title: Brand profile: fill it once, use it everywhere
+nav_title: Overview
 slug: configure-brand-identity-website
 description: The Brand Profile stores your name, logo, color, products and voice so AI writes like you and the main color applies site-wide. What to fill in.
 ---

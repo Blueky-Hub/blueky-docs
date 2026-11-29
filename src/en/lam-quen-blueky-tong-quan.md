@@ -1,5 +1,6 @@
 ---
 title: Get to know the Blueky admin
+nav_title: Overview
 description: Learn the Blueky admin frame: the sidebar, the Dashboard, the Quick guide, your own profile and where to send a support request to the Blueky team.
 ---
 

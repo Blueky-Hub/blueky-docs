@@ -1,5 +1,6 @@
 ---
 title: Dịch trang bằng AI thành bản nháp
+nav_title: Dịch bằng AI
 description: Kết nối AI, đặt giọng văn và model, rồi dịch trang thành bản nháp theo từng phần; biết cách tiếp tục khi lỗi và dịch lại bản nháp.
 ---
 

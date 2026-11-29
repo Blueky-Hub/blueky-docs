@@ -1,5 +1,6 @@
 ---
 title: Quy tắc phiếu, tệp đính kèm và che email
+nav_title: Quy tắc phiếu
 description: Đặt ai được gửi phiếu, số ngày tự hoàn thành, loại và dung lượng tệp đính kèm, và che địa chỉ email khỏi bot thu thập thư rác.
 ---
 

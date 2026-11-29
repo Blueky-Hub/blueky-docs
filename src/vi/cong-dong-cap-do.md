@@ -1,5 +1,6 @@
 ---
 title: Gamify và cấp độ mở khoá tính năng
+nav_title: Cấp độ mở khoá
 description: Đặt cấp để thành viên đăng bài, nhắn tin riêng, mở khoá học miễn phí, xem hộp nói còn thiếu bao nhiêu điểm và hạng trên Bảng xếp hạng.
 ---
 

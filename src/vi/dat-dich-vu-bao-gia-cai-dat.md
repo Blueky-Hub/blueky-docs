@@ -1,5 +1,6 @@
 ---
 title: Cài đặt báo giá và hoá đơn: thuế, cọc, số phiếu
+nav_title: Cài đặt báo giá
 description: Đặt mặc định thuế, tiền cọc, số ngày hiệu lực, tiền tố số phiếu, thông tin người bán, chân phiếu và email nhắc trước ngày đi tour cho báo giá và hoá đơn mới.
 ---
 

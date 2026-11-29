@@ -1,5 +1,6 @@
 ---
 title: Blueky Booking MCP abilities for AI assistants
+nav_title: MCP abilities
 description: The MCP abilities that let an AI assistant view and change booking kinds, handle table bookings, read food orders, write or edit quotes and price a tour.
 ---
 

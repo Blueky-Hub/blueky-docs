@@ -1,5 +1,6 @@
 ---
 title: Chào mừng người mới và khoá nhập môn
+nav_title: Chào mừng người mới
 description: Dựng khung Chào mừng nhiều bước ở Bảng tin, bài ghim, lời chúc mừng và dải Lộ trình trong bài học khoá nhập môn cho thành viên mới.
 ---
 

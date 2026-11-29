@@ -1,5 +1,6 @@
 ---
 title: Đồng bộ màu và font với Blocksy
+nav_title: Đồng bộ màu và font
 description: Hồ sơ thương hiệu ghi màu và font vào bảng màu và kiểu chữ của Blocksy, kèm bảng ô màu nào giữ vai trò gì ở chế độ sáng và tối.
 ---
 

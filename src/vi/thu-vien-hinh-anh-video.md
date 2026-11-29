@@ -1,5 +1,6 @@
 ---
 title: Thêm link, kênh và playlist vào Thư viện video
+nav_title: Thư viện video
 description: Gom video YouTube, TikTok, Reel Facebook và Instagram vào tab Video của Thư viện, theo dõi kênh hoặc playlist để tự lấy video mới, và xem ngay trên site.
 ---
 

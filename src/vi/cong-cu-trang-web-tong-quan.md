@@ -1,5 +1,6 @@
 ---
 title: Tổng quan công cụ trang web của Blueky
+nav_title: Tổng quan
 description: Các công cụ giúp bạn dọn quản trị WordPress, xem trang như khách, đổi cài đặt giữa các site và giữ plugin Blueky an toàn, chạy nhanh.
 ---
 

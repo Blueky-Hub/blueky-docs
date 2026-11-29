@@ -1,5 +1,6 @@
 ---
 title: Tối ưu hoá và tải lên hình ảnh
+nav_title: Tối ưu hoá ảnh
 slug: optimize-and-upload-images
 description: Tải ảnh lên đúng cách, bật Nén ảnh để ảnh JPG, PNG tự chuyển sang WebP nhẹ hơn, chọn mức chất lượng và hiểu ảnh nào được giữ nguyên.
 ---

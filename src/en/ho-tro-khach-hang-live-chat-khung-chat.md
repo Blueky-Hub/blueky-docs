@@ -1,5 +1,6 @@
 ---
 title: The Live chat box: greeting, chat cards and leave a message
+nav_title: Chat box
 description: Set up the chat box with three choices for visitors: message via apps, ask the AI assistant, leave a message. Adjust voice, greeting and each card.
 ---
 

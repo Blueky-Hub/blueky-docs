@@ -1,5 +1,6 @@
 ---
 title: "ACF fields: translate or share across languages"
+nav_title: ACF fields
 description: Choose for each ACF field whether every language keeps its own text or all share one value like price, date and image; know what gets overwritten on save.
 ---
 

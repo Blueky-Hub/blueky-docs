@@ -1,5 +1,6 @@
 ---
 title: Choose the sign-in page and the data apps get
+nav_title: Sign-in page
 description: Turn single sign-on on or off, decide whether to trust every email, pick the sign-in page and choose which community data is sent to apps in Setup.
 ---
 

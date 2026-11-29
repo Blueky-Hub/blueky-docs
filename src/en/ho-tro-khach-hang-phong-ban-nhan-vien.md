@@ -1,5 +1,6 @@
 ---
 title: Departments and support staff: automatic routing
+nav_title: Departments and staff
 description: Create departments, pick staff for each one and see how a new ticket goes to the person with the fewest open tickets in its department.
 ---
 

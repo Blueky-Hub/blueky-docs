@@ -1,5 +1,6 @@
 ---
 title: Hiển thị Live chat: chọn trang hiện nút và người được thấy
+nav_title: Hiển thị nút chat
 description: Chọn Live chat hiện ở mọi trang, chỉ vài trang hoặc trừ vài trang, ai được thấy nút, và nơi tự ẩn như giỏ hàng, thanh toán, Docs, cộng đồng.
 ---
 

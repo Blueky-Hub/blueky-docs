@@ -1,5 +1,6 @@
 ---
 title: Sao lưu và khôi phục giao diện Blocksy
+nav_title: Sao lưu và khôi phục
 description: Cách Blueky tự sao lưu trước mỗi lần AI sửa header, footer, tuỳ chọn hay CSS Blocksy, giữ bao nhiêu bản và khôi phục thế nào.
 ---
 

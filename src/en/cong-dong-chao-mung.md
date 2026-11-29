@@ -1,5 +1,6 @@
 ---
 title: Welcome new members and the onboarding course
+nav_title: Welcome new members
 description: Build the multi-step Welcome card in the feed, the pinned post, the congratulation line and the Roadmap strip in onboarding lessons for new members.
 ---
 

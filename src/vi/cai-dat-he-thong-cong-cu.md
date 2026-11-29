@@ -1,5 +1,6 @@
 ---
 title: Xuất và nhập cài đặt Blueky
+nav_title: Xuất và nhập cài đặt
 description: Tải cài đặt Blueky và addon ra một tệp JSON, xem trước nội dung rồi nhập sang trang web khác, hoàn tác lần nhập gần nhất và biết những gì không đi theo tệp.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Kết nối Claude và AI với site qua MCP
+nav_title: Kết nối MCP
 description: Cài MCP Adapter và Enable Abilities for MCP, bật đăng nhập Claude hoặc dùng Mật khẩu ứng dụng cho Claude Desktop, Claude Code, Cursor, rồi xem ability.
 ---
 

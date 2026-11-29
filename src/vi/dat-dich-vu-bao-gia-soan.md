@@ -1,5 +1,6 @@
 ---
 title: Soạn báo giá và hoá đơn từng bước
+nav_title: Soạn báo giá
 description: Điền khách hàng, tour, dòng sản phẩm, phí, thuế và cách thanh toán một lần, chia hai đợt hoặc định kỳ, rồi lưu, gửi email và chuyển báo giá thành hoá đơn.
 ---
 

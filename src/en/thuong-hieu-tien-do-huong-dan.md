@@ -1,5 +1,6 @@
 ---
 title: Progress, Quick guide and videos in the profile
+nav_title: Progress and guide
 description: Read the progress bar, required sections, character counters, (?) buttons, the Quick guide box and help videos, and see when the profile moves into Settings.
 ---
 

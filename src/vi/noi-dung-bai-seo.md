@@ -1,5 +1,6 @@
 ---
 title: Tiêu chuẩn bài viết SEO ưu tiên khách hàng
+nav_title: Tiêu chuẩn bài SEO
 slug: customer-first-seo-article-standard
 description: Bảng kiểm trước khi xuất bản một bài của Phễu nội dung: đúng tầng Biết, Tin, Yêu, đủ tiêu đề và mô tả SEO, có ảnh, nối đúng bài tiếp theo.
 ---

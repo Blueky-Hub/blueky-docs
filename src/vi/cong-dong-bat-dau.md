@@ -1,5 +1,6 @@
 ---
 title: Bắt đầu với Blueky Community
+nav_title: Bắt đầu
 description: Kiểm điều kiện, mở trang Cộng đồng trong Blueky, bật khối đầu tiên ở Trải nghiệm rồi xem thử cổng bằng chế độ Xem như.
 ---
 

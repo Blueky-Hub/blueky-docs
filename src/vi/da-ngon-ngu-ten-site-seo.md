@@ -1,5 +1,6 @@
 ---
 title: Tên site, khẩu hiệu và tiêu đề SEO theo tiếng
+nav_title: Tên site và SEO
 description: Đặt tên site, khẩu hiệu và mẫu tiêu đề SEO của trang 404, tìm kiếm, lưu trữ riêng cho từng ngôn ngữ phụ để tab trình duyệt và Google hiện đúng tiếng.
 ---
 

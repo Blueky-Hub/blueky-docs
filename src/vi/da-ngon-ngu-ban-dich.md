@@ -1,5 +1,6 @@
 ---
 title: Tạo và quản lý bản dịch của từng trang
+nav_title: Quản lý bản dịch
 description: Dùng hộp Ngôn ngữ, cột Ngôn ngữ và bộ lọc để thêm bản dịch, theo dõi trạng thái Thiếu, Nháp, Đã đăng, Cần cập nhật và tách bản khỏi nhóm.
 ---
 

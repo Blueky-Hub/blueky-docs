@@ -1,5 +1,6 @@
 ---
 title: Đơn đặt bàn, lịch hẹn và cách xác nhận đơn
+nav_title: Xác nhận đơn
 description: Xem đơn đặt bàn, lịch tư vấn và đơn tour không qua WooCommerce theo ngày, lọc theo loại hoặc trạng thái, rồi xác nhận, huỷ hoặc chốt đơn.
 ---
 

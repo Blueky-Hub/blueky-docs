@@ -1,5 +1,6 @@
 ---
 title: Chi tiết ảnh, mô tả alt và thay tệp
+nav_title: Chi tiết ảnh
 description: Xem ảnh toàn màn hình, sửa tiêu đề, mô tả alt và chú thích, sao chép link, tải xuống và thay tệp mà vẫn giữ nguyên ID và đường dẫn.
 ---
 

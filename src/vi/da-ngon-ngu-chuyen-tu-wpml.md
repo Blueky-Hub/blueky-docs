@@ -1,5 +1,6 @@
 ---
 title: Chuyển từ WPML hoặc Polylang sang Blueky
+nav_title: Chuyển từ WPML
 description: Chạy thử, chuyển ngôn ngữ, bản dịch, menu và tên site từ WPML hoặc Polylang sang Blueky Languages, rồi tắt plugin cũ mà không mất địa chỉ.
 ---
 

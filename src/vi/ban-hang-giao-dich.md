@@ -1,5 +1,6 @@
 ---
 title: Xem giao dịch chuyển khoản
+nav_title: Giao dịch chuyển khoản
 description: Tab Giao dịch ghi lại 50 giao dịch SePay báo về site gần nhất và cho biết mỗi giao dịch khớp khoản nào, hoặc vì sao chưa khớp.
 ---
 

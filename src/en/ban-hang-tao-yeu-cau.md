@@ -1,5 +1,6 @@
 ---
 title: Create a payment request
+nav_title: Create payment request
 description: Enter the amount, what it is for and the customer details, then create a one-time or recurring payment request and send the link by email or message.
 ---
 

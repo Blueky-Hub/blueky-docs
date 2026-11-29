@@ -1,5 +1,6 @@
 ---
 title: Quote and invoice settings: tax, deposit, numbering
+nav_title: Quote settings
 description: Set defaults for tax, deposit, validity days, number prefixes, seller details, footer and the tour reminder email for new quotes and invoices.
 ---
 

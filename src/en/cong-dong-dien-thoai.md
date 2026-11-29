@@ -1,5 +1,6 @@
 ---
 title: App-like phone layout and Messages in the header
+nav_title: Phone layout
 description: Turn on the app-like phone layout, invite friends and move the Messages icon to the header for logged-in members of your community.
 ---
 

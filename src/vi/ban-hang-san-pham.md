@@ -1,5 +1,6 @@
 ---
 title: Sản phẩm và mã nhúng để khách tự mua
+nav_title: Mã nhúng sản phẩm
 description: Khai báo sản phẩm bán một lần hoặc theo kỳ, đặt mã nhúng [bk_buy] hoặc [bk_subscribe] lên trang để khách tự mua hay đăng ký và trả bằng QR.
 ---
 

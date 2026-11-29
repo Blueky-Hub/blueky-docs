@@ -1,5 +1,6 @@
 ---
 title: Clean up unused images in the Library
+nav_title: Clean up unused images
 description: Scan for images nothing uses anymore, review the list and the space you will free, untick the ones to keep, then delete them or move them to the trash.
 ---
 

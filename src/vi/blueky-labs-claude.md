@@ -1,5 +1,6 @@
 ---
 title: Dùng Claude với Blueky Labs
+nav_title: Dùng Claude với Labs
 description: Dùng câu lệnh mẫu trong Labs để nhờ Claude viết, sửa, tắt thử nghiệm và xem các ability MCP mà Claude dùng để làm việc với Labs.
 ---
 

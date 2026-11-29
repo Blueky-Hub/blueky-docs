@@ -1,5 +1,6 @@
 ---
 title: "Tổng quan Cộng đồng: mở rộng cổng FluentCommunity"
+nav_title: Tổng quan
 description: Blueky Community thêm khối giao diện, điểm và cấp, thẻ thành viên, bán khoá bằng QR và chế độ Xem như cho cổng FluentCommunity của bạn.
 ---
 

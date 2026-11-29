@@ -1,5 +1,6 @@
 ---
 title: Tổng quan Đa ngôn ngữ cho site WordPress
+nav_title: Tổng quan
 description: Blueky Languages cho site có nhiều ngôn ngữ mà không cần WPML hay Polylang: bản dịch, địa chỉ /en/, hreflang và nút chuyển ngôn ngữ.
 ---
 

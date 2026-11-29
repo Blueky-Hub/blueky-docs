@@ -1,5 +1,6 @@
 ---
 title: "Content funnel: articles in Know, Trust, Love stages"
+nav_title: Content funnel
 description: Split articles into funnels with three stages, Know, Trust and Love, link one article to the next and lead readers to the right sales page.
 ---
 

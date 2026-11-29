@@ -1,5 +1,6 @@
 ---
 title: "Quy trình xuất bản: bảng Ý, Viết, Sửa"
+nav_title: Quy trình xuất bản
 slug: write-and-publish-blog-posts
 description: Theo dõi mỗi bài qua ba cột Ý, Viết, Sửa trên bảng kéo thả, lấy link xem trước cho người duyệt và xuất bản khi bài đã đủ ảnh và nội dung.
 ---

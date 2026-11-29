@@ -1,5 +1,6 @@
 ---
 title: Add AI provider keys in AI settings
+nav_title: AI settings
 description: Paste the API key of Anthropic, Google or OpenAI once in AI settings so every plugin shares it, check that the key works and keep it safe.
 ---
 

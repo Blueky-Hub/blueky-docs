@@ -1,5 +1,6 @@
 ---
 title: Ability MCP của Trang tài liệu
+nav_title: Ability MCP
 description: Tra các ability MCP của Docs để Claude liệt kê, đọc, tạo, sửa tài liệu và chạy đồng bộ GitHub qua kết nối AI của Blueky.
 ---
 

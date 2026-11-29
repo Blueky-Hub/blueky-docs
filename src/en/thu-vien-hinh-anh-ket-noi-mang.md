@@ -1,5 +1,6 @@
 ---
 title: Connect TikTok, Facebook and Instagram to the Library
+nav_title: Connect social networks
 description: Let the site read your own videos and Reels on TikTok, Facebook and Instagram through developer apps, so the Videos tab updates by itself.
 ---
 

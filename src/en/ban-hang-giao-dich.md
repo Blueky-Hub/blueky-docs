@@ -1,5 +1,6 @@
 ---
 title: Check bank transfers
+nav_title: Bank transfers
 description: The Bank transfers tab logs the latest 50 SePay transfers reported to your site and shows which payment each one matched, or why it did not match.
 ---
 

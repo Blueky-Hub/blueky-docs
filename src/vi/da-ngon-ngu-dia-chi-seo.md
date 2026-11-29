@@ -1,5 +1,6 @@
 ---
 title: Địa chỉ /mã/, hreflang và SEO nhiều ngôn ngữ
+nav_title: Địa chỉ và SEO
 description: Hiểu cách addon đặt địa chỉ /en/ cho từng ngôn ngữ, thêm hreflang, thẻ lang, canonical, sitemap và chuyển hướng để Google hiểu đúng bản dịch.
 ---
 

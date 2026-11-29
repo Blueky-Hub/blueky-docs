@@ -1,5 +1,6 @@
 ---
 title: Food ordering: a menu with a cart for restaurants
+nav_title: Food ordering
 description: Pick the product categories that form a restaurant's menu, enable dine-in, pick-up or delivery, and let guests order and pay through WooCommerce.
 ---
 

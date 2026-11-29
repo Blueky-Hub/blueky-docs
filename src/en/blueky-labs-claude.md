@@ -1,5 +1,6 @@
 ---
 title: Use Claude with Blueky Labs
+nav_title: Use Claude with Labs
 description: Use the sample instructions in Labs to ask Claude to write, change and turn off experiments, and see the MCP abilities Claude uses to work with Labs.
 ---
 

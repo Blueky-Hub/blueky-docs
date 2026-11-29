@@ -1,5 +1,6 @@
 ---
 title: The Blueky bar on your site
+nav_title: Blueky bar
 description: The floating bar at the bottom of a page while you are logged in: go to admin, edit the current page, view as a visitor, preview on a phone, hide it.
 ---
 

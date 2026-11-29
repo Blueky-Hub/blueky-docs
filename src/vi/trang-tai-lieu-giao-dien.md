@@ -1,5 +1,6 @@
 ---
 title: Giao diện trang tài liệu
+nav_title: Giao diện
 description: Chọn kiểu tài liệu kỹ thuật hay trung tâm trợ giúp, đặt lời chào, menu thanh trên, liên kết hỗ trợ và chèn mục lục bằng shortcode.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Send an experiment to be merged into an addon
+nav_title: Merge into an addon
 description: "When an experiment works, press Send to merge so the developer builds it in; track Waiting to merge, Needs changes and Merged, and use Copy for LLM."
 ---
 

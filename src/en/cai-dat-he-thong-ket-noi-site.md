@@ -1,5 +1,6 @@
 ---
 title: Connect two Blueky sites with a code
+nav_title: Connect two sites
 description: Link a shop site with a blog using a connection code to place tour and product links in posts and to see the visits and orders each connection brings.
 ---
 

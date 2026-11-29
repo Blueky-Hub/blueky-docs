@@ -1,5 +1,6 @@
 ---
 title: Gửi yêu cầu và ghi chú cho người gộp
+nav_title: Yêu cầu và ghi chú
 description: Nhờ người gộp làm một tính năng hoặc sửa lỗi ngay trong Blueky Labs, theo dõi qua tab Đang chờ, Đang xử lý, Đã xong và lưu ghi chú Markdown.
 ---
 

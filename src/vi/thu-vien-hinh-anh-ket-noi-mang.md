@@ -1,5 +1,6 @@
 ---
 title: Kết nối TikTok, Facebook, Instagram vào Thư viện
+nav_title: Kết nối mạng xã hội
 description: Cho site đọc video và Reel của chính bạn trên TikTok, Facebook và Instagram qua ứng dụng nhà phát triển, để tab Video tự cập nhật.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Extra payment options for a tour
+nav_title: Extra payments
 description: Switch on fixed deposit, deposit choices, pay on the day, surcharge, seasonal prices, early-bird discount and fixed fee, then fill their boxes in a tour.
 ---
 

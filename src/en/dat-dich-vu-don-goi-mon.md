@@ -1,5 +1,6 @@
 ---
 title: Food orders: follow and update each order
+nav_title: Food orders
 description: Follow today's food orders, see dishes, table, how they are received and the note, then click Preparing, Done or Cancel on each order. Needs WooCommerce.
 ---
 

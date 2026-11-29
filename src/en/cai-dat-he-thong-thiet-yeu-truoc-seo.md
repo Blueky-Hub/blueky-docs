@@ -1,5 +1,6 @@
 ---
 title: Setup checklist before turning on SEO
+nav_title: Before turning on SEO
 slug: essential-website-setup-before-seo
 description: A checklist covering the brand profile, site info, homepage, Google visibility and permalinks so SEO has a solid base before you tune titles and descriptions.
 ---

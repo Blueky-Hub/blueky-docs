@@ -1,5 +1,6 @@
 ---
 title: Xem, lọc và tải ảnh lên trong Thư viện
+nav_title: Duyệt và tải ảnh lên
 description: Dùng tab Ảnh của Thư viện để tìm ảnh theo tên hoặc tháng, tải ảnh lên bằng kéo thả hoặc dán, chọn nhiều ảnh để sao chép link hay xoá.
 ---
 

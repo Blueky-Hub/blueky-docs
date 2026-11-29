@@ -1,5 +1,6 @@
 ---
 title: The Settings page: Start here and the settings column
+nav_title: Settings page
 description: The Settings page gathers every setting of your site: the Start here box, cards by group, the settings column and the red dot for updates or a missing key.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Ticket rules, attachments and email privacy
+nav_title: Ticket rules
 description: Set who may send tickets, the days until auto-complete, attachment types and size, and hide email addresses from spam-harvesting bots.
 ---
 

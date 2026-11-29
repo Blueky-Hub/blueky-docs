@@ -1,5 +1,6 @@
 ---
 title: The Blueky sidebar: groups, logo menu and user block
+nav_title: Sidebar
 description: Understand the Blueky sidebar: the Quick links logo menu, the groups, badges, the user block at the bottom, how to hide the sidebar and switch light or dark.
 ---
 

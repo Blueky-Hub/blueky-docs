@@ -1,5 +1,6 @@
 ---
 title: Bảo vệ superadmin và plugin Blueky
+nav_title: Bảo vệ superadmin
 description: Giải thích vì sao chỉ superadmin Blueky mới sửa được tài khoản superadmin và tắt, xoá, cập nhật plugin Blueky, và cách xử lý khi gặp thông báo chặn.
 ---
 

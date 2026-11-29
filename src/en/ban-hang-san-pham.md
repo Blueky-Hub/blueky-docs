@@ -1,5 +1,6 @@
 ---
 title: Products and shortcodes for customers to buy
+nav_title: Product shortcodes
 description: Define products sold once or every period, then place the [bk_buy] or [bk_subscribe] shortcode on a page so customers buy or subscribe and pay by QR.
 ---
 

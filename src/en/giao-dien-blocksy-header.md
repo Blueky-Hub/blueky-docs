@@ -1,5 +1,6 @@
 ---
 title: Edit the Blocksy header with AI
+nav_title: Edit header with AI
 description: Ask AI to read and rearrange the Blocksy header: logo, menu, buttons, transparent or sticky header. Every edit is backed up and can be restored.
 ---
 

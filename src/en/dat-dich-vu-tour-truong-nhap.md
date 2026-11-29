@@ -1,5 +1,6 @@
 ---
 title: Edit the Tour fields in ACF
+nav_title: Fields in ACF
 description: Move the three Tour field groups into ACF to rename, reorder and add or remove fields without addon updates overwriting them, or go back to the default.
 ---
 

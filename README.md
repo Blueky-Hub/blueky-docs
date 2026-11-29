@@ -40,7 +40,7 @@ They live in `.agent/skills/` (Antigravity and others) and `.claude/skills/` (Cl
 3. Put images in `assets/` and refer to them as `![Alt text](/assets/name.png)`.
 4. Run `node scripts/validate.mjs`, commit, push. The site picks the change up within minutes (webhook) or on its next scheduled run.
 
-Frontmatter keys: `title` (required), `slug` (URL slug, default = file name), `status` (`publish` default, `draft`, `private`, `pending`), `description`, `icon`, `hide_toc`. Other keys are kept and written back untouched.
+Frontmatter keys: `title` (required), `slug` (URL slug, default = file name), `status` (`publish` default, `draft`, `private`, `pending`), `nav_title` (short name in the sidebar and Previous/Next links, at most 5 words; the page keeps `title` as its H1), `description`, `icon`, `hide_toc`. Other keys are kept and written back untouched.
 
 ## Markdown that renders as rich blocks
 

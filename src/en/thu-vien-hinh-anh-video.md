@@ -1,5 +1,6 @@
 ---
 title: Add links, channels and playlists to the Video library
+nav_title: Video library
 description: Collect YouTube, TikTok, Facebook and Instagram Reel videos in the Library Videos tab, follow channels or playlists for new videos, and watch them on the site.
 ---
 

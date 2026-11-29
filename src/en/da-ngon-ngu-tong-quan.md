@@ -1,5 +1,6 @@
 ---
 title: Languages overview for your WordPress site
+nav_title: Overview
 description: Blueky Languages runs a multilingual site without WPML or Polylang: translations, /en/ addresses, hreflang and a language switcher.
 ---
 

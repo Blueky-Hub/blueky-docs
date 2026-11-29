@@ -1,5 +1,6 @@
 ---
 title: Cấu trúc tài liệu và Kho sự thật
+nav_title: Cấu trúc tài liệu
 description: Dùng cây kéo thả để tạo bộ tài liệu, thêm bài, sắp xếp thứ tự, lồng trang con và sửa cả kho bằng dàn ý Markdown.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Edit menu items, add links and build a Mega menu
+nav_title: Menu items and Mega menu
 description: Add pages, posts, categories and links to a menu, drag to reorder or nest items, rename in place and build a multi-column Mega menu with Blocksy.
 ---
 

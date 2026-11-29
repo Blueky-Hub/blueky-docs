@@ -1,5 +1,6 @@
 ---
 title: Nhập và quản lý Mã bản quyền
+nav_title: Mã bản quyền
 description: Dán Mã bản quyền (License Key) để nhận cập nhật và cài addon, kiểm tra trạng thái kết nối, xoá mã khi chuyển tên miền và sửa lỗi mã bị từ chối.
 ---
 

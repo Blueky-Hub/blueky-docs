@@ -1,5 +1,6 @@
 ---
 title: "Trải nghiệm: bật tắt khối giao diện cổng"
+nav_title: Trải nghiệm
 description: Trang Trải nghiệm có bốn tab để bật từng khối giao diện cho cổng cộng đồng và điền tên, màu, link dùng chung cho các khối.
 ---
 

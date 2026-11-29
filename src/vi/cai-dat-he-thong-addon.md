@@ -1,5 +1,6 @@
 ---
 title: Cài và quản lý addon trong Kho addon
+nav_title: Kho addon
 description: Cài, kích hoạt và cập nhật addon Blueky từ Kho addon, xem addon và module đang chạy trên bảng Addon Blueky, hiểu từng trạng thái và điều kiện.
 ---
 

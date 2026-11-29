@@ -1,5 +1,6 @@
 ---
 title: Docs MCP abilities for Claude
+nav_title: MCP abilities
 description: Look up the Docs MCP abilities that let Claude list, read, create and edit docs and run GitHub sync through the Blueky AI connection.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Introduction to the Blueky plugin and its addons
+nav_title: Introduction
 description: The Blueky plugin is a WordPress suite made of one main plugin and seven addons. See what it does, who it is for and what to read next.
 ---
 

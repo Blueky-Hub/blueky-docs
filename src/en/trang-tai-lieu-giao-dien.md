@@ -1,5 +1,6 @@
 ---
 title: Docs appearance settings
+nav_title: Appearance
 description: Choose technical docs or a help center, set the greeting, top bar menu and support link, and add a docs index with a shortcode.
 ---
 

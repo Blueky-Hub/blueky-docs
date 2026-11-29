@@ -1,5 +1,6 @@
 ---
 title: Choose your permalink structure
+nav_title: Permalinks
 description: Pick the Post name format for short, readable addresses, learn when Save Changes fixes page-not-found errors and why you should not change it on a live site.
 ---
 

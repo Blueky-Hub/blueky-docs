@@ -1,5 +1,6 @@
 ---
 title: Subscription plans that open spaces and courses
+nav_title: Subscription plans
 description: Attach spaces or courses to a Blueky Lite subscription plan so paying customers join the community on their own and leave when it pauses or ends.
 ---
 

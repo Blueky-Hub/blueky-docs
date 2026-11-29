@@ -1,5 +1,6 @@
 ---
 title: Customers: who bought and who owes
+nav_title: Customers
 description: A customer list built from every payment and subscription by email or phone, to find a customer, see the total paid and bill them again.
 ---
 

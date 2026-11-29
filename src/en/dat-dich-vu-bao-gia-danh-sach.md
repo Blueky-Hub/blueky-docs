@@ -1,5 +1,6 @@
 ---
 title: Quotes and invoices: the list and status tracking
+nav_title: List and statuses
 description: Create a quote or invoice, send a link the customer accepts and pays online, then track status, balance to collect and search by number, name or email.
 ---
 

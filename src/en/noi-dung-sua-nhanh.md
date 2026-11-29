@@ -1,5 +1,6 @@
 ---
 title: Quick edit a page or article right in the tree
+nav_title: Quick edit
 description: Open the Quick edit drawer to change title, URL, cover image, status and SEO, then publish, duplicate, share a preview link or delete the item.
 ---
 

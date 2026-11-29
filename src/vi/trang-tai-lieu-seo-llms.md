@@ -1,5 +1,6 @@
 ---
 title: SEO và llms.txt cho trang tài liệu
+nav_title: SEO và llms.txt
 description: Docs tự thêm thẻ mô tả, schema, sơ đồ trang và bản Markdown llms.txt để Google và AI đọc tài liệu của bạn dễ hơn mà không cần cấu hình.
 ---
 

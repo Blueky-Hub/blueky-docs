@@ -1,5 +1,6 @@
 ---
 title: Khung chat của Live chat: lời chào, thẻ nhắn tin và lời nhắn
+nav_title: Khung chat
 description: Cài đặt khung chat có ba lựa chọn cho khách truy cập: nhắn qua ứng dụng, hỏi trợ lý AI, để lại lời nhắn. Chỉnh xưng hô, lời chào và từng thẻ.
 ---
 

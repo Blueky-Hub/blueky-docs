@@ -1,5 +1,6 @@
 ---
 title: Thêm, gỡ và đổi ngôn ngữ chính của site
+nav_title: Quản lý ngôn ngữ
 description: Thêm ngôn ngữ vào khối Ngôn ngữ, gỡ ngôn ngữ không dùng và đặt tiếng chính; hiểu địa chỉ /mã/ và điều gì xảy ra với nội dung đang có.
 ---
 

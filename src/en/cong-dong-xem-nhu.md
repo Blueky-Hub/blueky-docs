@@ -1,5 +1,6 @@
 ---
 title: View as a member or a visitor
+nav_title: View as member
 description: Administrators see the community portal exactly as a member (choosing level, tags and spaces) or a logged-out visitor sees it, without logging out.
 ---
 

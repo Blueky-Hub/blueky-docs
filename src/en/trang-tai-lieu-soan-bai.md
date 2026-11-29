@@ -1,5 +1,6 @@
 ---
 title: Write a doc in Markdown
+nav_title: Write in Markdown
 description: Open the quick edit panel to set the title, URL, icon, cover image and SEO, and write the content in Markdown right in the docs tree.
 ---
 

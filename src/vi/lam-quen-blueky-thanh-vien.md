@@ -1,5 +1,6 @@
 ---
 title: Thành viên: mời người mới, đổi vai trò, gỡ quyền
+nav_title: Thành viên
 description: Quản lý ai được đăng nhập vào site: xem danh sách, thêm người dùng mới, đổi vai trò, gỡ quyền truy cập và chọn vai trò thấp nhất đủ dùng.
 ---
 

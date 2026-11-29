@@ -1,5 +1,6 @@
 ---
 title: Browse, filter and upload photos in the Library
+nav_title: Browse and upload photos
 description: Use the Photos tab of the Library to find images by name or month, upload by drag and drop or paste, and select several to copy links or delete.
 ---
 

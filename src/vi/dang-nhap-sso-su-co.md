@@ -1,5 +1,6 @@
 ---
 title: Sửa lỗi khi đăng nhập SSO không chạy
+nav_title: Sửa lỗi SSO
 description: Các thông báo người dùng có thể thấy khi đăng nhập vào app qua Blueky SSO, nguyên nhân thường gặp và cách xử lý từng trường hợp.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Xem trang như khách chưa đăng nhập
+nav_title: Xem như khách
 description: Dùng nút Xem như để thấy trang đúng như người lạ chưa đăng nhập ngay trong tab đang mở, không cần cửa sổ ẩn danh, rồi bấm Quay lại để về.
 ---
 

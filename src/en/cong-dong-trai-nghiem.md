@@ -1,5 +1,6 @@
 ---
 title: "Experience: switch portal interface blocks on or off"
+nav_title: Experience
 description: The Experience page has four tabs to turn each interface block on for your community portal and set the names, colors and links the blocks share.
 ---
 

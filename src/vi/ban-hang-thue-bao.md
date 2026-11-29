@@ -1,5 +1,6 @@
 ---
 title: Quản lý thuê bao và thu tiền định kỳ
+nav_title: Thuê bao
 description: Thuê bao tạo khoản mới mỗi kỳ, gửi link QR trước hạn, tạm khoá khi quá hạn. Cách theo dõi, đánh dấu đã trả, đổi hạn, huỷ gia hạn và kết thúc thuê bao.
 ---
 

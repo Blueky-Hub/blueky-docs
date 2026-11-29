@@ -1,5 +1,6 @@
 ---
 title: Mặc định an toàn và quản trị gọn
+nav_title: Mặc định an toàn
 description: Tắt bình luận, giới hạn bản sửa, gọn thanh trên cùng, bảng tin và thêm cột Đăng nhập lần cuối, Ngày đăng ký vào danh sách Người dùng.
 ---
 

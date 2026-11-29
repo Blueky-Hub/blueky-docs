@@ -1,5 +1,6 @@
 ---
 title: Safe defaults and a quieter admin
+nav_title: Safe defaults
 description: Turn off comments, limit revisions, slim the top bar and dashboard, and add Last login and Registered columns to the Users list.
 ---
 

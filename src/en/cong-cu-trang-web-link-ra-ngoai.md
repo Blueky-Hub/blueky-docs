@@ -1,5 +1,6 @@
 ---
 title: Open outside links in a new tab and add nofollow
+nav_title: Outside links
 description: Make links to other domains open in a new tab with noopener and nofollow, exempt some domains, and mark single menu items to open in a new tab.
 ---
 

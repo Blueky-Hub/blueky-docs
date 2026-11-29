@@ -1,5 +1,6 @@
 ---
 title: Library and images overview
+nav_title: Overview
 description: Where you manage the site's images and videos: upload, filter, edit alt text, clean up unused images, auto-compress to WebP and add albums to pages.
 ---
 

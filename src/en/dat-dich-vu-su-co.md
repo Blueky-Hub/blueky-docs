@@ -1,5 +1,6 @@
 ---
 title: Fixing common booking messages
+nav_title: Common issues
 description: Seeing an error on the tour form, table form, food ordering or Quotes screen? See the real cause of each message and the steps that fix each case.
 ---
 

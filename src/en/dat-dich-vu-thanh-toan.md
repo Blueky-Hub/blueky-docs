@@ -1,5 +1,6 @@
 ---
 title: How payment works, holds and WooCommerce requirements
+nav_title: Payments and holds
 description: Which bookings take money through WooCommerce or Blueky Lite, when WooCommerce is required, how long a place is held and what happens if a guest never pays.
 ---
 

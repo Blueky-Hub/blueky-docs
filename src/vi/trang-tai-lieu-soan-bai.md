@@ -1,5 +1,6 @@
 ---
 title: Soạn một tài liệu bằng Markdown
+nav_title: Soạn bài Markdown
 description: Mở khung sửa nhanh để đặt tiêu đề, đường dẫn, icon, ảnh bìa, SEO và viết nội dung bằng Markdown ngay trên cây tài liệu.
 ---
 

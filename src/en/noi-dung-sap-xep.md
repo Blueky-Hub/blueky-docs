@@ -1,5 +1,6 @@
 ---
 title: Drag to arrange and nest pages in the tree
+nav_title: Drag to arrange
 description: Use the handle or the keyboard to reorder, nest sub-pages and move items to another group; the order changes on the site only when you press Save.
 ---
 

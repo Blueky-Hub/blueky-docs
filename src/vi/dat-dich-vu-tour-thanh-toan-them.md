@@ -1,5 +1,6 @@
 ---
 title: Tuỳ chọn thanh toán thêm cho tour
+nav_title: Thanh toán thêm
 description: Bật đặt cọc cố định, mức cọc khách chọn, trả khi đi tour, phụ thu, giá theo mùa, giảm đặt sớm và phí cố định, rồi điền ô của chúng ở tab Thanh toán thêm.
 ---
 

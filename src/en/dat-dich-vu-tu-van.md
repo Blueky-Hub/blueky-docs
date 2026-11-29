@@ -1,5 +1,6 @@
 ---
 title: Consultation services: working hours and appointment slots
+nav_title: Consultations
 description: Create one post per consultation service and set working hours, session length, how you meet and topics so guests book appointments without clashes.
 ---
 

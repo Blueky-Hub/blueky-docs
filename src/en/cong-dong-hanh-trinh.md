@@ -1,5 +1,6 @@
 ---
 title: Journey, walk through as a newcomer and count clicks
+nav_title: Newcomer journey
 description: The Journey page has three tabs with stages to walk through as a newcomer, notes left on pages and clicks on locked spots over 30 days.
 ---
 

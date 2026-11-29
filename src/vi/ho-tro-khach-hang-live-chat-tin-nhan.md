@@ -1,5 +1,6 @@
 ---
 title: Tin nhắn từ Live chat đi đâu: phiếu, email và FluentCRM
+nav_title: Nơi nhận tin nhắn
 description: Khi khách để lại lời nhắn trong khung chat, tin đi thành phiếu hỗ trợ hoặc email cho bạn, và có thể lưu liên hệ vào FluentCRM kèm thẻ.
 ---
 

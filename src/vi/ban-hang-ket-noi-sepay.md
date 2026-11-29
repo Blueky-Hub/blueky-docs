@@ -1,5 +1,6 @@
 ---
 title: Kết nối SePay để nhận tiền
+nav_title: Kết nối SePay
 description: Kết nối SePay bằng một nút hoặc nhập tay ngân hàng, số tài khoản và webhook, chọn tài khoản nhận tiền và bật chuyển khoản QR cho site.
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Danh mục tuỳ chọn, CSS và extension Blocksy
+nav_title: Tuỳ chọn, CSS, extension
 description: Tra mọi tuỳ chọn Customizer của Blocksy, sửa Additional CSS có sao lưu, bật hoặc tắt extension của Blocksy Companion qua AI.
 ---
 

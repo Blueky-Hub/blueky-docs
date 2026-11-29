@@ -1,5 +1,6 @@
 ---
 title: The Live chat AI assistant answers from your docs
+nav_title: AI assistant
 description: Turn on the AI assistant for the chat box: what it needs, how it answers only from your Docs, when it hands over to you, and the abuse limits.
 ---
 

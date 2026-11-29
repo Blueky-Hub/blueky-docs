@@ -1,5 +1,6 @@
 ---
 title: Trang Lộ trình bằng shortcode bkc_roadmap
+nav_title: Trang Lộ trình
 description: Dựng trang Lộ trình cho thành viên với các chặng, phần thưởng theo cấp, việc tiếp theo và người đồng hành bằng shortcode bkc_roadmap.
 ---
 

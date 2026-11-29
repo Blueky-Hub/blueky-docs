@@ -1,5 +1,6 @@
 ---
 title: Thiết lập đồng bộ tài liệu với GitHub
+nav_title: Thiết lập GitHub
 description: Tạo kho GitHub từ kho mẫu, nhập kho vào Cài đặt Docs, xem trước, đồng bộ, chọn lịch chạy hoặc webhook và dán token để đẩy bài lên.
 ---
 

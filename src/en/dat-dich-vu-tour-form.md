@@ -1,5 +1,6 @@
 ---
 title: The tour booking form and the bk_booking shortcode
+nav_title: Tour booking form
 description: See how guests pick a date, group size, pick-up and payment on the tour form, how it differs with and without WooCommerce, and where to place the form.
 ---
 

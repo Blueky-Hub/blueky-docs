@@ -1,5 +1,6 @@
 ---
 title: Tiến độ, Hướng dẫn nhanh và video của hồ sơ
+nav_title: Tiến độ và hướng dẫn
 description: Hiểu thanh tiến độ, mục bắt buộc, số đếm ký tự, nút (?), hộp Hướng dẫn nhanh và video trên trang Hồ sơ thương hiệu, và khi nào hồ sơ chuyển vào Cài đặt.
 ---
 

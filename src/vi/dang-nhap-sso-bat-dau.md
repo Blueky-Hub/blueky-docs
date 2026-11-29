@@ -1,5 +1,6 @@
 ---
 title: Cho app đăng nhập được bằng tài khoản site
+nav_title: Bắt đầu
 description: Làm theo khối Cần làm của Blueky SSO để cài FluentAuth, bật đăng nhập một lần, thêm app đầu tiên và kiểm tra app đã đăng nhập được.
 ---
 

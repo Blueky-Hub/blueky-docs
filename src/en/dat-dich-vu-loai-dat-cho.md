@@ -1,5 +1,6 @@
 ---
 title: Switch on booking kinds in Booking settings
+nav_title: Enable booking kinds
 description: Tick the booking kinds your site takes, switch features on or off and pick tour payment options. Menu items and post types show or hide to match.
 ---
 

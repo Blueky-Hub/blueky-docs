@@ -1,5 +1,6 @@
 ---
 title: Docs overview and first steps
+nav_title: Overview
 description: Blueky Docs builds a documentation site with a table of contents, Ctrl K search and GitHub sync; see what it does and where to start.
 ---
 
