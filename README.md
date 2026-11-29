@@ -1,55 +1,46 @@
-# Mintlify Starter Kit
+# Docs repo
 
-Use the starter kit to get your docs deployed and ready to customize.
-
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
-
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
-
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
-
-## AI-assisted writing
-
-Set up your AI coding tool to work with Mintlify:
-
-```bash
-npx skills add https://mintlify.com/docs
-```
-
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
-
-See the [AI tools guides](/ai-tools) for tool-specific setup.
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
+Public documentation, kept in sync with a WordPress site running the **Blueky Docs** add-on. Write here (or in WordPress): both sides stay in step.
 
 ```
-npm i -g mint
+docs.config.json          languages, doc sets, navigation tree (parents, order), conflict policy
+src/<lang>/<page>.md      one file per page, flat (no folders); the same file name in two languages = translations
+assets/<name>.png         images and videos, referenced as /assets/<name>.png
+scripts/validate.mjs      checks the repo before you commit
 ```
 
-Run the following command at the root of your documentation, where your `docs.json` is located:
+## Write a page
 
-```
-mint dev
-```
+1. Create `src/<lang>/<page>.md` (file name: `a-z`, `0-9`, `-`):
 
-View your local preview at `http://localhost:3000`.
+   ```markdown
+   ---
+   title: Install on Windows
+   description: One line shown under the title and used for SEO.
+   ---
 
-## Publishing changes
+   ## Download
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+   Body in Markdown. Do not repeat the title as `# H1`; start at `##`.
+   ```
 
-## Need help?
+2. Add the page to the tree in `docs.config.json` (`pages` is nested: an object with `page` and `pages` makes children).
+3. Put images in `assets/` and refer to them as `![Alt text](/assets/name.png)`.
+4. Run `node scripts/validate.mjs`, commit, push. The site picks the change up within minutes (webhook) or on its next scheduled run.
 
-### Troubleshooting
+Frontmatter keys: `title` (required), `slug` (URL slug, default = file name), `status` (`publish` default, `draft`, `private`, `pending`), `description`, `icon`, `hide_toc`. Other keys are kept and written back untouched.
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
+## Markdown that renders as rich blocks
 
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+Notes (`::: note`), steps, tabs, cards, accordions, video, tables, code with a language, footnotes: see [AGENTS.md](AGENTS.md#syntax).
+
+## How the sync works
+
+- **Pull**: the site asks GitHub for the newest commit (one cheap request; nothing changed = nothing happens), downloads the repo once when there is a new commit, and writes only the pages whose file changed. Images are added to the Media Library once.
+- **Push**: pages edited in WordPress (and new ones), the navigation tree and the images they use go back as **one commit**. Only published pages are pushed.
+- **Conflict** (same page edited on both sides since the last sync): `"conflict"` in `docs.config.json` decides: `wp` (default) the site wins on push and your version stays in git history, `repo` the repo wins, `skip` keep both and report.
+- Renaming a file (`git mv`) keeps the page: same content or same `title` is recognised as a rename. Rename it in every language folder and update its key in `docs.config.json` in the same commit.
+- Deleting a file: depending on the site setting the page is moved to the WordPress trash by itself (restorable, with safety limits) or waits for a button.
+- Nothing is permanently deleted automatically. Delete a page in one place, then use the button in *GitHub sync…* to finish on the other side: a file you removed here lets you move the page to the WordPress trash; a page you trashed on the site lets you delete its file here.
+
+Set it up in WordPress: **Docs → Tree → GitHub sync…** (repo, optional token for pushing, schedule, webhook).
