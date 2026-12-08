@@ -42,4 +42,4 @@ Nếu nhật ký của nhà cung cấp ghi thư bị chặn (suppressed), địa
 
 ## Bước tiếp theo
 
-Nếu khách nhận quá nhiều thư hoặc thư tới dồn một lúc, xem [Email gửi dồn và việc hẹn giờ WP-Cron](email-gui-don-wp-cron). Nếu thư tới địa chỉ lạ, xem [Chặn email giỏ hàng bỏ dở do bot spam](email-chan-spam-gio-bo-do).
+Nếu thư tới địa chỉ lạ, xem [Chặn email giỏ hàng bỏ dở do bot spam](email-chan-spam-gio-bo-do).

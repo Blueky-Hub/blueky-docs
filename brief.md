@@ -54,7 +54,7 @@ Một set `blueky`. Mỗi nhóm là trang cha rỗng, trang con đầu là bài 
 **In:** mọi màn hình, tab, cài đặt, khối, shortcode, ability MCP có thật trong code của 8 plugin Blueky.
 
 **Out:**
-- Cách dùng WordPress, WooCommerce, FluentCommunity, Blocksy ngoài phần Blueky thêm vào. Ngoại lệ: nhóm Email sending nói về gửi thư (SMTP, SPF/DKIM/DMARC, WP-Cron, FunnelKit) vì thư của Blueky phụ thuộc chúng.
+- Cách dùng WordPress, WooCommerce, FluentCommunity, Blocksy ngoài phần Blueky thêm vào. Ngoại lệ: nhóm Email sending nói về gửi thư (SMTP, SPF/DKIM/DMARC, FunnelKit) vì thư của Blueky phụ thuộc chúng.
 - Tính năng chưa có trong code (không viết "sắp có").
 
 **Claims we never make:**
@@ -305,5 +305,4 @@ Cập nhật khi thêm trang: key, title, set, type, languages, status. (Điền
 | email | Email sending | blueky | group | vi, en | written |
 | email-tong-quan | Tổng quan Email: ai gửi thư gì và cách chặn spam | blueky | page | vi, en | written |
 | email-khong-toi-khach | Email không tới khách hoặc vào thư rác | blueky | page | vi, en | written |
-| email-gui-don-wp-cron | Email gửi dồn và việc hẹn giờ WP-Cron | blueky | page | vi, en | written |
 | email-chan-spam-gio-bo-do | Chặn email giỏ hàng bỏ dở do bot spam | blueky | page | vi, en | written |

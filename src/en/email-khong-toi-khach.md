@@ -42,4 +42,4 @@ If the provider's log shows mail as suppressed, that address bounced or reported
 
 ## Next steps
 
-If customers get too many emails or they arrive in a burst, see [Email in bursts and WP-Cron scheduling](email-gui-don-wp-cron). If mail goes to strange addresses, see [Stop spam abandoned-cart emails from bots](email-chan-spam-gio-bo-do).
+If mail goes to strange addresses, see [Stop spam abandoned-cart emails from bots](email-chan-spam-gio-bo-do).

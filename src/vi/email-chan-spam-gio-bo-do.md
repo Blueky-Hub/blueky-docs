@@ -28,7 +28,6 @@ Tên nhãn có thể khác theo phiên bản FunnelKit; hãy tìm mục tương 
 
 - Đặt khoảng chờ giữa các email trong kịch bản (ví dụ 1 giờ, 1 ngày, 3 ngày); khoảng chờ bằng 0 làm thư gửi dồn.
 - Kiểm tra chỉ có **một** kịch bản giỏ bỏ dở đang bật.
-- Site ít khách thì việc hẹn giờ chạy dồn: xem [Email gửi dồn và việc hẹn giờ WP-Cron](email-gui-don-wp-cron).
 
 ## Bước tiếp theo
 

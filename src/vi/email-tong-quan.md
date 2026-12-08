@@ -31,5 +31,4 @@ Trang thanh toán và giỏ hàng WooCommerce không do Blueky quản lý, nên 
 ## Bước tiếp theo
 
 - Khách không nhận được thư hoặc thư vào thư rác: [Email không tới khách hoặc vào thư rác](email-khong-toi-khach).
-- Thư tới dồn một lúc hoặc trễ: [Email gửi dồn và việc hẹn giờ WP-Cron](email-gui-don-wp-cron).
 - Nhật ký thư đầy email lạ: [Chặn email giỏ hàng bỏ dở do bot spam](email-chan-spam-gio-bo-do).

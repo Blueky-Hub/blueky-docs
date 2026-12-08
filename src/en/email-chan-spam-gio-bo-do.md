@@ -28,7 +28,6 @@ Labels may differ by FunnelKit version; look for the matching option.
 
 - Set a wait between the emails in the automation (for example 1 hour, 1 day, 3 days); a wait of zero sends them in a burst.
 - Check that only **one** abandoned-cart automation is on.
-- On a quiet site, scheduled jobs run in a burst: see [Email in bursts and WP-Cron scheduling](email-gui-don-wp-cron).
 
 ## Next steps
 

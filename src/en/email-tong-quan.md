@@ -31,5 +31,4 @@ The WooCommerce checkout and cart are not managed by Blueky, so those limits do 
 ## Next steps
 
 - Customers get no mail or it lands in spam: [Email not reaching customers or landing in spam](email-khong-toi-khach).
-- Mail arrives in a burst or late: [Email in bursts and WP-Cron scheduling](email-gui-don-wp-cron).
 - Mail log full of strange emails: [Stop spam abandoned-cart emails from bots](email-chan-spam-gio-bo-do).
