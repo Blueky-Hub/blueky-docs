@@ -32,7 +32,7 @@ Thông báo: **Ngày này đã kín chỗ. Chọn ngày khác.**, **Ngày này c
 
 Thông báo: **Bạn đã gửi quá nhiều lần. Thử lại sau hoặc liên hệ chúng tôi.** (tour) hoặc **… Thử lại sau hoặc gọi cho chúng tôi.** (đặt bàn, lịch hẹn)
 
-**Nguyên nhân:** một IP gửi quá 6 lần mỗi giờ, hoặc một IP, email, số điện thoại đã có 3 đơn đang chờ xác nhận. Xác nhận hoặc huỷ các đơn chờ ở [Đơn đặt bàn và lịch hẹn](dat-dich-vu-don-ban-lich), hoặc để khách thử lại sau.
+**Nguyên nhân:** một IP gửi quá 6 lần mỗi giờ, một email gửi quá 6 đơn mỗi giờ, một IP, email, số điện thoại đã có 3 đơn đang chờ xác nhận, hoặc cả site đã nhận đủ 300 đơn công khai trong ngày. Xác nhận hoặc huỷ các đơn chờ ở [Đơn đặt bàn và lịch hẹn](dat-dich-vu-don-ban-lich), hoặc để khách thử lại sau.
 
 ## Giờ đặt bàn không còn
 

@@ -48,6 +48,7 @@ Bạn đổi được chữ trên nút ở ô **Chữ trên nút đặt** của 
 
 - Tour chỉ vào giỏ qua form đặt tour. Thêm bằng đường khác (link `?add-to-cart=`, plugin khác) thì hệ thống gỡ ra và nhắc khách chọn ngày.
 - Mỗi chuyến giới hạn chỗ được kiểm lại lúc tạo đơn; hai khách bấm cùng lúc không lấy chung chỗ cuối. Khi tour hết chỗ, form báo và ngày đó ngừng nhận đặt.
+- Site không có WooCommerce cũng có giới hạn như form đặt bàn: mỗi IP tối đa 6 lần mỗi giờ, mỗi IP, email hoặc số điện thoại tối đa 3 đơn đang chờ, mỗi email tối đa 6 đơn mỗi giờ, cả site tối đa 300 đơn công khai mỗi ngày. Người quản trị không bị giới hạn.
 - Giỏ để lâu mà ngày đã qua, hoặc bảng giá và giờ đã đổi, thì tour bị gỡ và khách được nhắc đặt lại.
 - Form giữ chạy tốt khi trang bị cache: mã bảo mật lấy mới khi khách bắt đầu điền.
 

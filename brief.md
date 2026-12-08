@@ -39,6 +39,7 @@ Danh sách đầy đủ tab/tính năng theo nhóm nằm ở bảng Inventory (m
 | Cộng đồng | Mở rộng FluentCommunity: khối, điểm, hành trình, gói trả phí | live | Blueky Community | cong-dong |
 | Đặt dịch vụ | Đặt tour, bàn, lịch hẹn, báo giá | live | Blueky Booking | dat-dich-vu |
 | Đăng nhập SSO | Một tài khoản cho nhiều ứng dụng | live | Blueky SSO | dang-nhap-sso |
+| Khoá học | Bán và dạy khoá online: học phần, bài, kiểm tra, tiến độ | live | Blueky Course | khoa-hoc |
 
 ## Sections
 Một set `blueky`. Mỗi nhóm là trang cha rỗng, trang con đầu là bài Tổng quan. Quy tắc: `.agent/skills/blueky-write-docs/references/blueky-docs-structure.md`.
@@ -54,7 +55,7 @@ Một set `blueky`. Mỗi nhóm là trang cha rỗng, trang con đầu là bài 
 **In:** mọi màn hình, tab, cài đặt, khối, shortcode, ability MCP có thật trong code của 8 plugin Blueky.
 
 **Out:**
-- Cách dùng WordPress, WooCommerce, FluentCommunity, Blocksy ngoài phần Blueky thêm vào. Ngoại lệ: nhóm Email sending nói về gửi thư (SMTP, SPF/DKIM/DMARC, FunnelKit) vì thư của Blueky phụ thuộc chúng.
+- Cách dùng WordPress, WooCommerce, FluentCommunity, Blocksy ngoài phần Blueky thêm vào. Ngoại lệ: nhóm Gửi email nói về gửi thư (SMTP, SPF/DKIM/DMARC, FunnelKit) vì thư của Blueky phụ thuộc chúng.
 - Tính năng chưa có trong code (không viết "sắp có").
 
 **Claims we never make:**
@@ -302,7 +303,15 @@ Cập nhật khi thêm trang: key, title, set, type, languages, status. (Điền
 | dang-nhap-sso-du-lieu-app | Dữ liệu app nhận được khi người dùng đăng nhập | blueky | page | vi, en | written |
 | dang-nhap-sso-webhook | Báo cho app khi thành viên thay đổi bằng webhook | blueky | page | vi, en | written |
 | dang-nhap-sso-su-co | Sửa lỗi khi đăng nhập SSO không chạy | blueky | page | vi, en | written |
-| email | Email sending | blueky | group | vi, en | written |
+| email | Gửi email | blueky | group | vi, en | written |
 | email-tong-quan | Tổng quan Email: ai gửi thư gì và cách chặn spam | blueky | page | vi, en | written |
 | email-khong-toi-khach | Email không tới khách hoặc vào thư rác | blueky | page | vi, en | written |
-| email-chan-spam-gio-bo-do | Chặn email giỏ hàng bỏ dở do bot spam | blueky | page | vi, en | written |
+| email-chan-spam-gio-bo-do | Chặn bot spam làm email giỏ hàng bỏ rơi gửi tràn lan | blueky | page | vi, en | written |
+| khoa-hoc | Khoá học | blueky | group | vi, en | written |
+| khoa-hoc-tong-quan | Tổng quan Khoá học: bán và dạy khoá online | blueky | page | vi, en | written |
+| khoa-hoc-tao-khoa | Tạo khoá học, học phần và bài đầu tiên | blueky | page | vi, en | written |
+| khoa-hoc-cac-o-bai-hoc | Các ô của bài học và cách ghi câu hỏi | blueky | page | vi, en | written |
+| khoa-hoc-tien-do-cap-do | Tiến độ, cấp độ và bài kiểm tra vượt chặng | blueky | page | vi, en | written |
+| khoa-hoc-ve-dich-ban-tin | Cài vạch đích, link sản phẩm và bản tin | blueky | page | vi, en | written |
+| khoa-hoc-tai-nguyen | Tạo trang Tài nguyên cho khoá học | blueky | page | vi, en | written |
+| khoa-hoc-tham-chieu | Tham chiếu Khoá học: shortcode, dữ liệu Google, bảo mật | blueky | page | vi, en | written |

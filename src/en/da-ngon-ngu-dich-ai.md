@@ -43,6 +43,14 @@ The title, excerpt and content (blocks, HTML tags, shortcodes and links stay as 
 
 The work runs in the background in parts (about 3500 characters each), so the host does not cut it off midway. Leaving the page while it runs shows a warning.
 
+A few limits keep it safe:
+
+- Only people who may read the source post can translate it; private posts are not sent to AI.
+- Users who are not administrators have a limit of 200 parts per day; administrators have none. When the limit is reached, try again tomorrow or ask an administrator.
+- A translation that drops a shortcode, value or link of the original is rejected instead of saved, and secret fields (passwords, keys) are not copied.
+- After 6 errors in a row the addon stops calling AI so it costs no more; press **Continue** to run again.
+- A half-finished AI translation is cleaned up when the post is published.
+
 ## When AI hits an error
 
 | You see | What to do |

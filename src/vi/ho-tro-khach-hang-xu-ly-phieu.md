@@ -52,6 +52,7 @@ Bộ lọc gồm **Phòng ban**, **Người phụ trách** (kèm lựa chọn **
 
 Cột chính hiện hội thoại theo thứ tự thời gian, mỗi tin có nhãn **Nhân viên**, **Khách hàng** hoặc **Ghi chú nội bộ**, kèm tệp đính kèm. Dưới cùng là form **Trả lời**:
 
+- Dòng dưới ô trả lời ghi rõ khách hàng sẽ nhận email trả lời tới địa chỉ nào. Dòng này ẩn khi bạn chọn **Ghi chú nội bộ**.
 - Ô tệp đính kèm chỉ hiện khi **Số tệp mỗi tin** lớn hơn 0.
 - Khi chọn **Ghi chú nội bộ**, nút **Gửi** đổi thành **Lưu ghi chú**.
 - Chọn **Đã hoàn thành** ở ô trạng thái (và không phải ghi chú) thì trình duyệt hỏi xác nhận, vì khách hàng sẽ nhận email.

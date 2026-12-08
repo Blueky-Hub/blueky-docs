@@ -37,6 +37,8 @@ Vào **Blueky › Cộng đồng › Trải nghiệm**, tab **Người lạ & b�
 - Một email chỉ có một khoản đang chờ cho mỗi khoá; bấm lại là mở lại khoản cũ. Người lạ tạo mã tối đa 5 lần mỗi giờ mỗi địa chỉ IP.
 - Tiền về đủ: addon tìm tài khoản theo email (chưa có thì tạo), thêm vào khoá và nhóm thực hành, gắn thẻ FluentCRM. Mọi bước ghi vào lịch sử khoản thanh toán ở Blueky Lite.
 - Quản trị viên thử trọn luồng với khoản 2.000 ₫.
+- Giá không âm: giá bằng hoặc nhỏ hơn 0 không tự mở khoá học. Mở khoá cần trả đủ theo giá hiện tại.
+- Hết hạn thuê bao không gỡ học viên khỏi không gian của khoá họ đã mua.
 
 Màn hình khoá có giá và nút, **Học thử** ngay tại chỗ, thẻ nhóm của khoá và dòng "Hoặc mở miễn phí ở Cấp N" nếu bạn đặt cấp ở [Gamify và cấp độ](cong-dong-cap-do).
 

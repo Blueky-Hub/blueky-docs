@@ -20,7 +20,7 @@ Open the [support portal](ho-tro-khach-hang-cong-ho-tro) and log in with the acc
 The button is on the portal home and in the sidebar.
 
 @step Fill in the request information
-Choose the **Department**, the **Related product** (your own order or payment, or **None**) and the **Priority**. The **Requested by** field already shows your account.
+Choose the **Department**, the **Related product** (your own order or payment, or **None**) and the **Priority**. **Related product** is hidden when you have no order or payment yet, and **Priority** is hidden when the site owner turns it off. The **Requested by** field already shows your account.
 
 @step Write the details
 Enter the **Subject** and the **Message**: what you did, what you expected and what happened. Add screenshots or files in the attachment field.

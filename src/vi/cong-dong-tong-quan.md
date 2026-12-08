@@ -38,4 +38,8 @@ Mọi tính năng bật tắt riêng từng phần. Các khối ở trang **Tr�
 - [Shortcode](cong-dong-shortcode) {code} — hiện số liệu cộng đồng trên trang
 :::
 
+## Dữ liệu cá nhân
+
+Bình luận đã lưu, bản nháp Markdown, thẻ thành viên, dữ liệu hành trình và các space đã cấp theo thẻ có trong công cụ **Xuất dữ liệu cá nhân** và **Xóa dữ liệu cá nhân** của WordPress, mục **Blueky Community**, khi thành viên yêu cầu.
+
 Mới bắt đầu thì đọc [Bắt đầu với Blueky Community](cong-dong-bat-dau) trước.

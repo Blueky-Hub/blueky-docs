@@ -19,6 +19,8 @@ Ngôn ngữ chính giữ nguyên địa chỉ; ngôn ngữ khác nằm dưới `
 | **canonical** và địa chỉ Open Graph | Trang có ngôn ngữ phụ | Giữ tiền tố `/mã/` kể cả với SEOPress, Yoast, Rank Math |
 | Link logo | Trang ngôn ngữ phụ | Bấm logo về trang chủ của ngôn ngữ đang xem, không phải trang chủ gốc |
 
+Trang tìm kiếm, trang 404, trang phân trang, bản dịch đặt noindex và bản dịch có mật khẩu không có hreflang. Ngôn ngữ viết từ phải sang trái (như Ả Rập, Do Thái) được đặt chiều chữ đúng.
+
 Trang chủ, trang blog, kho lưu trữ của loại nội dung được dịch (như `/video/` ↔ `/vi/video/`), trang bài và chuyên mục đều có hreflang khi có bản dịch tương ứng.
 
 ## Sitemap và bộ nhớ đệm

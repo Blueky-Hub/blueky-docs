@@ -50,7 +50,9 @@ The submit button reads **Book and pay** with prepayment, **Send table request**
 
 - Each IP address can send at most 6 times per hour.
 - Each IP, email or phone number can have only 3 bookings awaiting confirmation for dates from today on. A prepaid booking whose hold has run out does not count.
-- Administrators are exempt from these two limits.
+- Each email address can send at most 6 bookings per hour, so switching IP does not allow bulk sending.
+- The whole site accepts at most 300 public table and appointment bookings per day.
+- Administrators are exempt from these limits.
 - A hidden field labelled **Leave this field empty** catches robots: anyone who fills it in does not create a booking.
 - Two guests sending at the same moment for the same day are handled one after the other, so nobody takes the last place twice.
 

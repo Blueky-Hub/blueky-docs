@@ -58,11 +58,17 @@ Dán fine-grained token có quyền `Contents: read and write` trên đúng kho 
 
 Bật **Cập nhật khi push**, rồi ở kho GitHub vào Settings → Webhooks → Add. Dán **URL** và **Secret** hiện ở trang này, chọn content type `application/json` và “Just the push event”.
 
+## Kho còn nội dung mẫu
+
+Nếu kho còn các trang mẫu của kho mẫu và site đã có tài liệu riêng, site không tự kéo chúng về. Khung **Kho còn nội dung mẫu** cho bạn chọn: **Đẩy bài từ site lên trước**, **Xoá nội dung mẫu trong kho** (cả hai cần token) hoặc **Vẫn kéo trang mẫu về** (chúng vào tài liệu thành bộ "Bắt đầu").
+
 ## Điều cần biết
 
 - Khi không có gì mới, mỗi lần chạy chỉ gửi một yêu cầu rất nhẹ tới GitHub. Có commit mới thì site tải kho một lần và chỉ ghi các bài có tệp đã đổi.
 - Chiều đẩy gói mọi thay đổi (bài sửa ở site, cây điều hướng, ảnh mới) vào **một commit**. Lần đẩy đầu tiên gửi mọi bài đã xuất bản.
 - Bài nháp, riêng tư hoặc có mật khẩu không bao giờ bị đẩy lên.
+- Tên kho ở thanh trạng thái là liên kết công khai; bấm để mở kho. Kho sự thật có nút **Xem tài liệu** ở thanh trên.
+- Đồng bộ bỏ qua ảnh quá lớn, tệp ZIP bị cắt dở và dữ liệu sai kiểu thay vì nạp bản hỏng; tài liệu trùng địa chỉ bị bỏ kèm cảnh báo.
 - Giới hạn: tệp Markdown tối đa 1 MB, ảnh và video tối đa 10 MB. Site chỉ nhận ảnh `png`, `jpg`, `gif`, `webp`, `avif`, `svg` và video `mp4`, `webm` trong `assets/`, tên tệp bài là `a-z`, `0-9` và dấu `-`, và chỉ đọc tối đa 5.000 tệp mỗi lần tải kho. Kho phải đọc được trong một lần gọi GitHub (khoảng 100.000 mục).
 - Chạy nền (lịch hoặc webhook) thực hiện với tư cách quản trị viên đầu tiên, để nội dung lưu giống như khi bạn bấm nút.
 - Đổi tên tệp (`git mv`) được nhận ra: bài giữ ID, bản dịch và vị trí; địa chỉ cũ được chuyển hướng. Đổi tên cả hai ngôn ngữ cùng lúc.

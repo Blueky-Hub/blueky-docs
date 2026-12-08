@@ -18,6 +18,16 @@ Thẻ **Khung chat** hiện dòng **Trợ lý AI chưa bật** kèm nút **Bật
 
 Khi đủ điều kiện, lựa chọn **Hỏi trợ lý AI** ở mục **Khách truy cập thấy gì** hoạt động và có thể bật tắt.
 
+## Cho AI đọc thêm nội dung
+
+Mặc định AI chỉ đọc bài Docs. Ở thẻ **Khung chat**, mục **AI đọc thêm** cho AI đọc thêm các bài đã xuất bản của loại bài bạn tích (ví dụ bài học) và các trang theo ID (cách nhau dấu phẩy). Tối đa 200 bài, mỗi bài 20.000 ký tự. Khách hỏi từ một trang trong số này thì AI luôn đọc trang đó.
+
+::: caution Nội dung thành viên
+Nội dung chỉ dành cho thành viên cũng đọc được qua AI. Chỉ chọn thứ bạn sẵn lòng chia sẻ.
+:::
+
+Mục **Mở từ link trong bài** có ô **Điền sẵn tên trang**. Khách bấm liên kết `#chat` trong một bài thì ô tin nhắn có sẵn chữ **Chữ điền sẵn**, trong đó `{title}` là tên trang.
+
 ## Trợ lý hoạt động thế nào
 
 ::: steps

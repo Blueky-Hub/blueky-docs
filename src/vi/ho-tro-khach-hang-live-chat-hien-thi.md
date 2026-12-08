@@ -12,6 +12,7 @@ Thẻ **Hiển thị** trả lời hai câu hỏi: nút chat hiện ở những 
 |:---|:---|
 | **Trang** | **Mọi trang** (mặc định), **Chỉ ở** (chỉ các chỗ bạn chọn) hoặc **Trừ** (mọi nơi trừ các chỗ bạn chọn) |
 | **Ai thấy** | **Mọi người** (mặc định), **Khách truy cập** (chưa đăng nhập) hoặc **Thành viên** (đã đăng nhập) |
+| **Nút nổi** | **Mọi trang** (mặc định), **Trừ** hoặc **Chỉ mở bằng link** |
 | **Ẩn ở** | Bốn ô tích ở bảng dưới |
 
 Khi chọn **Chỉ ở** hoặc **Trừ**, hai ô hiện ra: các ô tích loại trang và ô **Đường dẫn**.
@@ -30,6 +31,16 @@ Khi chọn **Chỉ ở** hoặc **Trừ**, hai ô hiện ra: các ô tích loạ
 | **Không tìm thấy trang (404)** | Trang lỗi 404 |
 
 Ô **Đường dẫn** nhận mỗi dòng một đường dẫn, `*` là bất kỳ: `/tour/*` là mọi trang tour, và `/lien-he/` là một trang.
+
+## Nút nổi
+
+Mục **Nút nổi** dành cho trang cần chat nhưng nút nổi và bong bóng mời lại vướng, ví dụ che nút **Tiếp** ở bài học.
+
+- **Mọi trang**: nút nổi hiện ở mọi trang đã chọn ở mục **Trang**.
+- **Trừ**: nút nổi và bong bóng mời ẩn ở những chỗ bạn chọn. Chọn bằng các ô tích loại trang, hoặc gõ mỗi dòng một mục vào ô: ID trang (`123`), loại bài (`type:lesson`) hoặc đường dẫn (`/bai-hoc/*`).
+- **Chỉ mở bằng link**: không có nút nổi. Chat chỉ mở khi khách bấm liên kết `#chat`, `#chat-human`, `#chat-ai` hoặc `#chat-form`, xem [nút chat](ho-tro-khach-hang-live-chat-nut).
+
+Ở trang đã ẩn nút nổi, liên kết `#chat` trong bài vẫn mở được khung chat.
 
 ## Nơi chat tự ẩn
 

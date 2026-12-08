@@ -13,6 +13,7 @@ Three tabs in Support settings control how tickets run: **Tickets** (general rul
 | **Default administrator** | First administrator | Gets tickets when a department has no staff |
 | **Only customers** | On | On: only people with a WooCommerce order, a paid Blueky Lite payment or a FluentCommunity profile can send tickets. Off: any logged-in account |
 | **Department required** | On | Customers must choose a department when they send a request |
+| **Customers set priority** | On | Off: customers do not see the **Priority** field and new tickets are Medium. Staff can still change it on the ticket |
 | **Auto-complete after** | 3 days | An answered ticket with no customer reply for this many days is completed. Enter 0 to never auto-close, up to 365 |
 
 ## The Attachments tab

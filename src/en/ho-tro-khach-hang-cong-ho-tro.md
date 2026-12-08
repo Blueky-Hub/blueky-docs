@@ -14,6 +14,7 @@ Open Blueky → Settings → **Support settings**, tab **Support portal**.
 |:---|:---|:---|
 | **Address** | `support` | The portal address, for example `your-domain/support/`. After you change it, Blueky refreshes the address by itself |
 | **Colour** | The primary colour of the Brand profile | Enter a code like `#2563eb`. Leave it empty to use the brand colour |
+| **Log-in help** | Empty | The docs page for the "Can't log in? See the guide" link on the log-in screen. With Blueky Languages it opens the translation in the language being viewed. Empty is the Blueky Docs home page; with no Blueky Docs there is no link |
 
 ## How customers reach the portal
 
@@ -40,7 +41,8 @@ Customers follow the steps in the [guide to sending a request](ho-tro-khach-hang
 
 - Someone who does not qualify (with **Only customers** on) sees "Support tickets are for customers", with the conditions: placed an order, made a payment or joined the community. Change it in [ticket rules](ho-tro-khach-hang-quy-tac-phieu).
 - One customer can send at most 10 tickets per hour and 20 replies per hour. Staff replies are not limited.
-- Ten failed log-ins mean a 15 minute wait.
+- Ten failed log-ins mean a 15 minute wait. Too many log-in attempts from one IP address are also blocked for 15 minutes.
+- When you open the portal at an address with a language code, for example `/vi/support/`, every link, the **Cancel** button and the page you return to after logging in keep that language.
 - The portal is never cached, because its content changes with the viewer.
 
 ::: note Ticket or request

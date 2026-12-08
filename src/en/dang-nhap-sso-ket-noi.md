@@ -49,6 +49,7 @@ The key is created automatically the first time using PHP's OpenSSL. If the serv
 | Temporary sign-in code | Single use, lives 120 seconds |
 | Sign-in token | Lives 1 hour |
 | Sign-in refresh | Only when the app asks for `offline_access`; lives 30 days and each use is replaced by a new one |
+| Repeated failures | More than 30 failed token requests from one IP within 5 minutes get a 429 (with `Retry-After`) until the 5 minutes pass; successful requests are not counted |
 | Sign out | `/wp-json/blueky-sso/v1/logout`: signs out of WordPress only when the app presents the identity token of the person currently signed in |
 
 The main addresses sit under `/wp-json/blueky-sso/v1/` (authorize, token, userinfo, jwks) and Discovery at `/.well-known/openid-configuration`; OIDC libraries read them all from Discovery.
@@ -56,6 +57,10 @@ The main addresses sit under `/wp-json/blueky-sso/v1/` (authorize, token, userin
 ::: caution Page caches and Cloudflare
 If the site sits behind a page cache or Cloudflare, exclude `/wp-json/blueky-sso/` and `/.well-known/openid-configuration` from caching. The site already sends no-cache instructions, except JWKS, which may be cached for 1 hour.
 :::
+
+## Exporting and erasing personal data
+
+SSO data kept per account (the apps someone signed in to, refresh tokens) appears under **Blueky SSO** in the WordPress **Export Personal Data** and **Erase Personal Data** tools. Erasing also revokes that person's live tokens, so they are signed out of every app.
 
 ## Next steps
 

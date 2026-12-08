@@ -30,7 +30,7 @@ Docs creates three kinds of address automatically, covering only published docs 
 |---|---|
 | `/llms.txt` | An index: doc sets by language, one line per doc with a Markdown link and description |
 | `/llms-full.txt` | The full text of every doc in one Markdown file |
-| `/docs/doc-name.md` (and `/docs/<code>/doc-name.md`) | The Markdown version of each doc |
+| `/docs/doc-name.md` (and `/docs/<code>/doc-name.md`) | The Markdown version of each doc; its canonical points to the original HTML page so search engines do not treat it as a duplicate |
 
 The result is kept until a doc changes, for one day at most. `llms-full.txt` can be several MB, so it is stored as a file in the uploads folder; while it is being rebuilt, other requests get a 503 and can retry a few minutes later. If the site root already has a real `llms.txt` file, that file wins. With multilingual off, translations are left out of these files.
 

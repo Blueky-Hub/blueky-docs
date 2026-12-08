@@ -13,6 +13,7 @@ Ba thẻ trong Cài đặt hỗ trợ điều khiển cách phiếu vận hành:
 | **Quản trị viên mặc định** | Quản trị viên đầu tiên | Nhận phiếu khi phòng ban chưa có nhân viên |
 | **Chỉ khách hàng** | Bật | Bật: chỉ người có đơn WooCommerce, khoản Blueky Lite đã trả hoặc là thành viên FluentCommunity mới gửi được phiếu. Tắt: mọi tài khoản đã đăng nhập |
 | **Bắt buộc chọn phòng ban** | Bật | Khách hàng phải chọn phòng ban khi gửi yêu cầu |
+| **Khách chọn mức ưu tiên** | Bật | Tắt: khách không thấy ô **Ưu tiên** và phiếu mới ở mức Trung bình. Nhân viên vẫn đổi được trong phiếu |
 | **Tự hoàn thành sau** | 3 ngày | Phiếu đã trả lời mà khách hàng im lặng quá số ngày này thì tự hoàn thành. Nhập 0 để không tự đóng, tối đa 365 |
 
 ## Thẻ Tệp đính kèm

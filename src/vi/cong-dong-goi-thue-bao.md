@@ -21,6 +21,9 @@ Trong Blueky Lite, tab **Thuê bao**, mở form của gói bạn muốn (tạo m
 @step Chọn space và khoá học
 Ở dòng **Mở space / khoá học**, tick các space và khoá học (khoá học có chú thích "khoá học"). Gói có space thì khách hàng luôn được tạo tài khoản, nếu chưa có.
 
+@step Chọn thẻ Mở trọn đời (tuỳ chọn)
+Nếu đã tạo [Thẻ thành viên](cong-dong-the-thanh-vien), dòng **Mở trọn đời** cho chọn một thẻ. Tiền về là khách được gắn thẻ này và giữ nguyên sau khi thuê bao hết; thẻ quyết định phần nào mở mãi.
+
 @step Lưu gói
 Lưu gói như thường. Ở danh sách gói, mục quyền của gói hiện dòng **Cộng đồng:** kèm tên các space.
 :::

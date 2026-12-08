@@ -27,7 +27,7 @@ Tab **Lượt bấm chỗ khoá** cho biết thành viên và người lạ bấ
 | Tab | Nội dung |
 |:---|:---|
 | Đi thử | Bảng các chặng với số thành viên thật đang ở cấp đó (kèm số người đăng ký hơn 3 ngày vẫn 0 điểm ở cấp đầu) và kết quả chấm lần gần nhất. Lịch sử giữ 20 lượt đi gần nhất |
-| Ghi chú | Ghi chú kèm vai, đường dẫn và chỗ bấm; chia **Chưa xong** và **Đã xong**. Ghi chú là nội dung riêng, không công khai |
+| Ghi chú | Ghi chú kèm vai, đường dẫn và chỗ bấm; chia **Chưa xong** và **Đã xong**. Ghi chú là nội dung riêng, không công khai, tối đa 5000 ký tự mỗi ghi chú |
 | Lượt bấm chỗ khoá | Tổng lượt trong 30 ngày, tách số lượt của thành viên và người lạ, theo loại chỗ bấm và trang |
 
 Chỗ bấm được đếm gồm: Thẻ khoá học có ổ khoá, Nút Mua ngay, Nút Tham gia, Đăng bài khi chưa đủ cấp, Nhắn tin khi chưa đủ cấp, Dòng Mở khoá ở Bảng xếp hạng, Màn hình khoá của khoá học, Người lạ bấm, Nút Nâng cấp.

@@ -13,13 +13,13 @@ Dành cho chủ site và đội nội dung cần viết hướng dẫn, trung t�
 ## Làm việc ở đâu
 
 - **Kho sự thật** (Blueky, nhóm Hệ thống nội dung) mở màn **Cấu trúc tài liệu**: cây kéo thả để thêm, sắp xếp và sửa tài liệu.
-- **Cài đặt Docs** (Blueky › Cài đặt › nhóm Addon) giữ phần đồng bộ GitHub.
+- **Cài đặt Docs** (Blueky › Cài đặt › nhóm Addon) giữ phần đồng bộ GitHub, **Giao diện** và **Ngôn ngữ** của Docs.
 - Ngoài site, khách đọc tài liệu ở `/docs/`.
 
 Mục **Kho sự thật** trên Blueky cũng có thẻ tóm tắt số tài liệu đã xuất bản, số nháp, số bộ tài liệu, cùng nút **Sắp xếp tài liệu** và **Xem trang tài liệu**.
 
 ::: note Quyền cần có
-Xem và sửa cây cần quyền sửa bài viết. Thêm hoặc đổi tên bộ tài liệu cần quyền quản lý danh mục. Các nút **Ngôn ngữ…**, **Giao diện…** và **Đồng bộ GitHub…** chỉ hiện với quản trị viên.
+Xem và sửa cây cần quyền sửa bài viết. Thêm hoặc đổi tên bộ tài liệu cần quyền quản lý danh mục. Các nút **Cài đặt Docs…** và **Đồng bộ GitHub…** chỉ hiện với quản trị viên.
 :::
 
 ## Các phần của Trang tài liệu

@@ -14,6 +14,7 @@ Mở Blueky → Cài đặt → **Cài đặt hỗ trợ**, thẻ **Cổng hỗ 
 |:---|:---|:---|
 | **Đường dẫn** | `support` | Địa chỉ cổng, ví dụ `tên-miền/support/`. Đổi xong, Blueky tự làm mới đường dẫn |
 | **Màu** | Màu chính trong Hồ sơ thương hiệu | Nhập mã dạng `#2563eb`. Để trống là dùng màu thương hiệu |
+| **Hướng dẫn đăng nhập** | Trống | Trang tài liệu cho liên kết "Không đăng nhập được? Xem hướng dẫn" ở màn đăng nhập. Có Blueky Languages thì mở bản dịch đúng ngôn ngữ đang xem. Trống là trang chủ Blueky Docs; không có Blueky Docs thì không hiện liên kết |
 
 ## Khách hàng vào cổng bằng đường nào
 
@@ -40,7 +41,8 @@ Khách hàng làm từng bước theo [hướng dẫn gửi yêu cầu](ho-tro-k
 
 - Người không đủ điều kiện (khi **Chỉ khách hàng** bật) thấy "Phiếu hỗ trợ dành cho khách hàng", kèm điều kiện: đã đặt hàng, đã thanh toán hoặc đã tham gia cộng đồng. Đổi ở [quy tắc phiếu](ho-tro-khach-hang-quy-tac-phieu).
 - Một khách gửi tối đa 10 phiếu mỗi giờ và 20 trả lời mỗi giờ. Nhân viên không bị giới hạn trả lời.
-- Đăng nhập sai 10 lần thì phải chờ 15 phút.
+- Đăng nhập sai 10 lần thì phải chờ 15 phút. Số lần thử quá nhiều từ một địa chỉ IP cũng bị chặn 15 phút.
+- Xem cổng ở đường dẫn có mã ngôn ngữ, ví dụ `/vi/support/`, thì mọi liên kết, nút **Huỷ** và trang quay lại sau khi đăng nhập giữ đúng ngôn ngữ đó.
 - Cổng không bao giờ được cache, vì nội dung đổi theo người xem.
 
 ::: note Phiếu hay yêu cầu

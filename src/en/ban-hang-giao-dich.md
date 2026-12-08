@@ -37,7 +37,7 @@ The **Last webhook** line shows when SePay last reported and what happened. Noth
 | **Busy, provider retries** | The payment is being handled by another request; the site answers 503 so SePay sends it again later |
 | **Money out** | A transfer leaving the account, ignored |
 | **Other account** | Money arrived at an account other than the one you set up |
-| **No matching payment** | The transfer content has no code of any payment |
+| **No matching payment** | The transfer content has no code of any payment, or has codes of two different payments (the site does not guess which) |
 | **Payment cancelled** | Money arrived for a cancelled payment: check it and refund by hand if needed |
 | **Invalid** | The transfer has no transaction ID or an amount not above 0 |
 | **Wrong key** | The key in SePay (API Key) is wrong |

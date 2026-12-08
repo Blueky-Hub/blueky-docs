@@ -50,7 +50,9 @@ Nút gửi mặc định ghi **Đặt và thanh toán** khi có trả trước, 
 
 - Mỗi địa chỉ IP gửi tối đa 6 lần mỗi giờ.
 - Mỗi IP, email hoặc số điện thoại chỉ có 3 đơn đang chờ xác nhận cho các ngày từ hôm nay trở đi. Đơn trả trước đã quá hạn giữ chỗ không tính.
-- Người quản trị không bị hai giới hạn này.
+- Mỗi địa chỉ email gửi tối đa 6 đơn mỗi giờ, nên đổi IP liên tục cũng không gửi hàng loạt được.
+- Cả site nhận tối đa 300 đơn đặt bàn và lịch hẹn công khai mỗi ngày.
+- Người quản trị không bị các giới hạn này.
 - Một ô ẩn ghi **Để trống ô này** bắt robot: ai điền ô đó sẽ không tạo được đơn.
 - Hai khách gửi cùng lúc cho cùng một ngày được xử lý lần lượt, nên không ai lấy trùng chỗ cuối.
 

@@ -13,13 +13,13 @@ Site owners and content teams who need guides, a help center or product document
 ## Where you work
 
 - **Truth vault** (Blueky, Content system group) opens the **Docs structure** screen: a drag-and-drop tree to add, arrange and edit docs.
-- **Docs settings** (Blueky › Settings › Addon group) holds the GitHub sync.
+- **Docs settings** (Blueky › Settings › Addon group) holds the GitHub sync and the **Appearance** and **Languages** of Docs.
 - On the site, visitors read the docs at `/docs/`.
 
 The **Truth vault** entry in Blueky also shows a summary card with the number of published docs, drafts and doc sets, plus the **Organize docs** and **View docs** buttons.
 
 ::: note Permissions
-Viewing and editing the tree needs the right to edit posts. Adding or renaming doc sets needs the right to manage categories. The **Languages…**, **Appearance…** and **GitHub sync…** buttons only show for administrators.
+Viewing and editing the tree needs the right to edit posts. Adding or renaming doc sets needs the right to manage categories. The **Docs settings…** and **GitHub sync…** buttons only show for administrators.
 :::
 
 ## The parts of Docs

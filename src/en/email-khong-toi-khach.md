@@ -42,4 +42,4 @@ If the provider's log shows mail as suppressed, that address bounced or reported
 
 ## Next steps
 
-If mail goes to strange addresses, see [Stop spam abandoned-cart emails from bots](email-chan-spam-gio-bo-do).
+If mail goes to strange addresses, see [Stop bot spam triggering abandoned-cart emails](email-chan-spam-gio-bo-do).

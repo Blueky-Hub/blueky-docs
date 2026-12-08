@@ -32,7 +32,7 @@ Message: **This date is full. Choose another date.**, **Only N seats left for th
 
 Message: **Too many attempts. Try again later or contact us.** (tour) or **… Try again later or call us.** (tables, appointments)
 
-**Cause:** one IP sent more than 6 times in an hour, or one IP, email or phone number already has 3 bookings awaiting confirmation. Confirm or cancel the pending bookings in [Table and appointment bookings](dat-dich-vu-don-ban-lich), or let the guest try again later.
+**Cause:** one IP sent more than 6 times in an hour, one email sent more than 6 bookings in an hour, one IP, email or phone number already has 3 bookings awaiting confirmation, or the whole site has already received 300 public bookings today. Confirm or cancel the pending bookings in [Table and appointment bookings](dat-dich-vu-don-ban-lich), or let the guest try again later.
 
 ## A table time is no longer available
 

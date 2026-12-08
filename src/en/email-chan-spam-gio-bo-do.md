@@ -1,6 +1,6 @@
 ---
-title: Stop spam abandoned-cart emails from bots
-nav_title: Stop abandoned-cart spam
+title: Stop bot spam triggering abandoned-cart emails
+nav_title: Stop bot cart spam
 description: Bots fill carts with junk emails and FunnelKit mails them abandoned-cart reminders. Block bots at checkout and set up FunnelKit so mail does not burst.
 ---
 

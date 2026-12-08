@@ -48,7 +48,7 @@ Bong bóng chữ hiện cạnh nút chat, một lần mỗi phiên; bấm vào l
 | **Khi nào** | Sau số giây (mặc định 20, từ 0 đến 600) **hoặc** khi cuộn tới phần trăm trang (mặc định 50, từ 0 đến 100). Điều nào tới trước thì hiện. Nhập 0 để bỏ điều kiện đó |
 | **Sắp rời trang** | **Hiện khi chuột ra khỏi trang**: chỉ trên máy tính, sau 5 giây ở trang (mặc định bật) |
 | **Khi bấm** | **Mở khung chat** hoặc **Mở thẳng trang quà** (bớt một bước, ai đã nhận quà thì không thấy lời mời này) |
-| **Theo trang** | Mỗi dòng một trang theo dạng `đường dẫn | lời mời`. Dấu `*` là bất kỳ, kể cả trống: `/tour/*` khớp cả `/tour/`. Gõ kèm hay bỏ mã ngôn ngữ đều khớp. Dòng khớp đầu tiên thay cho lời mời chung |
+| **Theo trang** | Mỗi dòng một trang theo dạng `đường dẫn | lời mời`. Phần đầu là đường dẫn, ID trang (`123`) hoặc loại bài (`type:lesson`). Dấu `*` là bất kỳ, kể cả trống: `/tour/*` khớp cả `/tour/`. Gõ kèm hay bỏ mã ngôn ngữ đều khớp. Dòng khớp đầu tiên thay cho lời mời chung |
 
 Ví dụ ô **Theo trang**:
 

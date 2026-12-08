@@ -20,7 +20,7 @@ Mở [cổng hỗ trợ](ho-tro-khach-hang-cong-ho-tro) và đăng nhập bằng
 Nút nằm ở trang chủ của cổng và ở thanh bên.
 
 @step Điền thông tin yêu cầu
-Chọn **Phòng ban yêu cầu**, **Sản phẩm liên quan** (đơn hàng hoặc khoản thanh toán của chính bạn, hoặc **Không có**) và **Ưu tiên**. Ô **Người tạo yêu cầu** hiện sẵn tài khoản của bạn.
+Chọn **Phòng ban yêu cầu**, **Sản phẩm liên quan** (đơn hàng hoặc khoản thanh toán của chính bạn, hoặc **Không có**) và **Ưu tiên**. Ô **Sản phẩm liên quan** ẩn khi bạn chưa có đơn hay khoản thanh toán nào, và ô **Ưu tiên** ẩn khi chủ site tắt nó. Ô **Người tạo yêu cầu** hiện sẵn tài khoản của bạn.
 
 @step Viết chi tiết
 Nhập **Chủ đề** và **Tin nhắn**: bạn đã làm gì, mong đợi gì và chuyện gì xảy ra. Thêm ảnh chụp màn hình hoặc tệp ở ô đính kèm.

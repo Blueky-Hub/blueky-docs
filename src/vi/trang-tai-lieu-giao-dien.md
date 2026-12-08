@@ -4,19 +4,19 @@ nav_title: Giao diện
 description: Chọn kiểu tài liệu kỹ thuật hay trung tâm trợ giúp, đặt lời chào, menu thanh trên, liên kết hỗ trợ và chèn mục lục bằng shortcode.
 ---
 
-Hộp **Giao diện…** trên màn Cấu trúc tài liệu quyết định trang `/docs/` trông thế nào. Chỉ quản trị viên thấy nút này. Bạn cũng có thể mở nhanh từ nút **Vào cài đặt** của Docs ở trang Cập nhật của Blueky.
+Mục **Giao diện** trong **Cài đặt Docs** (Blueky › Cài đặt › nhóm Addon) quyết định trang `/docs/` trông thế nào. Chỉ quản trị viên thấy màn này.
 
 ## Cách dùng
 
 ::: steps
-@step Mở hộp Giao diện
-Ở màn **Cấu trúc tài liệu**, bấm **Giao diện…**.
+@step Mở Cài đặt Docs
+Ở màn **Cấu trúc tài liệu**, bấm **Cài đặt Docs…**, rồi tìm mục **Giao diện**.
 
 @step Chọn kiểu giao diện
 Chọn **Tài liệu kỹ thuật** hoặc **Trung tâm trợ giúp** (xem bảng dưới).
 
 @step Đặt lời chào, menu, liên kết hỗ trợ
-Điền **Lời chào**, chọn **Menu thanh trên**, sửa **Liên kết hỗ trợ cuối mỗi bài** nếu cần.
+Điền **Lời chào**, chọn **Menu thanh trên**, sửa **Liên kết hỗ trợ** nếu cần.
 
 @step Lưu
 Bấm **Lưu**. Thông báo **Đã lưu giao diện.** hiện ở đầu trang.
@@ -30,8 +30,9 @@ Bấm **Lưu**. Thông báo **Đã lưu giao diện.** hiện ở đầu trang.
 | **Kiểu giao diện** › **Trung tâm trợ giúp** | Trang chủ có ô tìm kiếm lớn và thẻ danh mục kèm số bài; bài viết một cột; dành cho khách hàng |
 | **Lời chào** | Dòng chào ở trang chủ trợ giúp; để trống thì hiện “Bạn cần giúp gì?” |
 | **Menu thanh trên** | Menu hiện giữa thanh trên; mục menu có lớp CSS `bkd-cta` thành nút nổi bật bên phải; trên điện thoại gom vào nút Menu |
-| **Liên kết hỗ trợ cuối mỗi bài** | Dòng “Cần thêm trợ giúp? Gửi yêu cầu hỗ trợ”; để trống thì dùng form yêu cầu của Blueky Support; chọn **Ẩn** để tắt |
-| **Đa ngôn ngữ** | Công tắc bật tắt nhiều ngôn ngữ (xem [Tài liệu nhiều ngôn ngữ](trang-tai-lieu-da-ngon-ngu)) |
+| **Liên kết hỗ trợ** | Dòng “Cần thêm trợ giúp? Gửi yêu cầu hỗ trợ” cuối mỗi bài; để trống thì dùng form yêu cầu của Blueky Support; chọn **Ẩn** để tắt |
+| **Đa ngôn ngữ** | Công tắc bật tắt nhiều ngôn ngữ; chỉ hiện khi site không dùng addon Blueky Languages (xem [Tài liệu nhiều ngôn ngữ](trang-tai-lieu-da-ngon-ngu)) |
+| **Địa chỉ theo ngôn ngữ** | Chỉ hiện khi site dùng Blueky Languages và có từ hai ngôn ngữ. **Trước /docs** (ví dụ `/vi/docs/…`, mặc định, giống các trang khác của site) hoặc **Sau /docs** (ví dụ `/docs/vi/…`). Dạng còn lại chuyển 301 sang dạng đã chọn |
 
 **Menu thanh trên** có sẵn nút **Sửa** và **Tạo menu** dẫn tới màn menu của WordPress. Vị trí menu có tên **Thanh trên trang tài liệu** trong Giao diện › Menu.
 

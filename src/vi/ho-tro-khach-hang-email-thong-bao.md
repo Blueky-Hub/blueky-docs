@@ -19,6 +19,10 @@ Thẻ **Email thông báo** trong Cài đặt hỗ trợ có sáu công tắc, c
 
 Các trạng thái **Mới**, **Đã trả lời** và **Khách hàng đã trả lời** không gửi thêm email trạng thái, vì đã có email trả lời riêng.
 
+## Chữ ký dưới trả lời
+
+Ô **Chữ ký** của thẻ này thêm một đoạn chữ dưới mỗi trả lời của nhân viên, trong email trả lời và trên cổng hỗ trợ. Viết chữ thường, tối đa 1000 ký tự, liên kết tự bấm được. Nhân viên có chữ ký riêng ở **Hồ sơ của bạn** (ô **Chữ ký của bạn**) thì dùng chữ ký đó thay chữ ký chung.
+
 ## Tiêu đề email
 
 | Gửi cho | Tiêu đề (số trong ngoặc vuông là mã phiếu) |

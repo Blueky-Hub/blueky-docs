@@ -315,6 +315,18 @@
           ]
         },
         {
+          "page": "khoa-hoc",
+          "pages": [
+            "khoa-hoc-tong-quan",
+            "khoa-hoc-tao-khoa",
+            "khoa-hoc-cac-o-bai-hoc",
+            "khoa-hoc-tien-do-cap-do",
+            "khoa-hoc-ve-dich-ban-tin",
+            "khoa-hoc-tai-nguyen",
+            "khoa-hoc-tham-chieu"
+          ]
+        },
+        {
           "page": "dat-dich-vu",
           "pages": [
             "dat-dich-vu-tong-quan",

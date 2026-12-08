@@ -21,6 +21,9 @@ In Blueky Lite, tab **Subscriptions**, open the form of the plan you want (new o
 @step Choose spaces and courses
 In the **Opens spaces / courses** row, tick spaces and courses (courses carry a "course" note). A plan with spaces always gives the customer an account, if they do not have one yet.
 
+@step Choose a lifetime tag (optional)
+If you already have [Member tags](cong-dong-the-thanh-vien), the **Opens for life** row lets you pick a tag. When the money arrives the customer gets this tag and keeps it after the subscription ends; the tag decides what stays open.
+
 @step Save the plan
 Save the plan as usual. In the plan list, the plan's access line shows **Community:** followed by the space names.
 :::

@@ -18,6 +18,16 @@ The **Chat box** tab shows **AI assistant is off** with a **Turn it on in 2 minu
 
 Once everything is there, the **Ask the AI** choice under **Visitors see** works and can be switched on or off.
 
+## Let the AI read more content
+
+By default the AI reads only Docs articles. In the **Chat box** tab, **AI also reads** lets it read published posts of the types you tick (for example lessons) and pages by ID (comma separated). Up to 200 posts, 20,000 characters each. When a visitor asks from one of these pages, the AI always reads that page.
+
+::: caution Members-only content
+Members-only content becomes readable through the AI. Pick only what you are fine to share.
+:::
+
+The **Opened from a link** option has a **Prefill the page title** box. When a visitor taps a `#chat` link inside a post, the message box starts with the **Prefilled text**, where `{title}` is the page title.
+
 ## How the assistant works
 
 ::: steps

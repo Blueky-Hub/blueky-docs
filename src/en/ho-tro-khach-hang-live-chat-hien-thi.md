@@ -12,6 +12,7 @@ The **Display** tab answers two questions: on which pages the chat button shows,
 |:---|:---|
 | **Pages** | **All** (default), **Only** (only the places you tick) or **Except** (everywhere but the places you tick) |
 | **Who** | **All** (default), **Guests** (not logged in) or **Members** (logged in) |
+| **Floating button** | **Everywhere** (default), **Except** or **Links only** |
 | **Hide in** | Four tick boxes, in the table below |
 
 When you choose **Only** or **Except**, two controls appear: the page-type tick boxes and the **Addresses** box.
@@ -30,6 +31,16 @@ When you choose **Only** or **Except**, two controls appear: the page-type tick 
 | **Page not found** | The 404 error page |
 
 The **Addresses** box takes one path per line, and `*` means anything: `/tour/*` is every tour page, and `/contact/` is one page.
+
+## Floating button
+
+The **Floating button** option is for pages that need chat but where the floating button and the invite bubble get in the way, for example covering a **Next** button on lessons.
+
+- **Everywhere**: the floating button shows on every page chosen under **Pages**.
+- **Except**: the floating button and the invite bubble hide in the places you choose. Use the page-type tick boxes, or type one entry per line in the box: a page ID (`123`), a post type (`type:lesson`) or an address (`/lessons/*`).
+- **Links only**: no floating button. The chat opens only when a visitor taps a `#chat`, `#chat-human`, `#chat-ai` or `#chat-form` link, see [Button](ho-tro-khach-hang-live-chat-nut).
+
+On a page where the floating button is hidden, a `#chat` link in the content still opens the chat box.
 
 ## Where it hides itself
 

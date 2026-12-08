@@ -19,6 +19,10 @@ The **Emails** tab in Support settings has six switches in two columns: sent to 
 
 The statuses **Open**, **Answered** and **Customer replied** send no extra status email, because a reply email already covers them.
 
+## Signature under replies
+
+The **Signature** box in this tab adds a block of text under every staff reply, in the reply email and in the support portal. Use plain text, up to 1000 characters; links become clickable. A staff member with their own signature in **Your profile** (the **Your signature** box) uses that instead of the shared one.
+
 ## Email subjects
 
 | Sent to | Subject (the number in square brackets is the ticket number) |

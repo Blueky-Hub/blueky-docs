@@ -72,7 +72,7 @@ Cả hai nhận thêm `button="…"` để đổi chữ trên nút. Dán nhầm 
 Về giới hạn và bảo vệ:
 
 - Mỗi địa chỉ IP được thử 10 lần mỗi giờ và mỗi email 5 lần mỗi giờ; quá thì báo "Bạn đã thử quá nhiều lần. Thử lại sau ít phút.".
-- Mỗi email hoặc tài khoản chỉ dùng thử một sản phẩm một lần; lần sau thu kỳ đầu luôn.
+- Mỗi email hoặc tài khoản chỉ dùng thử một sản phẩm một lần; lần sau thu kỳ đầu luôn. Địa chỉ Gmail viết có hay không có dấu chấm (`a.b@gmail.com` và `ab@gmail.com`) tính là một email.
 - Sản phẩm có vai trò: nếu email đã có tài khoản, khách phải đăng nhập mới đăng ký được. Nếu site tắt "Ai cũng có thể đăng ký", khách mới được tạo tài khoản sau khi trả kỳ đầu, và muốn dùng thử phải đăng nhập trước.
 
 ## Bước tiếp theo

@@ -43,6 +43,14 @@ Tiêu đề, tóm tắt và nội dung (giữ nguyên khối, thẻ HTML, shortc
 
 Việc dịch chạy nền theo từng phần (tối đa khoảng 3500 ký tự mỗi phần) nên không bị host cắt giữa chừng. Rời trang khi đang dịch sẽ có cảnh báo.
 
+Một số giới hạn để an toàn:
+
+- Chỉ người được đọc bài gốc mới dịch được bài đó; bài riêng tư không được gửi cho AI.
+- Người không phải quản trị có hạn mức 200 phần mỗi ngày; quản trị viên không bị giới hạn. Hết hạn mức, thử lại vào ngày mai hoặc nhờ quản trị viên.
+- Bản dịch làm rơi shortcode, giá trị hay liên kết của bản gốc bị từ chối thay vì lưu, và các trường bí mật (mật khẩu, khoá) không được chép sang.
+- Sau 6 lỗi liên tiếp, addon dừng gọi AI để khỏi tốn thêm; bấm **Tiếp tục** để chạy lại.
+- Bản dịch AI dở dang được dọn khi bài được đăng.
+
 ## Khi AI gặp lỗi
 
 | Bạn thấy | Làm gì |

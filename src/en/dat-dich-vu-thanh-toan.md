@@ -47,6 +47,8 @@ The booking confirms itself and the guest gets a confirmation email.
 The place is released straight away. Every 15 minutes a background task cancels the expired bookings and their payments, without emailing the guest. A booking that has been partly paid is left for you to handle.
 :::
 
+If a guest pays after the hold ran out and the place is now full, the booking does not confirm itself: it stays **Awaiting confirmation** and the payment carries a note so you can confirm it by hand or refund. If a guest pays after the booking was cancelled, the payment also carries a note so you can re-book or refund.
+
 Hold time: table and appointment bookings use the **Giữ chỗ chờ thanh toán (phút)** (hold while waiting for payment) field of each post (5 to 1440, default 30); tour bookings without WooCommerce hold 60 minutes by default. The prepayment amount is set in **Số tiền trả trước (VND)** and **Tính theo** on the restaurant or service post; see [Restaurants: opening hours, capacity and table booking](dat-dich-vu-nha-hang).
 
 ::: note The hint on the prepayment field

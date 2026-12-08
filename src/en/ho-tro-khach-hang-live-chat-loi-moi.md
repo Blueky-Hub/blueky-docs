@@ -48,7 +48,7 @@ A text bubble next to the chat button, once per session; tapping it opens the ch
 | **When** | After a number of seconds (default 20, 0 to 600) **or** when the visitor scrolls a percentage of the page (default 50, 0 to 100). Whichever comes first. Enter 0 to drop that trigger |
 | **Leaving** | **Show when the mouse leaves the page**: computers only, after 5 seconds on the page (on by default) |
 | **On tap** | **Open the chat** or **Go to the gift** (one step less; people who already got the gift do not see this invite) |
-| **Per page** | One line per page as `address | text`. `*` means anything, also nothing: `/tour/*` matches `/tour/` too. With or without the language code both match. The first matching line replaces the general text |
+| **Per page** | One line per page as `where | text`. Where is an address, a page ID (`123`) or a post type (`type:lesson`). `*` means anything, also nothing: `/tour/*` matches `/tour/` too. With or without the language code both match. The first matching line replaces the general text |
 
 An example for **Per page**:
 

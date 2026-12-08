@@ -30,7 +30,7 @@ Docs tạo tự động ba loại địa chỉ, chỉ gồm tài liệu đã xu�
 |---|---|
 | `/llms.txt` | Mục lục: các bộ tài liệu theo ngôn ngữ, mỗi bài một dòng với liên kết Markdown và mô tả |
 | `/llms-full.txt` | Toàn văn mọi bài trong một tệp Markdown |
-| `/docs/tên-bài.md` (và `/docs/<mã>/tên-bài.md`) | Bản Markdown của từng bài |
+| `/docs/tên-bài.md` (và `/docs/<mã>/tên-bài.md`) | Bản Markdown của từng bài; trỏ canonical về trang HTML gốc để công cụ tìm kiếm không coi là bản trùng |
 
 Kết quả được giữ cho tới khi tài liệu thay đổi, tối đa một ngày. `llms-full.txt` có thể vài MB nên lưu thành tệp trong thư mục tải lên; khi đang dựng lại, yêu cầu khác nhận mã 503 và thử lại sau ít phút. Nếu thư mục gốc site đã có tệp `llms.txt` thật thì tệp đó được ưu tiên. Đa ngôn ngữ đang tắt thì bản dịch không có mặt trong các tệp này.
 

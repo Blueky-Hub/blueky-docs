@@ -21,7 +21,10 @@ Nếu trang báo "Chưa có cấp độ", site chưa bật bản Pro của cổn
 Điền **Mẹo lên cấp nhanh**, **Nút trong hộp Đăng bài**, **Mẹo cho Nhắn tin**, **Cách tính điểm** (một câu, ví dụ "Mỗi lượt thích bạn nhận là 1 điểm").
 
 @step Khai báo khoá có ổ khoá
-Ở **Khoá học có ổ khoá** mỗi dòng viết `slug khoá | cấp mở miễn phí | giá`, ví dụ `khoa-a | level_7 | 9.999.000`. Để trống cấp nếu khoá chỉ bán, trống giá nếu không bán.
+Ở **Khoá học có ổ khoá** mỗi dòng viết `slug khoá | cấp mở miễn phí | giá`, ví dụ `khoa-a | level_7 | 9.999.000`. Để trống cấp nếu khoá chỉ bán, trống giá nếu không bán. Khoá đã có dòng ở **Sản phẩm của khoá** thì giá lấy từ sản phẩm, không lấy ở ô này.
+
+@step Gắn khoá với sản phẩm Blueky Lite (tuỳ chọn)
+Ở **Sản phẩm của khoá** mỗi dòng viết `slug khoá | ID sản phẩm Blueky Lite | cách vào`, ví dụ `khoa-a | 123 | mua`. Cách vào là `mua` (sản phẩm phải **Đang bán**), `ung-tuyen` (sản phẩm **Ngừng bán**, nút trỏ tới trang ứng tuyển ở **Màn hình khoá**), `level_N` (mở miễn phí ở cấp N) hoặc `mien-phi` (không khoá). Giá, chu kỳ và phí một lần lấy từ sản phẩm. Nếu chữ gõ tay ở các ô khác lệch sản phẩm, trang báo đỏ "Chữ gõ tay khác sản phẩm": sửa ở sản phẩm.
 
 @step Lưu
 Bấm **Lưu**.

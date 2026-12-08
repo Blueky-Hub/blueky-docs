@@ -1,10 +1,10 @@
 ---
-title: Chặn email giỏ hàng bỏ dở do bot spam
-nav_title: Chặn spam giỏ bỏ dở
-description: Bot thêm hàng vào giỏ rồi FunnelKit gửi email giỏ bỏ dở tới địa chỉ rác. Cách chặn bot ở trang thanh toán và chỉnh FunnelKit để không gửi dồn.
+title: Chặn bot spam làm email giỏ hàng bỏ rơi gửi tràn lan
+nav_title: Chặn bot spam giỏ hàng
+description: Bot thêm hàng vào giỏ rồi FunnelKit gửi email giỏ bỏ rơi tới địa chỉ rác. Cách chặn bot ở trang thanh toán và chỉnh FunnelKit để không gửi dồn.
 ---
 
-Nhật ký thư đầy email "giỏ hàng bỏ dở" gửi tới địa chỉ lạ, phần lớn bị chặn (suppressed), nghĩa là bot đang thêm hàng vào giỏ và điền email rác ở trang thanh toán. Blueky không gửi loại thư này: FunnelKit Automations gửi, nên cách chặn nằm ở trang thanh toán và ở FunnelKit.
+Nhật ký thư đầy email "giỏ hàng bỏ rơi" gửi tới địa chỉ lạ, phần lớn bị chặn (suppressed), nghĩa là bot đang thêm hàng vào giỏ và điền email rác ở trang thanh toán. Blueky không gửi loại thư này: FunnelKit Automations gửi, nên cách chặn nằm ở trang thanh toán và ở FunnelKit.
 
 ## Chặn bot ở trang thanh toán
 
@@ -19,7 +19,7 @@ Giới hạn sẵn có của Blueky Booking chỉ áp dụng cho form của nó,
 
 Tên nhãn có thể khác theo phiên bản FunnelKit; hãy tìm mục tương ứng.
 
-- Tăng thời gian chờ trước khi coi giỏ là bỏ dở (ví dụ 60 phút).
+- Tăng thời gian chờ trước khi coi giỏ là bỏ rơi (ví dụ 60 phút).
 - Bật tuỳ chọn cần khách đồng ý trước khi theo dõi giỏ.
 - Thêm điều kiện cho kịch bản, ví dụ giá trị giỏ tối thiểu.
 - Cho mỗi liên hệ vào kịch bản một lần trong một khoảng thời gian.
@@ -27,7 +27,7 @@ Tên nhãn có thể khác theo phiên bản FunnelKit; hãy tìm mục tương 
 ## Một người nhận ba email cùng lúc
 
 - Đặt khoảng chờ giữa các email trong kịch bản (ví dụ 1 giờ, 1 ngày, 3 ngày); khoảng chờ bằng 0 làm thư gửi dồn.
-- Kiểm tra chỉ có **một** kịch bản giỏ bỏ dở đang bật.
+- Kiểm tra chỉ có **một** kịch bản giỏ bỏ rơi đang bật.
 
 ## Bước tiếp theo
 

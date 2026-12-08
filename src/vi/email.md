@@ -1,4 +1,4 @@
 ---
-title: Email sending
-nav_title: Email sending
+title: Gửi email
+nav_title: Gửi email
 ---

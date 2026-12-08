@@ -49,6 +49,7 @@ Khoá được tạo lần đầu tự động bằng OpenSSL của PHP. Nếu m
 | Mã đăng nhập tạm | Dùng được một lần, sống 120 giây |
 | Token (thẻ) đăng nhập | Sống 1 giờ |
 | Làm mới đăng nhập | Chỉ khi app xin `offline_access`; sống 30 ngày, mỗi lần dùng được cấp cái mới |
+| Đăng nhập sai liên tiếp | Từ một IP quá 30 lần lỗi trong 5 phút thì site tạm trả lỗi 429 (kèm `Retry-After`) tới hết 5 phút; lượt thành công không bị tính |
 | Đăng xuất | `/wp-json/blueky-sso/v1/logout`: chỉ đăng xuất WordPress khi app đưa đúng thẻ danh tính của người đang đăng nhập |
 
 Các địa chỉ chính nằm dưới `/wp-json/blueky-sso/v1/` (đăng nhập, token, userinfo, jwks) và Discovery ở `/.well-known/openid-configuration`; thư viện OIDC tự đọc chúng từ Discovery.
@@ -56,6 +57,10 @@ Các địa chỉ chính nằm dưới `/wp-json/blueky-sso/v1/` (đăng nhập,
 ::: caution Cache trang và Cloudflare
 Nếu site chạy sau cache trang hoặc Cloudflare, hãy loại `/wp-json/blueky-sso/` và `/.well-known/openid-configuration` khỏi cache. Site đã gửi sẵn chỉ dẫn không lưu đệm, riêng JWKS được lưu 1 giờ.
 :::
+
+## Xuất và xoá dữ liệu cá nhân
+
+Dữ liệu SSO lưu theo tài khoản (danh sách app đã đăng nhập, mã làm mới) có trong công cụ **Xuất dữ liệu cá nhân** và **Xóa dữ liệu cá nhân** của WordPress, mục **Blueky SSO**. Xoá dữ liệu cũng thu hồi các token còn hạn của người đó, nên họ bị ngắt khỏi mọi app.
 
 ## Bước tiếp theo
 

@@ -42,4 +42,4 @@ Nếu nhật ký của nhà cung cấp ghi thư bị chặn (suppressed), địa
 
 ## Bước tiếp theo
 
-Nếu thư tới địa chỉ lạ, xem [Chặn email giỏ hàng bỏ dở do bot spam](email-chan-spam-gio-bo-do).
+Nếu thư tới địa chỉ lạ, xem [Chặn bot spam làm email giỏ hàng bỏ rơi gửi tràn lan](email-chan-spam-gio-bo-do).

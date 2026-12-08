@@ -47,6 +47,8 @@ Khách được chuyển tới trang trả tiền. Đơn giữ chỗ trong thờ
 Chỗ được nhả ngay. Mỗi 15 phút một tác vụ nền huỷ các đơn quá hạn cùng khoản thanh toán của chúng, không gửi email cho khách. Đơn đã trả một phần thì được giữ lại để bạn xử lý.
 :::
 
+Khách trả sau khi hết hạn giữ chỗ mà chỗ đã kín thì đơn không tự xác nhận: đơn vẫn **Chờ xác nhận** và khoản thanh toán có ghi chú để bạn xác nhận tay hoặc hoàn tiền. Khách trả khi đơn đã bị huỷ thì khoản thanh toán cũng có ghi chú để bạn liên hệ đặt lại hoặc hoàn tiền.
+
 Thời gian giữ chỗ: đơn đặt bàn và lịch hẹn lấy theo ô **Giữ chỗ chờ thanh toán (phút)** của từng bài (5 đến 1440, mặc định 30); đơn tour không qua WooCommerce mặc định giữ 60 phút. Số tiền trả trước đặt ở **Số tiền trả trước (VND)** và **Tính theo** trên bài nhà hàng hoặc dịch vụ; xem [Nhà hàng: giờ mở cửa, sức chứa và đặt bàn](dat-dich-vu-nha-hang).
 
 ::: note Gợi ý trong ô Số tiền trả trước

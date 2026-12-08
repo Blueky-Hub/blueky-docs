@@ -21,7 +21,10 @@ In **Posting by level** choose **Post from level**; in **Messages by level** cho
 Fill in **Tip to level up**, **Button in post box**, **Tip for messages** and **How points work** (one sentence, for example "Each like you get is 1 point").
 
 @step Declare locked courses
-In **Locked courses**, write one line per course as `course slug | free level | price`, for example `course-a | level_7 | 9.999.000`. Leave the level empty if the course is sale-only, and the price empty if it is not for sale.
+In **Locked courses**, write one line per course as `course slug | free level | price`, for example `course-a | level_7 | 9.999.000`. Leave the level empty if the course is sale-only, and the price empty if it is not for sale. A course that already has a line in **Course products** takes its price from the product, not from this field.
+
+@step Link a course to a Blueky Lite product (optional)
+In **Course products**, write one line per course as `course slug | Blueky Lite product ID | entry`, for example `course-a | 123 | mua`. The entry is `mua` (the product must be on sale), `ung-tuyen` (the product is not on sale and the button points to the application page set in **Lock screen**), `level_N` (free from level N) or `mien-phi` (not locked). Price, billing period and one-time fee come from the product. If hand-typed text elsewhere differs from the product, the page shows a red "Typed text differs from the product" warning: fix it in the product.
 
 @step Save
 Click **Save**.

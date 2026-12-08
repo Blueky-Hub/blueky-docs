@@ -49,6 +49,8 @@ The **Blueky: tour details** box sits just under the post title and has five tab
 
 Without ACF PRO the last three are one-line-per-item text boxes: the itinerary takes `Time | Title | Description` per line, the FAQ takes `Question | Answer` per line, and the gallery is a list of image IDs separated by commas.
 
+FAQ rows that have both a question and an answer are also published as FAQ data for Google (up to 10 pairs). A password-protected tour publishes none.
+
 ## How the tour page looks
 
 On the tour page, content built from the fields is on the left and the **Book this tour** form is on the right, and it follows you as you scroll. On a phone the two stack.

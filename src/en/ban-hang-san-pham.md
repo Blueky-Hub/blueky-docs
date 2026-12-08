@@ -72,7 +72,7 @@ Both accept `button="…"` to change the button text. Using the wrong one is har
 Limits and protection:
 
 - Each IP address can try 10 times an hour and each email 5 times an hour; beyond that the form says "Too many attempts. Try again later.".
-- Each email or account gets a free trial of a product once; after that the first period is billed straight away.
+- Each email or account gets a free trial of a product once; after that the first period is billed straight away. A Gmail address written with or without dots (`a.b@gmail.com` and `ab@gmail.com`) counts as one email.
 - Products with a role: if the email already has an account, the customer must log in to subscribe. If the site has "Anyone can register" turned off, a new customer gets an account only after the first period is paid, and must log in first to take a trial.
 
 ## Next step

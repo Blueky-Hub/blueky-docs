@@ -19,6 +19,8 @@ The main language keeps its addresses; other languages live under `/code/`, for 
 | **canonical** and Open Graph address | Secondary-language pages | Keeps the `/code/` prefix, also with SEOPress, Yoast and Rank Math |
 | Logo link | Secondary-language pages | The logo goes to the home page of the language being viewed, not the original home page |
 
+Search pages, 404 pages, paged pages, translations set to noindex and password-protected translations get no hreflang. Right-to-left languages (such as Arabic and Hebrew) get the correct text direction.
+
 The home page, the blog page, archives of translated content types (such as `/video/` ↔ `/vi/video/`), posts and categories all get hreflang when a matching translation exists.
 
 ## Sitemap and cache

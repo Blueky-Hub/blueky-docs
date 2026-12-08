@@ -49,6 +49,8 @@ Hộp **Blueky: tour details** nằm ngay dưới tiêu đề bài, gồm năm t
 
 Không có ACF PRO thì ba ô sau là ô nhập từng dòng: **Lịch trình** mỗi dòng `Giờ | Tiêu đề | Mô tả`, **Hỏi đáp** mỗi dòng `Câu hỏi | Trả lời`, **Bộ ảnh** là danh sách ID ảnh cách nhau dấu phẩy.
 
+Các dòng **Hỏi đáp** có cả câu hỏi và câu trả lời cũng được khai thành dữ liệu câu hỏi thường gặp cho Google (tối đa 10 cặp). Tour đặt mật khẩu thì không khai.
+
 ## Trang tour hiện thế nào
 
 Trên trang tour, nội dung dựng từ các ô nằm bên trái, form **Đặt tour này** nằm bên phải và dính theo khi cuộn. Trên điện thoại hai phần xếp dọc.

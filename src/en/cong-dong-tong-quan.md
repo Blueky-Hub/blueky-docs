@@ -38,4 +38,8 @@ Every feature switches on and off on its own. The blocks on the **Experience** p
 - [Shortcodes](cong-dong-shortcode) {code} — show community numbers on a page
 :::
 
+## Personal data
+
+Saved comments, Markdown drafts, member tags, journey data and the spaces granted by tags are included under **Blueky Community** in the WordPress **Export Personal Data** and **Erase Personal Data** tools when a member asks.
+
 New here? Start with [Get started with Blueky Community](cong-dong-bat-dau).

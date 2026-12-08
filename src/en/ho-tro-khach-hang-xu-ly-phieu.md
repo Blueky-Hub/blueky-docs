@@ -52,6 +52,7 @@ Filters are **Department**, **Assignee** (with **Assigned to me**), **Priority**
 
 The main column shows the conversation in time order. Each message is labelled **Staff**, **Customer** or **Internal note**, with its attachments. At the bottom is the **Reply** form:
 
+- A line under the reply box says which address the customer is emailed the reply at. It is hidden when you select **Internal note**.
 - The attachment field appears only when **Files per message** is above 0.
 - When you select **Internal note**, the **Send** button becomes **Add note**.
 - Choosing **Completed** in the status list (and not sending a note) asks you to confirm, because the customer is emailed.

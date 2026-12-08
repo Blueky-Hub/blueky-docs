@@ -48,6 +48,7 @@ You can change the button text in the tour's **Chữ trên nút đặt** (button
 
 - A tour only enters the cart through the booking form. Added any other way (an `?add-to-cart=` link, another plugin), it is removed and the guest is asked to pick a date.
 - The seat limit per departure is checked again when the order is created; two guests clicking at the same time cannot take the last seat together. When a tour is full, the form says so and that day stops taking bookings.
+- A site without WooCommerce has the same limits as the table form: at most 6 sends per IP per hour, 3 pending bookings per IP, email or phone number, 6 bookings per email per hour and 300 public bookings per day for the whole site. Administrators are exempt.
 - If a cart sits long enough that the date has passed, or prices and times have changed, the tour is removed and the guest is asked to book again.
 - The form keeps working when the page is cached: a fresh security code is fetched when the guest starts typing.
 

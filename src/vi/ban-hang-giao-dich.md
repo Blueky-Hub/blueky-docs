@@ -37,7 +37,7 @@ Dòng **Webhook gần nhất** cho biết lần cuối SePay báo về và kết
 | **Đang bận, SePay sẽ gửi lại** | Khoản đang được xử lý ở lượt khác; site trả mã 503 để SePay gửi lại sau |
 | **Tiền ra** | Giao dịch tiền ra khỏi tài khoản, bị bỏ qua |
 | **Tài khoản khác** | Tiền về tài khoản không phải tài khoản đã cài đặt |
-| **Không khớp khoản nào** | Nội dung chuyển khoản không có mã của khoản nào |
+| **Không khớp khoản nào** | Nội dung chuyển khoản không có mã của khoản nào, hoặc có mã của hai khoản khác nhau (site không đoán khoản nào) |
 | **Khoản đã huỷ** | Tiền về cho khoản đã huỷ: kiểm tra và hoàn lại tay nếu cần |
 | **Không hợp lệ** | Giao dịch thiếu mã giao dịch hoặc số tiền không lớn hơn 0 |
 | **Sai khoá** | Khoá ở SePay (API Key) chưa đúng |

@@ -37,6 +37,8 @@ Field **Course lock screen**: one line per course as `course slug | promise | re
 - One email has only one pending payment per course; clicking again reopens the old one. A visitor can create at most 5 codes per hour per IP address.
 - When the full amount arrives, the addon finds the account by email (creating it if missing), adds it to the course and practice space, and sets the FluentCRM tag. Every step is written to the payment history in Blueky Lite.
 - Administrators can test the whole flow with a 2,000 ₫ payment.
+- A price of zero or less never unlocks a course; unlocking needs the full current price paid.
+- A subscription expiring does not remove students from the space of a course they bought.
 
 The lock screen shows the price and a button, a **free preview** in place, the course space card, and a line "Or open it for free at Level N" if you set a level in [Gamify and levels](cong-dong-cap-do).
 

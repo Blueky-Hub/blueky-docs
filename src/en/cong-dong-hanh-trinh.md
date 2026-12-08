@@ -27,7 +27,7 @@ The **Locked-spot clicks** tab shows where members and visitors click most. Clic
 | Tab | Content |
 |:---|:---|
 | Walk the journey | A table of stages with the real members at each level (plus how many people signed up more than 3 days ago and still have 0 points at the first level) and the latest rating. History keeps the latest 20 runs |
-| Notes | Notes with role, path and the spot clicked; split into **To do** and **Done**. Notes are private, not public |
+| Notes | Notes with role, path and the spot clicked; split into **To do** and **Done**. Notes are private, not public, up to 5000 characters each |
 | Locked-spot clicks | Totals for 30 days, with members and visitors counted apart, by kind of spot and page |
 
 The spots counted are: Locked course card, Buy now button, Join button, Posting below the level, Messaging below the level, Unlock line on the Leaderboard, Course lock screen, Visitor clicks, Upgrade button.
