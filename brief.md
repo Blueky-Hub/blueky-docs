@@ -1,6 +1,6 @@
 # Docs brief
 
-Last updated: 2026-11-29
+Last updated: 2026-12-08
 Matches product version: Blueky 0.3.78 (addon: Languages 0.0.47, Docs 0.1.55, Lite 0.1.28, Support 0.0.72, Community 0.0.82, Booking 0.0.46, SSO 0.0.10)
 Last audit: never
 
@@ -54,7 +54,7 @@ Một set `blueky`. Mỗi nhóm là trang cha rỗng, trang con đầu là bài 
 **In:** mọi màn hình, tab, cài đặt, khối, shortcode, ability MCP có thật trong code của 8 plugin Blueky.
 
 **Out:**
-- Cách dùng WordPress, WooCommerce, FluentCommunity, Blocksy ngoài phần Blueky thêm vào.
+- Cách dùng WordPress, WooCommerce, FluentCommunity, Blocksy ngoài phần Blueky thêm vào. Ngoại lệ: nhóm Email sending nói về gửi thư (SMTP, SPF/DKIM/DMARC, WP-Cron, FunnelKit) vì thư của Blueky phụ thuộc chúng.
 - Tính năng chưa có trong code (không viết "sắp có").
 
 **Claims we never make:**
@@ -302,3 +302,8 @@ Cập nhật khi thêm trang: key, title, set, type, languages, status. (Điền
 | dang-nhap-sso-du-lieu-app | Dữ liệu app nhận được khi người dùng đăng nhập | blueky | page | vi, en | written |
 | dang-nhap-sso-webhook | Báo cho app khi thành viên thay đổi bằng webhook | blueky | page | vi, en | written |
 | dang-nhap-sso-su-co | Sửa lỗi khi đăng nhập SSO không chạy | blueky | page | vi, en | written |
+| email | Email sending | blueky | group | vi, en | written |
+| email-tong-quan | Tổng quan Email: ai gửi thư gì và cách chặn spam | blueky | page | vi, en | written |
+| email-khong-toi-khach | Email không tới khách hoặc vào thư rác | blueky | page | vi, en | written |
+| email-gui-don-wp-cron | Email gửi dồn và việc hẹn giờ WP-Cron | blueky | page | vi, en | written |
+| email-chan-spam-gio-bo-do | Chặn email giỏ hàng bỏ dở do bot spam | blueky | page | vi, en | written |

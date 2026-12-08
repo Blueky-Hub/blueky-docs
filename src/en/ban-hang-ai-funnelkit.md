@@ -58,4 +58,4 @@ To let FunnelKit send instead of Blueky Lite, open the Settings tab, go to the *
 
 ## Next step
 
-The **Subscription emails** option is in [Sales settings](ban-hang-cai-dat). To understand the statuses the events follow, see [Manage subscriptions](ban-hang-thue-bao).
+The **Subscription emails** option is in [Sales settings](ban-hang-cai-dat). To understand the statuses the events follow, see [Manage subscriptions](ban-hang-thue-bao). If a bot makes FunnelKit email abandoned-cart reminders to junk addresses, see [Stop spam abandoned-cart emails from bots](email-chan-spam-gio-bo-do).

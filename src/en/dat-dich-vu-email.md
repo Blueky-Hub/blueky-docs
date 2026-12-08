@@ -43,3 +43,5 @@ Only **Confirm** and **Cancel** on the bookings screen email the guest; changing
 For tour bookings through WooCommerce, guests also get WooCommerce's usual order emails; Blueky Booking does not change them apart from adding the **Food order** line to food order emails.
 
 See also [Table and appointment bookings](dat-dich-vu-don-ban-lich) and [Fixing booking messages](dat-dich-vu-su-co) if mail does not arrive.
+
+Strange mail going to addresses that are not your customers': see [Email: who sends what](email-tong-quan).

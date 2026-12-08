@@ -43,3 +43,5 @@ Chỉ **Xác nhận** và **Huỷ** trên màn đặt chỗ gửi email cho khá
 Với đặt tour qua WooCommerce, khách còn nhận các email đơn hàng thông thường của WooCommerce; Blueky Booking không đổi chúng ngoài việc thêm dòng **Gọi món** vào email đơn gọi món.
 
 Xem thêm [Đơn đặt bàn, lịch hẹn](dat-dich-vu-don-ban-lich) và [Xử lý lỗi đặt chỗ](dat-dich-vu-su-co) nếu thư không tới.
+
+Thư lạ gửi tới địa chỉ không phải của khách: xem [Email: ai gửi thư gì](email-tong-quan).

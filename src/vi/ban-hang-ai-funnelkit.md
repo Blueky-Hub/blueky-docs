@@ -58,4 +58,4 @@ Trong email hay SMS của automation, dùng nhóm merge tag **Thuê bao Blueky**
 
 ## Bước tiếp theo
 
-Tuỳ chọn **Email thuê bao** nằm ở [Cài đặt Bán hàng](ban-hang-cai-dat). Hiểu các trạng thái mà sự kiện bám theo ở [Quản lý thuê bao](ban-hang-thue-bao).
+Tuỳ chọn **Email thuê bao** nằm ở [Cài đặt Bán hàng](ban-hang-cai-dat). Hiểu các trạng thái mà sự kiện bám theo ở [Quản lý thuê bao](ban-hang-thue-bao). Bị bot làm FunnelKit gửi email giỏ bỏ dở tới địa chỉ rác thì xem [Chặn email giỏ hàng bỏ dở do bot spam](email-chan-spam-gio-bo-do).
