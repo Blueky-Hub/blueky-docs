@@ -8,7 +8,7 @@ If your mail log is full of "abandoned cart" emails to strange addresses, mostly
 
 ## Block bots at checkout
 
-FunnelKit records a cart as soon as someone types an email, so blocking bots here works best.
+FunnelKit usually records a cart as soon as someone types an email, so blocking bots here works best.
 
 1. Add a human check (for example Cloudflare Turnstile) or a hidden trap field to the checkout form.
 2. Set a per-IP rate limit on the add-to-cart path (`?add-to-cart=`) and on checkout, in Cloudflare or on the server.

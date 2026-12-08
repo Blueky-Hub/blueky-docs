@@ -8,7 +8,7 @@ Nhật ký thư đầy email "giỏ hàng bỏ dở" gửi tới địa chỉ l�
 
 ## Chặn bot ở trang thanh toán
 
-FunnelKit ghi giỏ ngay khi có người điền email, nên chặn bot ở đây là hiệu quả nhất.
+FunnelKit thường ghi giỏ ngay khi có người điền email, nên chặn bot ở đây là hiệu quả nhất.
 
 1. Thêm xác minh người thật (ví dụ Cloudflare Turnstile) hoặc ô bẫy ẩn vào form thanh toán.
 2. Đặt giới hạn tốc độ theo IP cho đường dẫn thêm vào giỏ (`?add-to-cart=`) và trang thanh toán, ở Cloudflare hoặc máy chủ.

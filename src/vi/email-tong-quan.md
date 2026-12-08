@@ -1,5 +1,5 @@
 ---
-title: Tổng quan Email: ai gửi thư gì và cách chặn spam
+title: Ai gửi email gì trên site Blueky
 nav_title: Tổng quan
 description: Nguồn nào của site gửi email gì (Booking, Hỗ trợ, Bán hàng, FunnelKit), bài nào đọc cho từng nguồn và cách chặn bot làm thư gửi tới địa chỉ lạ.
 ---

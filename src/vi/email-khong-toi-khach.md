@@ -10,7 +10,7 @@ Blueky Booking, Blueky Support và Blueky Lite gửi email bằng chức năng g
 
 Mỗi nguồn có công tắc và danh sách thư riêng, nên kiểm tra thư đó có thực sự được bật không trước khi tìm lỗi gửi:
 
-- Đặt chỗ, báo giá, nhắc ngày đi tour: [Email Blueky Booking gửi đi](dat-dich-vu-email). Chỉ **Xác nhận** và **Huỷ** gửi thư cho khách; các trạng thái khác không gửi.
+- Đặt chỗ, báo giá, nhắc ngày đi tour: [Email Blueky Booking gửi đi](dat-dich-vu-email). Một số đổi trạng thái (như **Hoàn tất**) không gửi thư cho khách.
 - Phiếu hỗ trợ: [Email thông báo của phiếu hỗ trợ](ho-tro-khach-hang-email-thong-bao). Sáu công tắc đều có thể đã tắt.
 - Thanh toán và thuê bao: [Khách thấy và nhận gì khi thanh toán](ban-hang-khach-nhan-gi).
 
@@ -19,7 +19,7 @@ Nếu thư thuộc nguồn FunnelKit, xem [Tổng quan Email](email-tong-quan).
 ## Cách gửi thư của site
 
 1. Cài một plugin SMTP hoặc dịch vụ gửi thư (nhà cung cấp gửi thư giao dịch qua SMTP hoặc API) và gửi thử một thư tới hộp thư của chính bạn.
-2. Dùng địa chỉ gửi thuộc tên miền của site (ví dụ `[email protected]`), không dùng địa chỉ Gmail hay Yahoo làm địa chỉ gửi.
+2. Dùng địa chỉ gửi thuộc tên miền của site (ví dụ `info@tenmiencuaban.com`), không dùng địa chỉ Gmail hay Yahoo làm địa chỉ gửi.
 3. Gửi thử một thư tới địa chỉ khác nhà cung cấp, rồi kiểm tra thư nằm ở hộp thư đến hay thư rác.
 
 Máy chủ hosting thường gửi thư trực tiếp từ địa chỉ IP dùng chung, nên rất hay bị đưa vào thư rác. Gửi qua dịch vụ gửi thư riêng là cách sửa hiệu quả nhất.

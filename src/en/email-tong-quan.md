@@ -1,5 +1,5 @@
 ---
-title: Email overview: who sends what and how to stop spam
+title: Who sends which email on a Blueky site
 nav_title: Overview
 description: Which source sends which email (Booking, Support, Sales, FunnelKit), the page to read for each, and how to stop bots triggering mail to strange addresses.
 ---

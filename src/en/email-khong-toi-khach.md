@@ -10,7 +10,7 @@ Blueky Booking, Blueky Support and Blueky Lite send email with WordPress's own m
 
 Each source has its own switches and list of emails, so check that the email is actually turned on before hunting for a delivery fault:
 
-- Bookings, quotes, tour-day reminders: [When Blueky Booking sends email and to whom](dat-dich-vu-email). Only **Confirm** and **Cancel** email the customer; other statuses do not.
+- Bookings, quotes, tour-day reminders: [When Blueky Booking sends email and to whom](dat-dich-vu-email). Some status changes (such as **Complete**) do not email the customer.
 - Support tickets: [Support ticket notification emails](ho-tro-khach-hang-email-thong-bao). All six switches may be off.
 - Payments and subscriptions: [What customers see and get when they pay](ban-hang-khach-nhan-gi).
 
@@ -19,7 +19,7 @@ If the mail comes from FunnelKit, see [Email overview](email-tong-quan).
 ## How the site sends mail
 
 1. Install an SMTP plugin or a mail service (a transactional mail provider over SMTP or API) and send a test message to your own inbox.
-2. Use a sender address on your site's domain (for example `[email protected]`), not a Gmail or Yahoo address.
+2. Use a sender address on your site's domain (for example `info@yourdomain.com`), not a Gmail or Yahoo address.
 3. Send a test to an address at a different provider, then check whether it lands in the inbox or in spam.
 
 Hosting servers often send mail directly from a shared IP address, which is very likely to be filed as spam. Sending through a dedicated mail service is the most effective fix.
