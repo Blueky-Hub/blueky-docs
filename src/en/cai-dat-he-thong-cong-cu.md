@@ -10,7 +10,7 @@ The **Tools** page copies the settings of Blueky and its addons to another site 
 
 ::: steps
 @step Open Tools
-Go to **Settings → Tools**, the **Export settings** card.
+Go to **Settings → Advanced → Tools**, the **Export settings** card.
 
 @step Pick plugins
 Each installed Blueky plugin and addon is a checkbox with its version. The line **Blueky Master (Brand Profile, WebP, video channels)** includes the brand profile. Everything is ticked by default.

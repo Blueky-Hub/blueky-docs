@@ -9,7 +9,7 @@ description: See every page of the site in one drag-and-drop tree split into Cor
 
 ## Open the Page structure screen
 
-In the Blueky sidebar, go to **Content funnel** and choose the **Pages** row. The screen that opens is called **Page structure**. The top bar has **View modes** (which holds **Table view**), **Undo**, **Redo** and **Save** (Ctrl+S). The (?) button **How to arrange the tree** repeats how dragging works.
+The page tree is no longer a sidebar entry (the sidebar only has the **Pages** list for writing and editing). Open the tree at `admin.php?page=blueky&view=pages`. The screen is called **Page structure**. The top bar has **View modes** (which holds **Table view**), **Undo**, **Redo** and **Save** (Ctrl+S). The (?) button **How to arrange the tree** repeats how dragging works.
 
 If the site uses Blueky Languages, an **All · EN · VI** bar sits above the tree. Choose **All** to give each page one row, with translations shown as language chips; choose a language to see only the pages in that language.
 

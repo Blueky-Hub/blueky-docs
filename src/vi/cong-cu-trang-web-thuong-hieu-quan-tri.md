@@ -13,7 +13,7 @@ Khung **Thương hiệu trong quản trị** của [Dọn WordPress](cong-cu-tra
 Logo là logo của site, màu chủ đạo lấy từ Hồ sơ thương hiệu. Chưa đặt logo thì công tắc logo chưa có gì để hiện.
 
 @step Mở khung Thương hiệu trong quản trị
-Vào **Blueky → Cài đặt → Dọn WordPress**, tìm khung **Thương hiệu trong quản trị**.
+Vào **Cài đặt → Nâng cao → Dọn WordPress**, tìm khung **Thương hiệu trong quản trị**.
 
 @step Bật công tắc và nhập chữ chân trang
 Chọn các công tắc bên dưới. Ở **Chân trang quản trị**, gõ dòng chữ mong muốn vào ô **Chữ chân trang** hoặc để trống.

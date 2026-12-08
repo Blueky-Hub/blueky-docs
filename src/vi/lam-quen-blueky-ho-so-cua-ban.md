@@ -8,7 +8,7 @@ description: Chỉnh tên hiển thị, tiểu sử, mật khẩu, màu quản t
 
 ## Cách dùng
 
-Mở trang bằng cách bấm khối ảnh đại diện ở chân thanh bên, rồi chọn **Hồ sơ của bạn**. Cũng có thể vào qua thẻ trong **Cài đặt**, nhóm **Tài khoản & thành viên**.
+Mở trang bằng cách bấm khối ảnh đại diện (ảnh, tên, vai trò) ở chân thanh bên. Cũng có thể vào qua **Cài đặt**, nhóm **Tài khoản**.
 
 ::: steps
 @step Đặt tên của bạn

@@ -20,7 +20,7 @@ Tầng **Yêu** chỉ có một bài, bài chốt bán. Tầng Biết nối tớ
 
 ## Mở màn Cấu trúc
 
-Trên thanh bên Blueky, mở mục **Phễu nội dung** (hàng **Bài viết**). Mỗi phễu là một tab, kèm số bài; bên trong có ba khung Biết, Tin, Yêu. Khung Yêu hiện số bài dạng "n / 1", vì chỉ nhận một bài. Nút trên thanh trên:
+Mở màn Cấu trúc của phễu bằng địa chỉ `admin.php?page=blueky&view=posts` (thanh bên chỉ còn danh sách **Bài viết** để viết và sửa). Mỗi phễu là một tab, kèm số bài; bên trong có ba khung Biết, Tin, Yêu. Khung Yêu hiện số bài dạng "n / 1", vì chỉ nhận một bài. Nút trên thanh trên:
 
 - **Phễu mới**: gõ tên phễu rồi xác nhận. Cần quyền quản lý chuyên mục.
 - **Chuyển từ blog**: chuyển bài viết mặc định của WordPress vào phễu. Chỉ hiện khi site còn bài viết blog và bạn có quyền quản lý chuyên mục cùng quyền sửa bài của người khác.
@@ -70,4 +70,4 @@ Nút **Chuyển từ blog** hỏi xác nhận rồi chuyển toàn bộ bài vi�
 
 ## Bước tiếp theo
 
-Kiểm bài theo [Tiêu chuẩn bài viết SEO](noi-dung-bai-seo) trước khi xuất bản, theo dõi bài từ ý tưởng đến bản xuất bản ở [Quy trình xuất bản](noi-dung-xuat-ban), hoặc xem [Danh sách dạng bảng](noi-dung-bang) để lọc bài theo phễu.
+Kiểm bài theo [Tiêu chuẩn bài viết SEO](noi-dung-bai-seo) trước khi xuất bản, theo dõi bài từ ý tưởng đến bản xuất bản ở [Kế hoạch nội dung](noi-dung-xuat-ban), hoặc xem [Danh sách dạng bảng](noi-dung-bang) để lọc bài theo phễu.

@@ -8,7 +8,7 @@ The License Key unlocks signed updates and lets the site install addons from the
 
 ## Enter the key for the first time
 
-Open **Blueky → Settings → License Key** (in the **Add-ons & modules** group). With no key the card shows a "!" and the **To do** box on the **Dashboard** has an **Add License Key** button too.
+Open **Settings → Advanced → License Key** (pick it in the select at the top of the page). With no key a "!" shows next to **Settings** on the sidebar, and the **To do** box on the [Dashboard](lam-quen-blueky-man-tong-quan) has an **Add License Key** button too.
 
 ::: steps
 @step Get your key

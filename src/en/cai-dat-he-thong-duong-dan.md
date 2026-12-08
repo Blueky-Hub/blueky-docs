@@ -4,7 +4,7 @@ nav_title: Permalinks
 description: Pick the Post name format for short, readable addresses, learn when Save Changes fixes page-not-found errors and why you should not change it on a live site.
 ---
 
-**Permalinks** set the address format of posts and pages, for example `/tour-sapa/`. A short, readable format helps visitors and Google understand what a page is about. It sits in the **System & advanced** group (marked "rarely needed") of the [Settings page](cai-dat-he-thong-tong-quan), or in the **One-time setup** group of the left column.
+**Permalinks** set the address format of posts and pages, for example `/tour-sapa/`. A short, readable format helps visitors and Google understand what a page is about. It sits in **Settings → Advanced** (the select at the top of the page); see the [Settings column](cai-dat-he-thong-tong-quan).
 
 ## How to use it
 

@@ -10,12 +10,12 @@ Nhóm này gom mọi việc liên quan đến ảnh và video trên site: một 
 
 | Tính năng | Nằm ở đâu | Làm gì |
 |---|---|---|
-| **Thư viện** tab **Ảnh** | Hệ thống nội dung > **Thư viện** | Lưới ảnh, tìm, lọc theo tháng, tải lên, chọn nhiều |
+| **Thư viện** tab **Ảnh** | **Thư viện** (địa chỉ `admin.php?page=blueky&view=media`) | Lưới ảnh, tìm không dấu, lọc theo tháng, loại, chỗ dùng, ngôn ngữ, tải lên, chọn nhiều |
 | Chi tiết ảnh | Bấm vào một ảnh | Sửa tiêu đề, mô tả ảnh (alt), chú thích; thay tệp; xoá |
-| **Dọn ảnh không dùng** | Nút trên thanh của tab Ảnh | Quét ảnh không còn nơi nào dùng rồi xoá hoặc chuyển vào thùng rác |
+| **Dọn ảnh không dùng** | Nút trên thanh của tab Ảnh | Quét ảnh không còn nơi nào dùng rồi chuyển vào thùng rác, khôi phục được |
 | **Thư viện** tab **Video** | Cùng màn Thư viện | Gom video YouTube, TikTok, Reel Facebook và Instagram; theo dõi kênh |
-| Kết nối tài khoản | Hộp **Thêm video** | Cho site đọc video của chính bạn trên TikTok, Facebook, Instagram |
-| **Nén ảnh** | Cài đặt > **Nén ảnh** | Ảnh JPG, PNG tải lên tự chuyển sang WebP |
+| Kết nối tài khoản | Hộp **Thêm link video** | Cho site đọc video của chính bạn trên TikTok, Facebook, Instagram |
+| **Nén ảnh** | **Cài đặt** › **Nâng cao** › **Nén ảnh** | Ảnh JPG, PNG tải lên tự chuyển sang WebP |
 | Ảnh trong nội dung | Chạy ngầm, không có màn hình | Ảnh chèn bằng đường dẫn vẫn được tối ưu khi hiển thị |
 | Khối **Album ảnh và video** | Trình soạn khối, nhóm Blueky | Một khung lớn và hàng ảnh nhỏ để chọn |
 

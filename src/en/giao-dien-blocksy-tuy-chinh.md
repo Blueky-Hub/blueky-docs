@@ -26,6 +26,7 @@ The result has a `write_with` line that says which ability to write with: site-w
 - `blocksy-update-custom-css` replaces (`mode` is `replace`, the default) or appends to (`append`) Additional CSS. You can pass `restore_backup_id` to restore a backup instead of writing new CSS.
 - Before every write or restore, the current CSS is backed up.
 - It needs the extra `edit_css` capability (on multisite, super admins only). The CSS must not contain `</`.
+- Additional CSS is limited to 500 KB, counted after appending in `append` mode; above that the ability returns an error and writes nothing. The backup note (`note`) is limited to 200 characters.
 
 ::: tip Prefer the built-in options
 For colors, use palette variables such as `var(--theme-palette-color-1)` or a Customizer option, and write CSS only when no option does the job.

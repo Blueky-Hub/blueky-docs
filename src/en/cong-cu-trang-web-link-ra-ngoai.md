@@ -10,7 +10,7 @@ The **Outside links** box of [WordPress clean-up](cong-cu-trang-web-don-wordpres
 
 ::: steps
 @step Switch on Open in a new tab
-Go to **Blueky → Settings → WordPress clean-up**, **Outside links** box, and choose **Open in a new tab**.
+Go to **Settings → Advanced → WordPress clean-up**, **Outside links** box, and choose **Open in a new tab**.
 
 @step Choose Add nofollow
 **Add nofollow** tells search engines not to follow these links. It is on by default until you choose otherwise, but it only has an effect while **Open in a new tab** is on, because it applies to those same links.
@@ -40,4 +40,4 @@ Open a page that has an outside link to check.
 
 ## Next steps
 
-See the other boxes in [WordPress clean-up: switches](cong-cu-trang-web-don-wordpress-tong-quan), or read [Draft preview links](cong-cu-trang-web-xuat-ban) if you often send drafts to clients.
+To show a popup before a visitor leaves for a domain, see [The popup shown before an outside link opens](cong-cu-trang-web-cua-so-link-ngoai). See the other boxes in [WordPress clean-up: switches](cong-cu-trang-web-don-wordpress-tong-quan), or read [Draft preview links](cong-cu-trang-web-xuat-ban) if you often send drafts to clients.

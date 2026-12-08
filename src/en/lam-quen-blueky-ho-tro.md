@@ -9,7 +9,7 @@ The **Blueky Support** page is where you ask the Blueky team when something brea
 
 ## Open Blueky Support
 
-Click the avatar block at the bottom of the sidebar and choose **Blueky Support**. You also find it as a card in **Settings**, at the bottom of the settings column and through the **Get help** button in the **Stuck somewhere?** box. Anyone who can write posts can send a request.
+Click **Settings** at the bottom of the sidebar and choose **Blueky Support** at the bottom of the column. You also find it as a card on the **Get started** page of **Settings** and through the **Get help** button in the **Stuck somewhere?** box. Anyone who can write posts can send a request.
 
 ## How to use it
 

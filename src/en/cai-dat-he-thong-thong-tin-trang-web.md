@@ -2,14 +2,14 @@
 title: "General settings: site info and homepage"
 nav_title: Site info and homepage
 slug: general-website-settings
-description: Fill in the site name, tagline, admin email, language and time zone under Site info, then pick the homepage and posts per page under Homepage and display.
+description: Fill in the site name, tagline, admin email, language and time zone on the Site info tab, then pick the homepage and posts per page on the Homepage tab.
 ---
 
-These two settings pages decide how your site introduces itself: **Site info** holds the name, tagline, email and time zone; **Homepage & display** picks the homepage and how post lists appear. Both sit in the **Website** group of the [Settings page](cai-dat-he-thong-tong-quan) and open inside the Blueky frame.
+The **Site info & homepage** item decides how your site introduces itself. It has two tabs at the top of the page: **Site info** holds the name, tagline, email and time zone; **Homepage** picks the homepage and how post lists appear. It sits in the **Website** group of the [Settings column](cai-dat-he-thong-tong-quan) and opens inside the Blueky frame.
 
-## Site info
+## The Site info tab
 
-Open **Settings → Site info**. This is the general settings page of WordPress, with the Blueky **Quick guide** box beside it.
+Open **Settings → Site info & homepage**, tab **Site info**. This is the general settings page of WordPress, with the Blueky **Quick guide** box beside it.
 
 ::: steps
 @step Site title and tagline
@@ -29,9 +29,9 @@ The button is at the bottom of the page.
 Do not change the site addresses here unless you are moving the domain.
 :::
 
-## Homepage and display
+## The Homepage tab
 
-Open **Settings → Homepage & display**.
+Open **Settings → Site info & homepage**, tab **Homepage**.
 
 ::: steps
 @step Choose the homepage
@@ -52,7 +52,7 @@ If the homepage is still a draft, visitors see "not found".
 
 - Visitors see "not found" on the homepage: open the chosen page and publish it, or choose another page.
 - Booking times or scheduled posts are off: pick your city again in the time zone field.
-- Google does not list the site: check the search engine box on the **Homepage & display** page.
+- Google does not list the site: check the search engine box on the **Homepage** tab.
 
 ## Next steps
 

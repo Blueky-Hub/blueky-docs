@@ -8,7 +8,7 @@ The **Members** page shows who can sign in to your site's admin and what each pe
 
 ## How to use it
 
-Open **Settings**, the **Account & members** group, then choose **Members**. This item only shows for people allowed to see the user list.
+Open **Settings**, the **Account** group, then choose **Members**. This item only shows for people allowed to see the user list.
 
 ::: steps
 @step See who has access
@@ -40,7 +40,7 @@ The add and edit user screens also have a **Quick guide** box.
 
 ## Superadmin and other roles
 
-Blueky has its own permission called **Superadmin**, above a regular administrator. Only a Superadmin manages addons, modules, updates and the License Key, so the user block at the bottom of the sidebar says **Superadmin** instead of the role name. People without this permission can still use the rest of Blueky but do not see those items. Only a Superadmin can edit, delete or change the role of a Superadmin account; anyone else who tries sees the message **Only a Blueky superadmin can do this.**
+Blueky has its own permission called **Superadmin**, above a regular administrator. Only a Superadmin manages addons, modules, updates and the License Key, so the account block at the bottom of the sidebar says **Super admin** instead of the role name. People without this permission can still use the rest of Blueky but do not see those items. Only a Superadmin can edit, delete or change the role of a Superadmin account; anyone else who tries sees the message **Only a Blueky superadmin can do this.**
 
 ## Extra columns in the list
 

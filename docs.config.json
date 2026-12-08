@@ -50,6 +50,7 @@
           "page": "noi-dung",
           "pages": [
             "noi-dung-tong-quan",
+            "noi-dung-trinh-soan",
             {
               "page": "noi-dung-cay",
               "pages": [
@@ -111,7 +112,8 @@
                 "cong-cu-trang-web-thuong-hieu-quan-tri",
                 "cong-cu-trang-web-cong-cu-noi-dung",
                 "cong-cu-trang-web-xuat-ban",
-                "cong-cu-trang-web-link-ra-ngoai"
+                "cong-cu-trang-web-link-ra-ngoai",
+                "cong-cu-trang-web-cua-so-link-ngoai"
               ]
             },
             "cong-cu-trang-web-xem-nhu",

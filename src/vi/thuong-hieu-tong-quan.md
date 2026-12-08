@@ -16,7 +16,7 @@ Hồ sơ thương hiệu là nơi bạn khai báo một lần site này là ai, 
 
 ## Mở hồ sơ ở đâu
 
-Vào Blueky, chọn **Hồ sơ thương hiệu** ở thanh bên. Khi hồ sơ điền đủ 100%, mục này tự chuyển vào **Cài đặt**, nhóm **Trang web**; thiếu mục nào thì nó quay lại thanh bên, kèm vòng tiến độ. Xem [tiến độ và hướng dẫn nhanh](thuong-hieu-tien-do-huong-dan).
+Vào **Cài đặt** (chân thanh bên Blueky), nhóm **Trang web**, chọn **Hồ sơ thương hiệu**: đây là mục đầu của danh sách. Khi hồ sơ chưa đủ, mục có nhãn **Chưa xong**. Xem [tiến độ và hướng dẫn nhanh](thuong-hieu-tien-do-huong-dan).
 
 ## Bốn bước của hồ sơ
 
@@ -25,7 +25,7 @@ Vào Blueky, chọn **Hồ sơ thương hiệu** ở thanh bên. Khi hồ sơ đ
 | 1. **Bạn là ai** | Tên, slogan, ngành, mô tả, giới thiệu, người đứng sau site | [Thương hiệu](thuong-hieu-ban-la-ai), [Người tạo site](thuong-hieu-nguoi-tao-site) |
 | 2. **Bán gì, cho ai** | Sản phẩm, khách hàng mục tiêu, nỗi đau, điểm khác biệt, câu chuyện thật | [Bán gì, cho ai](thuong-hieu-ban-gi-cho-ai) |
 | 3. **Thiết kế** | Logo, favicon, màu chủ đạo, màu nhấn phụ | [Logo và màu](thuong-hieu-thiet-ke) |
-| 4. **Website & liên hệ** | Trang bán hàng, Kho sự thật, email, điện thoại, địa chỉ | [Trang web và liên hệ](thuong-hieu-website-lien-he) |
+| 4. **Website & liên hệ** | Trang bán hàng, Tài liệu hướng dẫn, email, điện thoại, địa chỉ | [Trang web và liên hệ](thuong-hieu-website-lien-he) |
 
 Hai mục bắt buộc là **Sản phẩm** (tên và trạng thái) và **Trang bán hàng**. Các mục còn lại để trống vẫn chạy được.
 
@@ -44,7 +44,7 @@ Site nhiều ngôn ngữ có thể có hồ sơ riêng cho từng ngôn ngữ; m
 - [](thuong-hieu-nguoi-tao-site) {user} — Người đứng sau site và người cùng làm
 - [](thuong-hieu-ban-gi-cho-ai) {tag} — Sản phẩm nổi bật, khách hàng, nỗi đau, điểm khác biệt
 - [](thuong-hieu-thiet-ke) {palette} — Logo, favicon, màu chủ đạo, chế độ tối
-- [](thuong-hieu-website-lien-he) {globe} — Trang bán hàng, Kho sự thật, liên hệ
+- [](thuong-hieu-website-lien-he) {globe} — Trang bán hàng, Tài liệu hướng dẫn, liên hệ
 - [](thuong-hieu-dien-nhanh-ai) {sparkles} — AI đọc văn bản, link hoặc site để điền nháp
 - [](thuong-hieu-mau-nhap-xuat) {download} — Mẫu .md, .docx, Copy Markdown, xuất và nhập JSON
 - [](thuong-hieu-theo-ngon-ngu) {languages} — Hồ sơ riêng cho từng ngôn ngữ

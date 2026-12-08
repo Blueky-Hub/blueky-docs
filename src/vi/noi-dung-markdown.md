@@ -6,22 +6,22 @@ description: Bật công cụ Markdown, sửa nội dung từng mục trong th�
 
 Markdown là cách viết nhanh bằng chữ thường, rất hợp khi bạn nhờ AI soạn bài hoặc muốn sắp lại hàng chục trang trong một lần. Blueky chuyển qua lại giữa Markdown và khối của WordPress, nên nội dung lưu xong vẫn mở được trong trình soạn thảo bình thường.
 
-## Bật công cụ Markdown
+## Bật chế độ nâng cao
 
-Markdown là công cụ nâng cao, mặc định ẩn để người mới không bị rối. Mỗi người bật cho riêng mình:
+Markdown nằm trong **Chế độ nâng cao** (cùng nhóm với AI), mặc định tắt để người mới không bị rối. Mỗi người bật cho riêng mình:
 
 ::: steps
-@step Mở Hồ sơ của bạn
-Vào **Cài đặt** › **Hồ sơ của bạn**.
+@step Mở Cài đặt nội dung
+Vào `admin.php?page=blueky&view=content-settings`. Trang có tên **Cài đặt nội dung**.
 
-@step Tìm mục Công cụ nâng cao
-Chọn ô **Hiện dàn ý Markdown và thẻ Nội dung (Markdown)** ở dòng **Markdown cho AI**.
+@step Bật Markdown và AI
+Ở **Chế độ nâng cao**, dòng **Markdown và AI**, chọn ô **Bật cho người viết với AI bằng Markdown**.
 
-@step Lưu hồ sơ
-Từ giờ cây có nút Markdown và ngăn Sửa nhanh có thẻ **Nội dung (Markdown)**.
+@step Lưu
+Bấm **Lưu**. Từ giờ cây có nút Markdown và ngăn Sửa nhanh có thẻ **Nội dung (Markdown)**. Chế độ này cũng hiện **Cài đặt AI** và nút **Điền nhanh bằng AI** ở Hồ sơ thương hiệu.
 :::
 
-Khi Blueky nâng lên bản có công cụ này, quản trị viên đang có sẵn được bật một lần. Tắt công cụ chỉ ẩn giao diện, các ability MCP viết Markdown vẫn chạy bình thường.
+Site mới mặc định tắt. Site đã có bài khi nâng lên bản có công cụ này thì quản trị viên đang có sẵn được bật một lần. Tắt chỉ ẩn giao diện, các ability MCP viết Markdown vẫn chạy bình thường. Nút **Soạn bằng Markdown** trong [trình soạn tại chỗ](noi-dung-trinh-soan) không phụ thuộc chế độ này.
 
 ## Sửa nội dung một mục
 

@@ -4,7 +4,7 @@ nav_title: Labs report
 description: "The Report tab of Blueky Labs sums up experiments in progress, waiting and merged, the time of one round and the measurable rate; download CSV or copy for AI."
 ---
 
-The **Report** tab answers "is Labs working for us": how many experiments are finished, how long they take and how many have real measurements. Open it from the tab bar of the [list](blueky-labs-danh-sach).
+The **Report** view answers "is Labs working for us": how many experiments are finished, how long they take and how many have real measurements. Open it from the **View** select of the [list](blueky-labs-danh-sach).
 
 ## How to use it
 

@@ -10,7 +10,7 @@ The **Quick guide** is a small box on the right of many Blueky screens. It says 
 
 ::: steps
 @step Show or hide the box
-Click the **Guide** button on the top bar. The box appears or disappears right away, without reloading the page. The choice is saved per person, so another user who logs in keeps the box as they set it.
+Click the **?** button (named **Guide**) on the top bar. The box appears or disappears right away, without reloading the page. The choice is saved per person, so another user who logs in keeps the box as they set it.
 
 @step Follow the steps
 Each step has a short title and one sentence, matching what is on the open page. On a page with several tabs, the content changes with the tab.
@@ -49,8 +49,8 @@ If you use FunnelKit, its funnel and automation pages also have this box. Addons
 
 ## If the box does not show
 
-- Check whether the top bar has a **Guide** button; if it does not, that page has no guide yet.
-- Click **Guide** once more: you may have turned the box off earlier.
+- Check whether the top bar has a **?** button; if it does not, that page has no guide yet.
+- Click the **?** button once more: you may have turned the box off earlier.
 - On a WordPress screen opened in the Blueky frame, the box is a floating window, not a fixed column on the right. See [The top bar](lam-quen-blueky-thanh-tren).
 
 ## Next steps

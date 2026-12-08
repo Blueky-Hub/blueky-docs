@@ -9,7 +9,7 @@ description: Dán khoá API của Anthropic, Google hoặc OpenAI một lần �
 ## Trước khi bắt đầu
 
 ::: note Điều kiện
-Trang này là màn hình **Connectors** của WordPress, vì vậy chỉ xuất hiện khi WordPress của bạn có màn hình đó (WordPress 7.0 trở lên). Blueky mở nó trong khung Blueky, trong nhóm **Thiết lập một lần**. Khi chưa có, mục **Thêm khoá AI** ở khung **Bắt đầu từ đây** cũng đưa bạn tới đây.
+Trang này là màn hình **Connectors** của WordPress, vì vậy chỉ xuất hiện khi WordPress của bạn có màn hình đó (WordPress 7.0 trở lên). Blueky mở nó trong khung Blueky, trong mục **Nâng cao** của cột Cài đặt. Mục này chỉ hiện khi bạn bật **Markdown cho AI** ở [Hồ sơ của bạn](lam-quen-blueky-ho-so-cua-ban). Khi chưa có, mục **Thêm khoá AI** ở khung **Bắt đầu từ đây** cũng đưa bạn tới đây.
 :::
 
 Bạn cần một tài khoản và khoá API từ nhà cung cấp bạn chọn.

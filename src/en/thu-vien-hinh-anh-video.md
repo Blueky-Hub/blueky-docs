@@ -9,11 +9,11 @@ The **Videos** tab of the **Library** is your site's video collection: paste a v
 ## How to use it
 
 ::: steps
-@step Open the Add video dialog
-Go to **Content system > Library** and click **Add video**; the dialog that opens is titled **Add from YouTube** even though it also takes TikTok, Facebook and Instagram links. The button only shows for people who can edit other people's posts.
+@step Open the Add video link dialog
+Open the **Library** (`admin.php?page=blueky&view=media`), switch to the **Videos** tab and click **Add video link**. The dialog that opens is titled **Add video link** and takes YouTube, Shorts, TikTok, Facebook, Instagram and Vimeo links. The button only shows for people who can edit other people's posts.
 
 @step Paste links
-Paste links into the box, one per line (up to 30 links at a time). Accepted: YouTube videos, Shorts, TikTok, Facebook Reels, Instagram Reels; YouTube channel links (`youtube.com/@channel-name`); YouTube playlist links, unlisted playlists included.
+Paste links into the box, one per line (up to 30 links at a time). Accepted: YouTube videos, Shorts, TikTok, Facebook Reels, Instagram Reels, Vimeo; YouTube channel links (`youtube.com/@channel-name`); YouTube playlist links, unlisted playlists included.
 
 @step Click Add
 The message **Added n video(s)** appears. Any link that failed is listed in the dialog so you can fix it.
@@ -43,13 +43,13 @@ Click the three dots next to a channel chip to open its menu:
 
 ## Watch, edit the title and remove a video
 
-Click a video to watch it in the embedded player. For TikTok, Facebook and Instagram there is an extra line below, **Not playing? Watch on …**, because those platforms sometimes block embedded players. The viewer's top bar has **Open on YouTube** (or **Open original**), **Copy link**, **Edit title** and **Remove**.
+Click a video to watch it in the embedded player. For TikTok, Facebook and Instagram there is an extra line below, **Not playing? Watch on …**, because those platforms sometimes block embedded players. The viewer's top bar has **Open on YouTube** (or **Open original**), **Copy link**, **Copy to insert in a post**, **Edit title** and **Remove**. **Copy to insert in a post** copies the video link: pasting it into the block editor gives an Embed block.
 
 **Edit title** helps most with TikTok, whose title comes from the video caption. **Remove** takes the video out of the Library; it is not deleted on the original platform.
 
 ## YouTube API key (optional)
 
-Only administrators see the **YouTube API key** section in the **Add video** dialog. With a key, a channel imports all its videos with durations. Create a key in Google Cloud Console, turn on YouTube Data API v3, paste it into the field and click **Save**; click **Remove key** to delete it. The key is stored encrypted. Once a key is set, the dialog shows **Key saved**.
+Only administrators see the **YouTube API key** section in the **Add video link** dialog. With a key, a channel imports all its videos with durations. Create a key in Google Cloud Console, turn on YouTube Data API v3, paste it into the field and click **Save**; click **Remove key** to delete it. The key is stored encrypted. Once a key is set, the dialog shows **Key saved**.
 
 ## Use it with AI through MCP
 

@@ -2,14 +2,14 @@
 title: "Cài đặt chung: thông tin và trang chủ"
 nav_title: Thông tin và trang chủ
 slug: general-website-settings
-description: Điền tên site, khẩu hiệu, email quản trị, ngôn ngữ và múi giờ ở Thông tin trang web, rồi chọn trang chủ và số bài mỗi trang ở Trang chủ và hiển thị.
+description: Điền tên site, khẩu hiệu, email quản trị, ngôn ngữ và múi giờ ở tab Thông tin, rồi chọn trang chủ và số bài mỗi trang ở tab Trang chủ.
 ---
 
-Hai trang cài đặt này quyết định site của bạn tự giới thiệu thế nào: **Thông tin trang web** giữ tên, khẩu hiệu, email và múi giờ; **Trang chủ & hiển thị** chọn trang chủ và cách danh sách bài hiện ra. Cả hai nằm trong nhóm **Trang web** của [trang Cài đặt](cai-dat-he-thong-tong-quan) và mở trong khung Blueky.
+Mục **Thông tin & trang chủ** quyết định site của bạn tự giới thiệu thế nào. Nó có hai tab ở đầu trang: **Thông tin** giữ tên, khẩu hiệu, email và múi giờ; **Trang chủ** chọn trang chủ và cách danh sách bài hiện ra. Mục nằm trong nhóm **Trang web** của [cột Cài đặt](cai-dat-he-thong-tong-quan) và mở trong khung Blueky.
 
-## Thông tin trang web
+## Tab Thông tin
 
-Mở **Cài đặt → Thông tin trang web**. Đây là trang cài đặt chung của WordPress, kèm khung **Hướng dẫn nhanh** của Blueky.
+Mở **Cài đặt → Thông tin & trang chủ**, tab **Thông tin**. Đây là trang cài đặt chung của WordPress, kèm khung **Hướng dẫn nhanh** của Blueky.
 
 ::: steps
 @step Tên site và khẩu hiệu
@@ -29,9 +29,9 @@ Nút ở cuối trang.
 Đừng đổi các địa chỉ của site ở đây trừ khi đang chuyển tên miền.
 :::
 
-## Trang chủ và hiển thị
+## Tab Trang chủ
 
-Mở **Cài đặt → Trang chủ & hiển thị**.
+Mở **Cài đặt → Thông tin & trang chủ**, tab **Trang chủ**.
 
 ::: steps
 @step Chọn trang chủ
@@ -52,7 +52,7 @@ Nếu trang chủ còn là bản nháp, khách sẽ thấy báo "không tìm th�
 
 - Khách vào trang chủ thấy "không tìm thấy": mở trang đã chọn và đăng nó, hoặc chọn lại trang khác.
 - Giờ đặt chỗ hoặc bài hẹn giờ lệch: chọn lại thành phố ở mục múi giờ.
-- Google không hiện site: kiểm tra ô ngăn công cụ tìm kiếm ở trang **Trang chủ & hiển thị**.
+- Google không hiện site: kiểm tra ô ngăn công cụ tìm kiếm ở tab **Trang chủ**.
 
 ## Bước tiếp theo
 

@@ -10,7 +10,7 @@ description: WordPress clean-up is the Blueky settings page of safe and quieter-
 
 ::: steps
 @step Open the page
-Go to **Blueky → Settings → WordPress clean-up**.
+Go to **Settings → Advanced → WordPress clean-up**.
 
 @step Turn switches on or off
 Each switch is a round chip with a check mark. Hover the **?** next to it for the full description. A switch with an extra field (revisions, days, footer text) has it right beside it.

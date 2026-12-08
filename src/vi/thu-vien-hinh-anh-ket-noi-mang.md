@@ -17,8 +17,8 @@ TikTok, Facebook và Instagram không có danh sách video công khai như YouTu
 ## Cách kết nối
 
 ::: steps
-@step Mở hộp Thêm video
-Ở tab **Video** bấm **Thêm video**. Cuộn tới khung **Kết nối tài khoản**.
+@step Mở hộp Thêm link video
+Ở tab **Video** bấm **Thêm link video**. Cuộn tới khung **Kết nối tài khoản**.
 
 @step Nhập khoá ứng dụng
 Mở mục **Khoá ứng dụng**. Với TikTok điền **Client key** và **Client secret**; với Meta điền **App ID** và **App secret**. Dán giá trị **Redirect URI** hiện ở mỗi khung vào cấu hình ứng dụng trên trang nhà phát triển. Bấm **Lưu**. Để trống ô bí mật nghĩa là giữ khoá bí mật đã lưu.

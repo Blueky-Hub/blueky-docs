@@ -4,26 +4,24 @@ nav_title: Overview
 description: The Settings page holds every setting of your site in one place. See the groups, the first jobs to do and the guides that match each card.
 ---
 
-The Blueky **Settings** page gathers every setting of your site, of Blueky and of its addons in one place. Open it from **Settings** in the Blueky sidebar; "Settings" is also the title of the left column that stays on every settings page.
+The Blueky **Settings** page gathers every setting of your site, of Blueky and of its addons in one place. Open it from **Settings** at the bottom of the Blueky sidebar; "Settings" is also the title of the left column that stays on every settings page.
 
 ## What the Settings page holds
 
-The top of the page is the **Start here** box with the jobs to do once, in order: **Add your License Key**, **Fill in the brand profile**, **Check site info**, **Add AI keys**. Each has a **Set up** button. When all are done the whole box hides itself. Addons can add their own jobs here too.
+The **Settings** column has a **Search settings** box and three groups:
 
-Below it comes **All settings**, split into groups of cards:
-
-| Group | Cards | Read |
+| Group | Contains | Read |
 |---|---|---|
-| **Website** | **Brand Profile** (once complete), **Site info**, **Homepage & display**, **AI settings**, **Menus**, **WebP images**, **WordPress clean-up**, **Site connector**, **Languages** (Languages addon) | [General settings](cai-dat-he-thong-thong-tin-trang-web) |
-| **SEO** | **SEO settings** | the SEO guides |
-| **Add-ons & modules** | The settings page of each addon that is on | [Addons](cai-dat-he-thong-addon) |
-| **Account & members** | **Your profile**, **Members**, **Blueky Support** | [Your profile and Members](lam-quen-blueky-ho-so-cua-ban) |
-| **System & advanced** (collapsed, marked "rarely needed") | **Blueky Add-ons**, **Updates**, **License Key**, **Permalinks**, **Tools**, **Changelog** | [Permalinks](cai-dat-he-thong-duong-dan) |
+| **Website** | **Brand Profile**, **Site info & homepage**, **Menus**, **SEO settings**, the language page (Languages addon) | [General settings](cai-dat-he-thong-thong-tin-trang-web) |
+| **Account** | **Your profile**, **Members** | [Your profile and Members](lam-quen-blueky-ho-so-cua-ban) |
+| **Advanced** (one row; pick a sub-page in the select at the top) | **Permalinks**, **WebP images**, **WordPress clean-up**, **Outside links**, **AI settings**, **License Key**, **Updates**, **Site connector**, **Tools** and the settings page of each addon that is on | [Permalinks](cai-dat-he-thong-duong-dan), [Addons](cai-dat-he-thong-addon) |
 
-The left column arranges the pages differently: **Blueky Add-ons**, **Site connector**, **Updates** and **License Key** sit in the **Add-ons & modules** group; the once-only jobs (brand, site info, SEO, WebP, AI keys, permalinks) sit in the **One-time setup** group. The two collapsed groups (Add-ons & modules, One-time setup) open by themselves when you are on a page inside them, when an update is waiting or when the License Key is missing. **Tools** and **Blueky Support** sit at the bottom of the column.
+At the bottom of the column, set apart, are **Blueky Add-ons** and **Blueky Support**. The **Changelog** page opens from the **View changes** button or from the Dashboard.
 
-::: tip What the red dot means
-A red dot next to **Add-ons & modules** says an update is waiting or the site has no License Key. The number on the **Updates** card is how many plugins are waiting; the "!" on the **License Key** card means the key is missing.
+Outside the column there is also the **Get started** page with the **Start here** box: the jobs to do once, in order: **Add your License Key**, **Fill in the brand profile**, **Check site info**, **Add AI keys**, each with a **Set up** or **Open** button. When all are done the whole box hides itself. Addons can add their own jobs here too. How to open this page is in [The Settings page](lam-quen-blueky-trang-cai-dat).
+
+::: tip What the labels mean
+A **Not done** label next to **Brand Profile** says the profile is incomplete. A number badge or a "!" next to **Settings** on the sidebar says an update is waiting or the site has no License Key; the number is how many plugins are waiting.
 :::
 
 ## Guides in this group
@@ -48,4 +46,4 @@ Not installed yet? Start with [Install and activate Blueky](cai-dat).
 
 ## Quick guide on every page
 
-Each settings page has a **Quick guide** box on the right. Click **Guide** at the top right to show or hide it. The guides in this group repeat those steps, with explanations and limits.
+Each settings page has a **Quick guide** box on the right. Click the **?** button at the top of the page to show or hide it. The guides in this group repeat those steps, with explanations and limits.

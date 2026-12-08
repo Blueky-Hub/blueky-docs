@@ -16,7 +16,7 @@ Under **Logo** and **Favicon**, click **Choose** (or **Change**) to pick an imag
 The first time, before any color is saved, Blueky takes the color from the logo (or favicon) and **Main color** says "from logo". To take it again later, click **Take colors from logo**: Blueky asks before replacing the palette.
 
 @step Adjust the color if you want
-Click the color swatch to pick another color, or edit the code. If your brand has a second color, choose **My brand has an accent color** and pick it.
+Click the color swatch to pick another color, or edit the code. A short code like #FFF is turned into #FFFFFF when you save. If your brand has a second color, choose **My brand has an accent color** and pick it.
 
 @step Check colors in light and dark mode
 Read **Buttons in light and dark mode** and the check lines; set the dark color by hand if needed.

@@ -10,10 +10,11 @@ Nhóm **Công cụ trang web** gom những tiện ích nhỏ của Blueky plugin
 
 | Công cụ | Nằm ở đâu | Dùng để |
 |---|---|---|
-| Dọn WordPress | Blueky → Cài đặt → **Dọn WordPress** | Bật tắt các mặc định an toàn, gọn thanh quản trị, nhân bản, link xem trước, link ra ngoài |
+| Dọn WordPress | Cài đặt → Nâng cao → **Dọn WordPress** | Bật tắt các mặc định an toàn, gọn thanh quản trị, nhân bản, link xem trước, link ra ngoài |
+| Link ra ngoài (cửa sổ giới thiệu) | Cài đặt → Nâng cao → **Link ra ngoài** | Hiện cửa sổ giới thiệu ngắn trước khi khách sang một tên miền khác |
 | Thanh Blueky ngoài trang web | Hiện ở đáy trang khi bạn đang đăng nhập | Về quản trị, sửa trang đang xem, xem như khách, xem trên điện thoại |
 | Xem như | Nút trên thanh Blueky | Thấy trang đúng như khách chưa đăng nhập |
-| Công cụ (xuất, nhập cài đặt) | Blueky → Cài đặt → **Công cụ** | Chép cài đặt Blueky và addon sang site khác bằng một tệp |
+| Công cụ (xuất, nhập cài đặt) | Cài đặt → Nâng cao → **Công cụ** | Chép cài đặt Blueky và addon sang site khác bằng một tệp |
 | Bảo vệ superadmin | Chạy ngầm | Chỉ người được cấp quyền mới sửa hoặc xoá plugin Blueky |
 | Việc chạy ngầm | Chạy ngầm | Tự xoá bộ nhớ đệm trang, gọn danh sách, nạp nhanh màn Blueky |
 
@@ -21,19 +22,20 @@ Nhóm **Công cụ trang web** gom những tiện ích nhỏ của Blueky plugin
 
 ::: steps
 @step Mở Dọn WordPress
-Vào **Blueky → Cài đặt → Dọn WordPress**, đọc từng khung và bật những công tắc bạn cần. Bấm **Lưu**.
+Vào **Cài đặt → Nâng cao → Dọn WordPress**, đọc từng khung và bật những công tắc bạn cần. Bấm **Lưu**.
 
 @step Thử Xem như
 Mở một trang ngoài site, bấm **Xem như → Người lạ** trên thanh Blueky để kiểm tra khách thấy gì.
 
 @step Chuẩn bị cho site tiếp theo
-Khi dựng nhiều site giống nhau, vào **Cài đặt → Công cụ**, **Tải tệp JSON** ở site mẫu rồi nhập vào site mới.
+Khi dựng nhiều site giống nhau, vào **Cài đặt → Nâng cao → Công cụ**, **Tải tệp JSON** ở site mẫu rồi nhập vào site mới.
 :::
 
 ## Các trang trong nhóm
 
 ::: cards 2
 - [Dọn WordPress: các công tắc](cong-cu-trang-web-don-wordpress-tong-quan) {wrench} — cách hoạt động và cả bảy khung công tắc
+- [Cửa sổ link ngoài](cong-cu-trang-web-cua-so-link-ngoai) {link} — giới thiệu nơi khách sắp tới
 - [Xem như](cong-cu-trang-web-xem-nhu) {search} — xem trang như khách chưa đăng nhập
 - [Thanh Blueky ngoài trang web](cong-cu-trang-web-thanh-blueky) {layout-dashboard} — menu nổi ở đáy trang
 - [Xuất và nhập cài đặt](cai-dat-he-thong-cong-cu) {upload} — chép cài đặt sang site khác

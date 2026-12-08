@@ -8,7 +8,7 @@ If your site runs the Blocksy theme, Blueky lets AI (through the MCP connection)
 
 ## What is in this group
 
-These features have no screen of their own in the admin. They are five modules, and each one provides a set of MCP abilities (prefix `blueky-site/`) that AI calls. You turn each module on or off in the Module table under **Settings > Addons & modules** (see [Install and set up](cai-dat)).
+These features have no screen of their own in the admin. They are five modules, and each one provides a set of MCP abilities (prefix `blueky-site/`) that AI calls. You turn each module on or off in the **Built-in modules** group of **Settings** › **Blueky Add-ons** (see [Install and set up](cai-dat)).
 
 | Module | What it does | Guide |
 |---|---|---|

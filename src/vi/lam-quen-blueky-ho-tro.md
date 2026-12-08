@@ -9,7 +9,7 @@ Trang **Hỗ trợ Blueky** là nơi bạn hỏi đội Blueky khi gặp lỗi h
 
 ## Mở trang Hỗ trợ Blueky
 
-Bấm khối ảnh đại diện ở chân thanh bên rồi chọn **Hỗ trợ Blueky**. Bạn cũng gặp nó ở thẻ trong **Cài đặt**, ở cuối cột cài đặt và qua nút **Hỗ trợ Blueky** trong khung **Cần giúp khi thiết lập?**. Ai có quyền viết bài đều gửi được yêu cầu.
+Bấm **Cài đặt** ở chân thanh bên rồi chọn **Hỗ trợ Blueky** ở cuối cột. Bạn cũng gặp nó ở thẻ trong trang **Bắt đầu** của **Cài đặt** và qua nút **Hỗ trợ Blueky** trong khung **Cần giúp khi thiết lập?**. Ai có quyền viết bài đều gửi được yêu cầu.
 
 ## Cách dùng
 

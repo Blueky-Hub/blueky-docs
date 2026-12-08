@@ -17,7 +17,7 @@ description: Tải ảnh lên đúng cách, bật Nén ảnh để ảnh JPG, PN
 Mở [Thư viện](thu-vien-hinh-anh-anh) rồi kéo ảnh vào màn hình. Ở màn **Thêm tệp mới** của WordPress, kéo ảnh vào khung viền đứt hoặc bấm **Chọn tệp**.
 
 @step Thêm mô tả
-Mở ảnh trong Thư viện và mô tả nó bằng một câu ngắn ở ô **Mô tả ảnh (alt)**, xem [Chi tiết ảnh](thu-vien-hinh-anh-chi-tiet-anh).
+Mở ảnh trong Thư viện và mô tả nó bằng một câu ngắn ở ô **Mô tả cho Google và người khiếm thị**, xem [Chi tiết ảnh](thu-vien-hinh-anh-chi-tiet-anh).
 :::
 
 ::: tip Giữ ảnh dưới 200 KB
@@ -26,7 +26,7 @@ Mở ảnh trong Thư viện và mô tả nó bằng một câu ngắn ở ô **
 
 ## Bật và chỉnh Nén ảnh
 
-Mở **Cài đặt > Nén ảnh** (chỉ quản trị viên).
+Mở **Cài đặt** › **Nâng cao** › **Nén ảnh** (chỉ quản trị viên).
 
 ::: steps
 @step Bật tự nén

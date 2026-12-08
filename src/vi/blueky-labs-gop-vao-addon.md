@@ -10,7 +10,7 @@ Mã thử nghiệm chỉ là chỗ tạm. Khi nó có hiệu quả, bạn gửi 
 
 ::: steps
 @step Đặt người gộp (một lần)
-Bấm **Người gộp** ở thanh trên, điền **Tên** (hiện trên nút Gửi) và **Email** nhận thông báo, rồi bấm **Lưu**. Để trống email thì mọi quản trị viên cấp cao khác người gửi đều nhận.
+Mở tab **Cài đặt** của Labs, mục **Người gộp**: điền **Tên** (hiện trên nút Gửi) và **Email nhận báo** (nhiều email thì ngăn bằng dấu phẩy), rồi bấm **Lưu**. Để trống email thì mọi quản trị viên cấp cao khác người gửi đều nhận.
 
 @step Để thử nghiệm ở trạng thái Bật rồi bấm Gửi gộp
 Bấm **Gửi gộp** ở dòng đó, hoặc tích nhiều dòng rồi bấm **Gửi gộp (n)** ở thanh dưới.
@@ -19,7 +19,7 @@ Bấm **Gửi gộp** ở dòng đó, hoặc tích nhiều dòng rồi bấm **G
 Tích ít nhất một nơi ở **Đã thử ở (bắt buộc)**: **máy tính**, **điện thoại**, **khách chưa đăng nhập**, **thành viên**. Thêm **Ghi chú cho người gộp** nếu cần rồi bấm **Gửi**.
 
 @step Theo dõi
-Thử nghiệm sang tab **Chờ gộp**. Khi người gộp mở trang, nhãn đổi thành **Đã xem**.
+Thử nghiệm sang cách xem **Chờ gộp**. Khi người gộp mở trang, nhãn đổi thành **Đã xem**.
 :::
 
 ## Các trạng thái bàn giao
@@ -37,9 +37,9 @@ Mỗi lần gửi, trả lại hoặc gộp đều gửi một email (nhiều th
 ## Dành cho người gộp
 
 - Mở trang chi tiết thử nghiệm: Labs ghi **Đã xem** và hiện nút **Cần sửa**. Nhập **Cần sửa gì (một dòng)** rồi bấm **Gửi lại người làm**; người gửi nhận email kèm lý do.
-- **Copy cho LLM** (ở thanh trên hoặc ở từng thử nghiệm) copy mã, thay đổi, ghi chú, kết quả đo và những chỗ cần sửa dưới dạng văn bản để dán cho LLM gộp vào addon. Bản **Đầy đủ** thêm diff và câu lệnh của từng bản.
+- **Copy cho LLM** (ở thanh công cụ của danh sách, khi bật ở tab **Cài đặt** → **Copy cho LLM**, hoặc ở từng thử nghiệm) copy mã, thay đổi, ghi chú, kết quả đo và những chỗ cần sửa dưới dạng văn bản để dán cho LLM gộp vào addon. Bản **Đầy đủ** thêm diff và câu lệnh của từng bản.
 - Khi addon được cập nhật lên bản có mã đó, site tự đánh dấu thử nghiệm **Đã gộp**, tắt mã thử nghiệm và báo người gửi.
-- Cập nhật rồi mà chưa tự đánh dấu: ở tab **Chờ gộp** tích các dòng và bấm **Đã gộp (n)**, hoặc ở trang chi tiết bấm **Đã gộp**, nhập addon và phiên bản, rồi **Tắt và đánh dấu đã gộp**.
+- Cập nhật rồi mà chưa tự đánh dấu: ở cách xem **Chờ gộp** tích các dòng và bấm **Đã gộp (n)**, hoặc ở trang chi tiết bấm **Đã gộp**, nhập addon và phiên bản, rồi **Tắt và đánh dấu đã gộp**.
 
 ::: note Thử nghiệm riêng site
 Thử nghiệm có addon đích là "riêng site" không gộp vào plugin và không hiện ở Labs. Thử nghiệm đã gộp rồi thì không gửi lại được.

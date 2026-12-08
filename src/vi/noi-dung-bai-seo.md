@@ -32,7 +32,7 @@ Mở [Sửa nhanh](noi-dung-sua-nhanh) của bài, điền **Tiêu đề** nói 
 Nếu site có plugin SEO, ô **Công cụ tìm kiếm (SEO)** có **Tiêu đề SEO** (tối đa 60 ký tự) và **Mô tả meta** (tối đa 145 ký tự). Để trống thì Blueky dùng tiêu đề và mô tả của bài. Nếu site có ACF, điền thêm **Từ khoá chính** của bài.
 
 @step Thêm ảnh và mô tả ảnh
-Bài cần ảnh đại diện hoặc ảnh trong nội dung thì mới sang được cột **Sửa** ở [Quy trình xuất bản](noi-dung-xuat-ban). Mở ảnh trong Thư viện và điền **Mô tả ảnh (alt)**, xem [Chi tiết ảnh](thu-vien-hinh-anh-chi-tiet-anh).
+Bài cần ảnh đại diện hoặc ảnh trong nội dung thì mới sang được cột **Sửa** ở [Kế hoạch nội dung](noi-dung-xuat-ban). Mở ảnh trong Thư viện và điền **Mô tả cho Google và người khiếm thị**, xem [Chi tiết ảnh](thu-vien-hinh-anh-chi-tiet-anh).
 
 @step Nối bài tới chặng kế tiếp
 Bài **Biết** chọn **Dẫn tới bài Tin**, bài **Tin** chọn **Dẫn tới bài Yêu**, bài **Yêu** gắn **Trang sản phẩm**. Chip trên dòng bài báo ngay chỗ còn thiếu, như **Chưa nối bài Tin** hay **Chưa gắn trang sản phẩm**.
@@ -50,4 +50,4 @@ Bài vừa gọi tên nỗi đau vừa chốt bán đang gánh hai tầng. Tách
 
 ## Bước tiếp theo
 
-Theo dõi bài từ ý tưởng tới bản xuất bản ở [Quy trình xuất bản](noi-dung-xuat-ban), hoặc xem cách các tầng nối với nhau ở [Phễu nội dung](noi-dung-phieu-bai).
+Theo dõi bài từ ý tưởng tới bản xuất bản ở [Kế hoạch nội dung](noi-dung-xuat-ban), hoặc xem cách các tầng nối với nhau ở [Phễu nội dung](noi-dung-phieu-bai).

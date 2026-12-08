@@ -10,7 +10,7 @@ The Brand Profile page tells you what is still missing: a progress bar at the to
 
 ::: steps
 @step Open the guide box
-Click **Guide** at the top right to show or hide the **Quick guide** box. It lists five jobs: **Who you are**, **What you sell, to whom**, **Brand**, **Website & contact** and **Save**. The **Brand** job in the box matches the **Design** step (logo, favicon, color).
+Click the (?) button on the top bar at the right (tooltip **Guide**) to show or hide the **Quick guide** box. The box floats at the right; click outside it, press Esc or click the button again to close it. It lists five jobs: **Who you are**, **What you sell, to whom**, **Brand**, **Website & contact** and **Save**. The **Brand** job in the box matches the **Design** step (logo, favicon, color).
 
 @step Choose how to start
 The box has two buttons: **Fill with AI** (see [Fill with AI](thuong-hieu-dien-nhanh-ai)) and **Step-by-step guide** (opens the guide dialog).
@@ -33,7 +33,7 @@ The top of the page shows **X of 4 steps done**, a percentage bar and a **Missin
 | **Target customer**, **Customer pain**, **Difference**, **True stories** | The matching field has text |
 | **Logo** | There is a logo or a favicon |
 | **Website** (required) | There is a sales page or a waitlist page |
-| **Docs** | There is a Truth vault |
+| **Docs** | There is a Guides |
 
 The next unfinished step is highlighted. Empty sections do not stop you using the profile: the AI asks you instead of guessing. If a required section is missing, the top of the page shows **Missing:** with its name.
 
@@ -49,6 +49,6 @@ The counters like "26/60" under fields are only a hint. Below the minimum they t
 
 ## When the profile reaches 100%
 
-When every section is filled, the **Brand Profile** entry leaves the sidebar and moves into **Settings**, group **Website**. If a section goes missing again, it returns to the sidebar with the progress ring. The job **Fill in the brand profile** (with a **Set up** button) also sits in the **Start here** box of the Settings page until the profile is complete.
+When every section is filled, the **Not done** label beside **Brand Profile** in the **Settings** list disappears. The job **Fill in the brand profile** (with a **Set up** button) also sits in the **Start here** box of the Dashboard screen until the profile is complete.
 
 Click **Save Brand Profile** on the bottom bar; the **Unsaved changes** note reminds you when something has not been saved. To know what each step needs, see the [Brand Profile overview](thuong-hieu-tong-quan) or [step 2: what you sell, to whom](thuong-hieu-ban-gi-cho-ai).

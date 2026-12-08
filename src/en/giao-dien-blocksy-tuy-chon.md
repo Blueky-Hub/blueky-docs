@@ -13,7 +13,7 @@ The **Tuỳ chọn Blocksy** module reads and writes site-wide Customizer option
 Ask AI to look it up with `blocksy-list-options` ([Catalog, CSS and extensions](giao-dien-blocksy-tuy-chinh)) to get the id, type and default.
 
 @step Read the current value
-AI calls `blocksy-get-options` with `keys`. A key that was never saved returns `null` (Blocksy uses its default). Without `keys` you get the list of saved keys.
+AI calls `blocksy-get-options` with `keys`. A key that was never saved returns `null` (Blocksy uses its default). One read takes at most 100 keys. Without `keys` you get the list of saved keys.
 
 @step Write the new value
 AI calls `blocksy-update-options` with `values` (keys and values) and/or `remove` (a list of keys to reset to the Blocksy default). You can add `note` to label the backup.

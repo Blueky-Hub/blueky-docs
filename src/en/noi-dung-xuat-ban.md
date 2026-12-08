@@ -1,15 +1,15 @@
 ---
-title: "Publishing process: the Ideas, Write, Edit board"
-nav_title: Publishing process
+title: "Content plan: the Ideas, Write, Edit board"
+nav_title: Content plan
 slug: write-and-publish-blog-posts
 description: Follow each article through the three columns Ideas, Write and Edit on a drag-and-drop board, share a preview link and publish when it has images and content.
 ---
 
-The **Publishing process** is a three-column Kanban board for Content funnel articles: **Ideas**, **Write** and **Edit**. Articles move from left to right, and once published they leave the board on their own.
+The **Content plan** is a three-column Kanban board for Content funnel articles: **Ideas**, **Write** and **Edit**. Articles move from left to right, and once published they leave the board on their own.
 
 ## Open the board
 
-In the Blueky sidebar, in the **Content system** group, choose **Publishing process** (the entry right below **Content funnel**). If the site has Blueky Languages, an **All · EN · VI** bar sits above the board: pick a language to see only the ideas and drafts in that language; ideas added there become drafts in that language.
+**Content plan** is the new name of the Publishing process screen. It is no longer a separate entry in the Blueky sidebar; open it at `admin.php?page=blueky&view=publishing`. The screen belongs to the Blueky **Content plan** module, so that module must be on. If the site has Blueky Languages, an **All · EN · VI** bar sits above the board: pick a language to see only the ideas and drafts in that language; ideas added there become drafts in that language.
 
 People who cannot edit other people's posts only see their own ideas and drafts.
 

@@ -10,7 +10,7 @@ Ba khung đầu của [Dọn WordPress](cong-cu-trang-web-don-wordpress-tong-qua
 
 ::: steps
 @step Mở Dọn WordPress
-Vào **Blueky → Cài đặt → Dọn WordPress**.
+Vào **Cài đặt → Nâng cao → Dọn WordPress**.
 
 @step Bật công tắc cần dùng
 Chọn trong ba khung ở bảng dưới. Số bản sửa nhập vào ô nhỏ cạnh **Giới hạn bản sửa**.

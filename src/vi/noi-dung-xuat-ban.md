@@ -1,15 +1,15 @@
 ---
-title: "Quy trình xuất bản: bảng Ý, Viết, Sửa"
-nav_title: Quy trình xuất bản
+title: "Kế hoạch nội dung: bảng Ý, Viết, Sửa"
+nav_title: Kế hoạch nội dung
 slug: write-and-publish-blog-posts
 description: Theo dõi mỗi bài qua ba cột Ý, Viết, Sửa trên bảng kéo thả, lấy link xem trước cho người duyệt và xuất bản khi bài đã đủ ảnh và nội dung.
 ---
 
-**Quy trình xuất bản** là bảng Kanban ba cột cho bài của Phễu nội dung: **Ý**, **Viết** và **Sửa**. Bài đi từ trái sang phải, và khi đã xuất bản thì tự rời khỏi bảng.
+**Kế hoạch nội dung** là bảng Kanban ba cột cho bài của Phễu nội dung: **Ý**, **Viết** và **Sửa**. Bài đi từ trái sang phải, và khi đã xuất bản thì tự rời khỏi bảng.
 
 ## Mở bảng
 
-Trên thanh bên Blueky, trong nhóm **Hệ thống nội dung**, chọn **Quy trình xuất bản** (mục nằm ngay dưới **Phễu nội dung**). Nếu site có Blueky Languages, phía trên bảng có thanh **Tất cả · EN · VI**: chọn một ngôn ngữ để chỉ xem ý và bài nháp của ngôn ngữ đó; ý thêm ở đó thành bài nháp đúng ngôn ngữ.
+**Kế hoạch nội dung** là tên mới của màn Quy trình xuất bản. Nó không còn là mục riêng trên thanh bên Blueky; mở bằng địa chỉ `admin.php?page=blueky&view=publishing`. Màn nằm trong module **Kế hoạch nội dung** của Blueky, nên cần module này đang bật. Nếu site có Blueky Languages, phía trên bảng có thanh **Tất cả · EN · VI**: chọn một ngôn ngữ để chỉ xem ý và bài nháp của ngôn ngữ đó; ý thêm ở đó thành bài nháp đúng ngôn ngữ.
 
 Người không sửa được bài của người khác chỉ thấy ý và bài nháp của chính mình.
 

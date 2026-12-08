@@ -34,13 +34,13 @@ The descriptions of both abilities are in English only because they are written 
 |---|---|
 | Brand | `name`, `slogan` (also the WordPress Site Title and Tagline), `description`, `intro`, `models` |
 | Voice | `voice`, `tone`, `words_use`, `words_avoid` |
-| Content | `content`: product name, status (`selling` or `waitlist`), what buyers get, customer, not for, pain, difference, stories, proper names, written-first language, how to address readers, spoken style (`some` or `limited`), sales page, waitlist page, counted in, Truth vault, method page, FAQ page |
+| Content | `content`: product name, status (`selling` or `waitlist`), what buyers get, customer, not for, pain, difference, stories, proper names, written-first language, how to address readers, spoken style (`some` or `limited`), sales page, waitlist page, counted in, Guides, method page, FAQ page |
 | Colors, fonts, contact | `colors`, `fonts`, `contact` (email, phone, address) |
 | People | `creator` (account ID), `creator_profile`, `team` |
 | Featured products | `featured`: a list of product IDs, up to 12 |
 | Language | `lang`: the language of the profile being written |
 
-The sales page, waitlist page, Truth vault, method page and FAQ page are links: a full URL or a path starting with "/".
+The sales page, waitlist page, Guides, method page and FAQ page are links: a full URL or a path starting with "/".
 
 ## Good to know when writing
 

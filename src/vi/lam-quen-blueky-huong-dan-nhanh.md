@@ -10,7 +10,7 @@ description: Khung Hướng dẫn nhanh bên phải mỗi màn Blueky liệt kê
 
 ::: steps
 @step Mở hoặc ẩn khung
-Bấm nút **Xem hướng dẫn** trên thanh trên. Khung hiện hoặc ẩn ngay, không tải lại trang. Lựa chọn lưu theo từng người, nên người khác đăng nhập vẫn có thể giữ khung ở trạng thái của họ.
+Bấm nút **?** (tên **Xem hướng dẫn**) trên thanh trên. Khung hiện hoặc ẩn ngay, không tải lại trang. Lựa chọn lưu theo từng người, nên người khác đăng nhập vẫn có thể giữ khung ở trạng thái của họ.
 
 @step Làm theo các bước
 Mỗi bước có một tiêu đề ngắn và một câu giải thích, bám đúng những gì có trên trang đang mở. Với trang có nhiều tab, nội dung đổi theo tab.
@@ -22,7 +22,7 @@ Một số khung có dòng mẹo, và tối đa ba nút của chính trang đó.
 Mục **Đọc thêm** liệt kê tối đa bốn bài. Bấm một bài để mở trong cửa sổ đọc nhanh ngay trên trang; bấm **Mở trong tab mới** nếu muốn đọc ở tab riêng, và bấm dấu đóng để quay lại.
 :::
 
-::: note Nút Xem hướng dẫn chỉ hiện khi trang có hướng dẫn
+::: note Nút ? chỉ hiện khi trang có hướng dẫn
 Trang nào chưa có nội dung hướng dẫn thì thanh trên không có nút này. Trang **Hỗ trợ Blueky** có khung hướng dẫn riêng, đổi theo từng thẻ, và cũng dùng nút này để bật tắt.
 :::
 
@@ -49,8 +49,8 @@ Nếu bạn dùng FunnelKit, các trang **Phễu bán hàng** và **Tự động
 
 ## Nếu khung không hiện
 
-- Kiểm tra thanh trên có nút **Xem hướng dẫn** không; không có nghĩa là trang đó chưa có hướng dẫn.
-- Bấm **Xem hướng dẫn** một lần nữa: có thể bạn đã tắt khung trước đó.
+- Kiểm tra thanh trên có nút **?** không; không có nghĩa là trang đó chưa có hướng dẫn.
+- Bấm nút **?** một lần nữa: có thể bạn đã tắt khung trước đó.
 - Ở màn WordPress mở trong khung Blueky, khung là cửa sổ nổi chứ không phải cột cố định bên phải. Xem [Thanh trên](lam-quen-blueky-thanh-tren).
 
 ## Bước tiếp theo

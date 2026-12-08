@@ -5,7 +5,7 @@ slug: blueky-one-dashboard
 description: Màn Tổng quan là trang đầu của Blueky: việc còn thiếu, số addon, module, cập nhật, kết nối AI và bảng plugin đang chạy trên site.
 ---
 
-Màn **Tổng quan** là trang mở đầu khi bạn bấm **Blueky** trên menu WordPress. Nó cho biết site còn thiếu việc gì, plugin Blueky nào đang chạy ở phiên bản nào và có bản cập nhật chờ hay không.
+Màn **Tổng quan** là bảng tóm tắt của Blueky. Nó không còn trên thanh bên (bấm **Blueky** trên menu WordPress sẽ vào danh sách **Bài viết**); bạn mở nó bằng địa chỉ `/wp-admin/admin.php?page=blueky&view=overview`. Nó cho biết site còn thiếu việc gì, plugin Blueky nào đang chạy ở phiên bản nào và có bản cập nhật chờ hay không.
 
 ## Cách dùng
 
@@ -14,7 +14,7 @@ Màn **Tổng quan** là trang mở đầu khi bạn bấm **Blueky** trên menu
 Nếu có khung **Việc cần làm**, mỗi dòng là một việc site còn thiếu kèm nút để làm ngay. Làm xong thì dòng đó biến mất; không còn việc nào thì cả khung ẩn đi.
 
 @step Hoàn thiện hồ sơ thương hiệu
-Khi **Hồ sơ thương hiệu** chưa đủ, mục này trên thanh bên có vòng tiến độ cho biết còn bao nhiêu phần trăm cần điền. Bấm vào mục đó để điền tiếp.
+Khi **Hồ sơ thương hiệu** chưa đủ, mục này trong **Cài đặt** có nhãn **Chưa xong**. Bấm vào mục đó để điền tiếp.
 
 @step Xem plugin trên site
 Bảng **Trên site này** liệt kê từng plugin Blueky cùng phiên bản và trạng thái. Bấm **Mở** để vào màn hình đầu tiên của plugin đó.
@@ -37,19 +37,19 @@ Bấm logo Blueky ở đầu thanh bên để mở trang web hoặc quay về tr
 | Thẻ **Addon** | Số addon đã đăng ký với Blueky | Superadmin |
 | Thẻ **Module** | Số module đang bật trên tổng số module có sẵn | Superadmin |
 | Thẻ **Cập nhật** | Số bản đang chờ cài, nhãn **Có bản mới** hoặc **Mới nhất** | Superadmin |
-| Thẻ **Update server** | Tình trạng nhận cập nhật: **Chưa có mã bản quyền**, **Đã kết nối** hoặc **Lỗi** | Superadmin |
+| Thẻ **Máy chủ cập nhật** | Tình trạng nhận cập nhật: **Chưa có mã bản quyền**, **Đã kết nối** hoặc **Lỗi** | Superadmin |
 | **Kết nối Agent (MCP)** | Địa chỉ MCP và **Cài đặt Agent** để dán vào Claude Desktop, Claude Code, Cursor; nhãn **Sẵn sàng** hoặc **MCP chưa sẵn sàng** | Superadmin |
 | **Trên site này** | Bảng Plugin, Phiên bản, Trạng thái (**Mới nhất**, **Có bản mới** hoặc **Từ repo**); nút **Thêm addon** | Mọi quản trị viên (nút **Thêm addon** chỉ Superadmin) |
 | **Nhanh trong ngày** | Thẻ tóm tắt của các plugin đang bật, mỗi thẻ có liên kết **Mở →** | Tuỳ quyền của từng thẻ |
 | **Kết nối AI (MCP)** | Trạng thái hai plugin MCP cần cài | Chỉ hiện khi còn thiếu plugin MCP |
 
-Mỗi thẻ số liệu là một liên kết: **Addon** và **Module** mở **Addon Blueky**, **Cập nhật** mở trang **Cập nhật**, **Update server** mở trang **Mã bản quyền**.
+Mỗi thẻ số liệu là một liên kết: **Addon** và **Module** mở **Addon Blueky**, **Cập nhật** mở trang **Cập nhật**, **Máy chủ cập nhật** mở trang **Mã bản quyền**.
 
 ::: note Superadmin là gì
 Superadmin là quyền riêng của Blueky, cao hơn quản trị viên thường: quản lý được addon, module, cập nhật và mã bản quyền. Quản trị viên khác vẫn vào được màn Tổng quan nhưng không thấy các khối trên cột Superadmin.
 :::
 
-## Hai nút trên thanh trên
+## Hai nút ở đầu trang
 
 - **Kiểm tra cập nhật** (chỉ Superadmin): hỏi máy chủ Blueky ngay thay vì chờ, rồi mở trang **Cập nhật**.
 - **Thay đổi**: mở nhật ký thay đổi của mọi plugin Blueky.

@@ -10,10 +10,10 @@ Tab **Video** của **Thư viện** là kho video của site: bạn dán link vi
 
 ::: steps
 @step Mở hộp Thêm video
-Vào **Hệ thống nội dung > Thư viện**, bấm **Thêm video**; hộp mở ra có tên **Thêm từ YouTube** dù nhận cả link TikTok, Facebook và Instagram. Nút này chỉ hiện với người có quyền sửa bài của người khác.
+Mở **Thư viện** (`admin.php?page=blueky&view=media`), chuyển sang tab **Video** và bấm **Thêm link video**. Hộp mở ra có tên **Thêm link video** và nhận link YouTube, Shorts, TikTok, Facebook, Instagram, Vimeo. Nút này chỉ hiện với người có quyền sửa bài của người khác.
 
 @step Dán link
-Dán link vào ô, mỗi link một dòng (tối đa 30 link mỗi lần). Chấp nhận: video YouTube, Shorts, TikTok, Reel Facebook, Reel Instagram; link kênh YouTube (`youtube.com/@tên-kênh`); link playlist YouTube, kể cả playlist không công khai.
+Dán link vào ô, mỗi link một dòng (tối đa 30 link mỗi lần). Chấp nhận: video YouTube, Shorts, TikTok, Reel Facebook, Reel Instagram, Vimeo; link kênh YouTube (`youtube.com/@tên-kênh`); link playlist YouTube, kể cả playlist không công khai.
 
 @step Bấm Thêm
 Thông báo **Đã thêm n video** hiện ra. Link nào lỗi được liệt kê ngay trong hộp để bạn sửa.
@@ -43,13 +43,13 @@ Bấm dấu ba chấm cạnh một chip kênh để mở menu:
 
 ## Xem, sửa tiêu đề và gỡ video
 
-Bấm vào một video để xem trong trình phát nhúng. Với TikTok, Facebook và Instagram, bên dưới có thêm dòng **Không phát được? Xem trên …** vì các nền tảng này đôi khi chặn trình phát nhúng. Thanh trên của trình xem có **Mở trên YouTube** (hoặc **Mở trang gốc**), **Sao chép link**, **Sửa tiêu đề** và **Gỡ**.
+Bấm vào một video để xem trong trình phát nhúng. Với TikTok, Facebook và Instagram, bên dưới có thêm dòng **Không phát được? Xem trên …** vì các nền tảng này đôi khi chặn trình phát nhúng. Thanh trên của trình xem có **Mở trên YouTube** (hoặc **Mở trang gốc**), **Chép link**, **Chép để chèn vào bài**, **Sửa tiêu đề** và **Gỡ**. **Chép để chèn vào bài** chép link video: dán vào trình soạn khối sẽ thành khối Nhúng.
 
 **Sửa tiêu đề** hữu ích nhất cho TikTok, vì tiêu đề lấy từ chú thích của video. **Gỡ** xoá video khỏi Thư viện, không xoá trên nền tảng gốc.
 
 ## Khoá YouTube API (không bắt buộc)
 
-Chỉ quản trị viên thấy mục **Khoá YouTube API** trong hộp **Thêm video**. Có khoá, kênh nhập đủ mọi video kèm thời lượng. Tạo khoá ở Google Cloud Console, bật YouTube Data API v3, dán vào ô rồi bấm **Lưu**; bấm **Gỡ khoá** để xoá. Khoá được lưu mã hoá. Khi đã có khoá, hộp hiện dấu **Đã có khoá**.
+Chỉ quản trị viên thấy mục **Khoá YouTube API** trong hộp **Thêm link video**. Có khoá, kênh nhập đủ mọi video kèm thời lượng. Tạo khoá ở Google Cloud Console, bật YouTube Data API v3, dán vào ô rồi bấm **Lưu**; bấm **Gỡ khoá** để xoá. Khoá được lưu mã hoá. Khi đã có khoá, hộp hiện dấu **Đã có khoá**.
 
 ## Dùng với AI qua MCP
 

@@ -10,7 +10,7 @@ Khung **Link ra ngoài** của [Dọn WordPress](cong-cu-trang-web-don-wordpress
 
 ::: steps
 @step Bật Mở tab mới
-Vào **Blueky → Cài đặt → Dọn WordPress**, khung **Link ra ngoài**, chọn **Mở tab mới**.
+Vào **Cài đặt → Nâng cao → Dọn WordPress**, khung **Link ra ngoài**, chọn **Mở tab mới**.
 
 @step Chọn Thêm nofollow
 **Thêm nofollow** báo công cụ tìm kiếm không đi theo các link này. Bật sẵn khi bạn chưa chọn gì, nhưng chỉ có tác dụng khi **Mở tab mới** đang bật, vì nó áp dụng cho chính các link đó.
@@ -40,4 +40,4 @@ Mở một trang có link ngoài để kiểm tra.
 
 ## Tiếp theo
 
-Xem các khung khác ở [Dọn WordPress: các công tắc](cong-cu-trang-web-don-wordpress-tong-quan), hoặc đọc [Link xem trước bản nháp](cong-cu-trang-web-xuat-ban) nếu bạn hay gửi bản nháp cho khách.
+Muốn hiện cửa sổ giới thiệu trước khi khách sang một tên miền, xem [Cửa sổ giới thiệu trước khi mở link ra ngoài](cong-cu-trang-web-cua-so-link-ngoai). Xem các khung khác ở [Dọn WordPress: các công tắc](cong-cu-trang-web-don-wordpress-tong-quan), hoặc đọc [Link xem trước bản nháp](cong-cu-trang-web-xuat-ban) nếu bạn hay gửi bản nháp cho khách.

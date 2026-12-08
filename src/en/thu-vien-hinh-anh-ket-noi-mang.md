@@ -17,8 +17,8 @@ TikTok, Facebook and Instagram have no public video list like YouTube. For the *
 ## How to connect
 
 ::: steps
-@step Open the Add video dialog
-On the **Videos** tab click **Add video**. Scroll to the **Connect accounts** box.
+@step Open the Add video link dialog
+On the **Videos** tab click **Add video link**. Scroll to the **Connect accounts** box.
 
 @step Enter the app keys
 Open **App keys**. For TikTok fill in **Client key** and **Client secret**; for Meta fill in **App ID** and **App secret**. Paste the **Redirect URI** shown in each box into your app's settings on the developer site. Click **Save**. Leaving a secret field empty keeps the saved secret.

@@ -4,7 +4,7 @@ nav_title: MCP connection
 description: Install MCP Adapter and Enable Abilities for MCP, turn on Claude sign-in or use an Application Password for Claude Desktop, Code and Cursor, then see abilities.
 ---
 
-MCP is how an AI assistant such as Claude reads and edits your website through Blueky, with the permissions of the WordPress account you connect with. Blueky needs two free plugins from WordPress.org to open this door, and gathers the connection steps on the **Dashboard**.
+MCP is how an AI assistant such as Claude reads and edits your website through Blueky, with the permissions of the WordPress account you connect with. Blueky needs two free plugins from WordPress.org to open this door, and gathers the connection steps on the [Dashboard](lam-quen-blueky-man-tong-quan).
 
 ## Install the two MCP plugins
 

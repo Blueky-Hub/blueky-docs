@@ -8,7 +8,7 @@ Trang **Cập nhật** liệt kê mọi plugin Blueky (Blueky và các addon) c�
 
 ## Cách dùng
 
-Mở **Cài đặt → Cập nhật** (số trên thẻ là số plugin đang chờ).
+Mở **Cài đặt → Nâng cao → Cập nhật** (số trên huy hiệu cạnh **Cài đặt** ở thanh bên là số plugin đang chờ).
 
 ::: steps
 @step Kiểm tra cập nhật

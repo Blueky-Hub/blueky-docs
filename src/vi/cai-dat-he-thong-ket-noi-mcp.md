@@ -4,7 +4,7 @@ nav_title: Kết nối MCP
 description: Cài MCP Adapter và Enable Abilities for MCP, bật đăng nhập Claude hoặc dùng Mật khẩu ứng dụng cho Claude Desktop, Claude Code, Cursor, rồi xem ability.
 ---
 
-MCP là cách để một trợ lý AI như Claude đọc và sửa trang web của bạn qua Blueky, với đúng quyền của tài khoản WordPress bạn dùng để kết nối. Blueky cần hai plugin miễn phí trên WordPress.org để mở cửa này, và gom các bước kết nối vào trang **Tổng quan**.
+MCP là cách để một trợ lý AI như Claude đọc và sửa trang web của bạn qua Blueky, với đúng quyền của tài khoản WordPress bạn dùng để kết nối. Blueky cần hai plugin miễn phí trên WordPress.org để mở cửa này, và gom các bước kết nối vào màn [Tổng quan](lam-quen-blueky-man-tong-quan).
 
 ## Cài hai plugin MCP
 
@@ -29,8 +29,8 @@ Khung **Kết nối Agent (MCP)** có dòng **Claude**, kết nối bằng đăn
 @step Bật đăng nhập Claude
 Nếu dòng báo "Đăng nhập cho Claude đang tắt", bấm **Bật đăng nhập Claude** rồi xác nhận. Site phải chạy HTTPS; nếu không, dòng này ghi "Claude cần site chạy HTTPS."
 
-@step Copy địa chỉ connector
-Bấm **Copy** cạnh **Địa chỉ connector Claude**.
+@step Sao chép địa chỉ connector
+Bấm **Sao chép** cạnh **Địa chỉ connector Claude**.
 
 @step Thêm connector trên claude.ai
 Dấu hỏi cạnh chữ Claude mở hướng dẫn **Cách kết nối Claude**: mở claude.ai (hoặc ứng dụng Claude) → Customize → Connectors, bấm + → Add custom connector, đặt tên, dán địa chỉ vào ô Remote MCP server URL rồi bấm Add. Bấm Connect, đăng nhập tài khoản WordPress và cho phép.
@@ -45,7 +45,7 @@ Mở mục **Agent khác (Claude Desktop, Claude Code, Cursor…)**. Mục này 
 
 | Dòng | Việc làm |
 |---|---|
-| **Địa chỉ MCP (mật khẩu)** | **Copy** địa chỉ máy chủ MCP của site. |
+| **Địa chỉ MCP (mật khẩu)** | **Sao chép** địa chỉ máy chủ MCP của site. |
 | **Cài đặt Agent** | **Copy cài đặt** để lấy mẫu cấu hình MCP, dán vào tệp cài đặt của agent rồi thay `<DÁN-MẬT-KHẨU-ỨNG-DỤNG>` bằng một **Mật khẩu ứng dụng** tạo ở trang [Hồ sơ của bạn](lam-quen-blueky-ho-so-cua-ban). |
 
 Mẫu cấu hình chạy gói `@automattic/mcp-wordpress-remote` bằng `npx`, nên máy của bạn cần Node.js.

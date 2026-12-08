@@ -19,7 +19,7 @@ Bấm tên ngôn ngữ trên thanh để sửa hồ sơ đó. Trang tải lại 
 Sửa các ô theo ngôn ngữ (bảng bên dưới) rồi **Lưu Hồ sơ thương hiệu**. Lưu xong, trang quay lại đúng tab ngôn ngữ đang sửa.
 
 @step Xoá một ngôn ngữ khi không cần
-Ở hồ sơ ngôn ngữ phụ, bấm liên kết xoá ở cuối thanh; Blueky hỏi xác nhận, chữ của ngôn ngữ đó bị xoá, hồ sơ chính giữ nguyên.
+Ở hồ sơ ngôn ngữ phụ, bấm nút **Xoá …** (kèm tên ngôn ngữ) ở cuối thanh; Blueky hỏi xác nhận, chữ của ngôn ngữ đó bị xoá, hồ sơ chính giữ nguyên.
 :::
 
 ## Cái gì riêng, cái gì dùng chung
@@ -28,7 +28,7 @@ Sửa các ô theo ngôn ngữ (bảng bên dưới) rồi **Lưu Hồ sơ thư�
 |---|---|
 | Tên thương hiệu, Slogan, Mô tả site, Giới thiệu nhanh, Danh sách hình mẫu | Màu và màu tối |
 | Người tạo site và người cùng làm | Logo, favicon |
-| Sản phẩm, khách hàng, nỗi đau, điểm khác biệt, câu chuyện thật, trang bán hàng, Kho sự thật | Liên hệ (email, điện thoại, địa chỉ) |
+| Sản phẩm, khách hàng, nỗi đau, điểm khác biệt, câu chuyện thật, trang bán hàng, Tài liệu hướng dẫn | Liên hệ (email, điện thoại, địa chỉ) |
 | Giọng văn: tông, từ nên dùng, từ nên tránh, ghi chú | Ngành, sản phẩm nổi bật, màu nhấn phụ |
 
 Thanh có dòng nhắc **Màu, logo, liên hệ dùng chung**.

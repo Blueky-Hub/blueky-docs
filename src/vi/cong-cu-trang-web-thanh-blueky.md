@@ -15,8 +15,8 @@ Thanh hiện với người có quyền sửa bài (`edit_posts`) ở mọi tran
 | **Logo Blueky ▾** (hiện nhãn **Menu Blueky**) | Mở menu: **Về quản trị**, **Phiếu hỗ trợ** (khi có phiếu đang chờ, kèm số), **Tuỳ chỉnh** (mở Tuỳ chỉnh giao diện đúng trang đang xem), **Đăng xuất**. Có việc chờ thì nút hiện chấm và nhãn "n việc đang chờ". |
 | **Sửa trang này ▾** | **Trực quan** (hoặc **Sửa trang này**) mở trình soạn khối; **Markdown** mở ngăn soạn Markdown ngay tại trang. Trang danh mục, thẻ thì hiện **Sửa** kèm tên loại mục. |
 | **Xem như** | **Quản trị**, **Thành viên** (cần Blueky Community), **Người lạ**. Xem [Xem như](cong-cu-trang-web-xem-nhu). |
-| **Ngôn ngữ** | Danh sách bản dịch của trang này, khi site có Blueky Languages và từ hai ngôn ngữ trở lên. |
 | **Máy tính / Điện thoại** | **Điện thoại** mở chính trang này trong khung rộng 390 px ngay trong tab, để xem trên điện thoại và chia sẻ màn hình được. **Máy tính** đưa về xem bình thường. |
+| **Làm mới trang này** | Xoá bộ nhớ đệm LiteSpeed của đúng trang đang xem; chỉ hiện khi site có LiteSpeed Cache. |
 | **Như lần đầu** | Xoá ghi nhớ của khung chat: lời mời đã hiện, quà đã bấm, thẻ đang mở, để thử như khách mới. |
 | **Ẩn thanh** | Thu thanh thành một nút tròn có logo; bấm nút để mở lại. Trình duyệt nhớ lựa chọn cho lần sau. |
 

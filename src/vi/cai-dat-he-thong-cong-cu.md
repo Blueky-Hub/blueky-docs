@@ -10,7 +10,7 @@ Trang **Công cụ** chép cài đặt của Blueky và các addon sang trang we
 
 ::: steps
 @step Mở Công cụ
-Vào **Cài đặt → Công cụ**, thẻ **Xuất cài đặt**.
+Vào **Cài đặt → Nâng cao → Công cụ**, thẻ **Xuất cài đặt**.
 
 @step Chọn plugin
 Mỗi plugin Blueky và addon đang cài là một ô chọn, kèm phiên bản. Dòng **Blueky Master (Hồ sơ thương hiệu, WebP, kênh video)** gồm cả hồ sơ thương hiệu. Mặc định chọn hết.

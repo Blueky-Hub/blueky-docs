@@ -8,7 +8,7 @@ description: Lọc theo trạng thái và phễu, tìm theo tiêu đề hoặc n
 
 ## Mở bảng
 
-Ở màn Cấu trúc, bấm **Chế độ xem** trên thanh trên rồi chọn **Danh sách dạng bảng**. Bảng mở ngay trong khung Blueky nên chuyển màn không phải tải lại trang. Trên thanh trên của bảng có nút **Cấu trúc** để quay lại cây, và nút thêm mục mới (với bài là **Thêm bài viết**).
+Ở màn Cấu trúc, bấm **Chế độ xem** trên thanh trên rồi chọn **Danh sách dạng bảng**. Bảng mở ngay trong khung Blueky nên chuyển màn không phải tải lại trang. Trên thanh trên của bảng có nút **Xem dạng cây** để quay lại cây (với bài của Phễu nội dung nút này tên **Xem theo phễu**). Thêm mục mới thì dùng nút **Tạo mới** (phím N) ở thanh trên chung của Blueky.
 
 ## Cách dùng
 
@@ -17,7 +17,7 @@ description: Lọc theo trạng thái và phễu, tìm theo tiêu đề hoặc n
 Hàng tab phía trên có **Tất cả**, rồi từng trạng thái đang có mục kèm số lượng, và thùng rác ở cuối.
 
 @step Lọc và tìm
-Với bài của Phễu nội dung, chọn một phễu trong ô lọc. Gõ vào ô **Tìm theo tiêu đề, nội dung** rồi bấm **Lọc**.
+Với bài của Phễu nội dung, chọn một phễu trong ô lọc. Gõ vào ô **Tìm theo tiêu đề, nội dung** rồi bấm **Lọc**. Nếu site dùng Blueky Languages, hàng thẻ **Tất cả** và mã ngôn ngữ cho xem một ngôn ngữ; Blueky nhớ lựa chọn cho lần sau, và trên mỗi dòng có nút thêm bản dịch còn thiếu (**Thêm bản …**).
 
 @step Chọn mục
 Chọn ô ở từng hàng, hoặc ô chọn tất cả ở đầu bảng.
@@ -34,13 +34,14 @@ Mở ô **Thao tác hàng loạt**, chọn việc cần làm rồi bấm **Áp d
 | **Chuyển về nháp** | Mọi tab trừ thùng rác | Đưa mục về bản nháp |
 | **Chuyển vào thùng rác** | Mọi tab trừ thùng rác | Chuyển mục vào thùng rác, chưa mất |
 | **Khôi phục** | Tab thùng rác | Đưa mục về lại |
-| **Xoá hẳn** | Tab thùng rác | Xoá vĩnh viễn, Blueky hỏi xác nhận và không khôi phục được |
+| **Xoá hẳn** | Tab thùng rác | Xoá vĩnh viễn, Blueky hỏi xác nhận kèm số mục ("Xoá hẳn n mục đã chọn?") và không khôi phục được |
+| **Gắn phễu** (bài), **Chuyển vào** (trang, tài liệu) | Mọi tab trừ thùng rác | Chọn phễu hoặc nhóm đích trong danh sách, các mục đã chọn chuyển vào đó; cũng có liên kết trên từng dòng. Xong báo "Đã gắn n mục." |
 
 Xong việc, bảng báo số mục đã xử lý, ví dụ "Đã xuất bản 3 mục". Bấm **Áp dụng** khi chưa chọn thao tác hoặc mục nào thì Blueky nhắc chọn một hành động và ít nhất một mục.
 
 ## Các cột và liên kết trên hàng
 
-Bảng có các cột: ô chọn, **Tiêu đề**, **Trạng thái**, cột phân loại (với bài là **Phễu**), **Tác giả** và **Ngày**. Trong thùng rác, cột ngày đổi thành **Xoá lúc**. Dưới tiêu đề có ba liên kết: **Sửa nhanh** (mở ngăn [Sửa nhanh](noi-dung-sua-nhanh) trong cây), **Trình soạn thảo** và **Xem** (mục đã xuất bản) hoặc **Xem trước** (mục nháp). Mỗi trang bảng có 20 mục, chuyển trang bằng nút **Trước** và **Sau**.
+Bảng có các cột: ô chọn, **Tiêu đề**, **Trạng thái**, cột phân loại (với bài là **Phễu**), **Tác giả** và **Ngày**. Trong thùng rác, cột ngày đổi thành **Xoá lúc**. Dưới tiêu đề có ba liên kết: **Sửa nhanh** (mở ngăn [Sửa nhanh](noi-dung-sua-nhanh) trong cây), **Trình soạn thảo** và **Xem** (mục đã xuất bản) hoặc **Xem trước** (mục nháp). Mỗi trang bảng có 20 mục, chuyển trang bằng hai mũi tên (chú giải **Trước** và **Sau**).
 
 ::: note Cần cột hay lọc của plugin khác?
 Cuối bảng có liên kết **Mở bảng đầy đủ của WordPress (sửa hàng loạt, cột từ plugin khác)**. Bảng của Blueky cố tình gọn để mở nhanh, không nạp cột của plugin khác.

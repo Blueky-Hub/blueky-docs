@@ -4,7 +4,7 @@ nav_title: Báo cáo Labs
 description: Tab Báo cáo của Blueky Labs tổng hợp số thử nghiệm đang làm, chờ gộp, đã gộp, thời gian một vòng, tỉ lệ đo được và thư Labs; tải CSV hoặc copy cho AI.
 ---
 
-Tab **Báo cáo** trả lời câu hỏi "Labs của chúng ta đang chạy tốt không": bao nhiêu thử nghiệm đã xong, mất bao lâu và bao nhiêu thử nghiệm có số đo thật. Mở tab từ thanh tab của [danh sách](blueky-labs-danh-sach).
+Mục **Báo cáo** trả lời câu hỏi "Labs của chúng ta đang chạy tốt không": bao nhiêu thử nghiệm đã xong, mất bao lâu và bao nhiêu thử nghiệm có số đo thật. Mở nó ở ô chọn **Xem** của [danh sách](blueky-labs-danh-sach).
 
 ## Cách dùng
 

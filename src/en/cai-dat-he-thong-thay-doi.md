@@ -8,7 +8,7 @@ The **Changelog** page tells you what is new or fixed in each version of Blueky 
 
 ## How to open it
 
-Three ways: click the **Changelog** button at the top of the **Dashboard**, click **View changes** on the [Updates](cai-dat-he-thong-cap-nhat) page, or click the version number next to the Blueky logo at the top of the sidebar (anyone who is not a Superadmin lands here; a Superadmin goes to the Updates page). The addon-named button on the top bar of an addon page also opens this page and jumps to that addon.
+Three ways: click the **Changelog** button at the top of the [Dashboard](lam-quen-blueky-man-tong-quan), click **View changes** on the [Updates](cai-dat-he-thong-cap-nhat) page, or click the Blueky logo at the top of the sidebar and choose **What changed** (that menu item is for anyone who is not a Superadmin; a Superadmin sees **Check for updates**). The addon-named button on the top bar of an addon page also opens this page and jumps to that addon.
 
 ## How to use it
 

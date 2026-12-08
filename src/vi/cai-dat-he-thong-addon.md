@@ -1,27 +1,27 @@
 ---
 title: Cài và quản lý addon trong Kho addon
 nav_title: Kho addon
-description: Cài, kích hoạt và cập nhật addon Blueky từ Kho addon, xem addon và module đang chạy trên bảng Addon Blueky, hiểu từng trạng thái và điều kiện.
+description: Cài, kích hoạt và cập nhật addon Blueky từ Kho addon, xem addon và module đang chạy ở trang Addon Blueky, hiểu từng trạng thái và điều kiện.
 ---
 
 Addon là plugin riêng thêm tính năng cho Blueky; module đi kèm sẵn trong Blueky nên không cần cài. Hai trang giúp bạn quản lý chúng: **Kho addon** để cài mới và **Addon Blueky** để xem cái đang chạy.
 
 ## Kho addon: cài addon mới
 
-Mở **Cài đặt → Addon Blueky**, rồi bấm thẻ **Kho addon** (hoặc nút **Thêm addon** ở bảng **Trên site này** của trang **Tổng quan**). Kho không có mục riêng trên thanh bên. Mã bản quyền quyết định bạn cài được addon nào, vì vậy hãy [nhập mã trước](cai-dat-he-thong-ma-ban-quyen); chưa có mã thì đầu trang hiện khung **Nhập mã bản quyền để cài addon**.
+Mở **Cài đặt**, bấm **Addon Blueky** ở cuối cột, rồi chọn **Kho addon** ở ô chọn **Xem** (hoặc bấm nút **Thêm addon** ở bảng **Trên site này** của màn [Tổng quan](lam-quen-blueky-man-tong-quan)). Kho không có mục riêng trên thanh bên. Mã bản quyền quyết định bạn cài được addon nào, vì vậy hãy [nhập mã trước](cai-dat-he-thong-ma-ban-quyen); chưa có mã thì đầu trang hiện khung **Nhập mã bản quyền để cài addon**.
 
 ::: steps
 @step Xem kho
-Mỗi thẻ ghi tên addon, phiên bản và việc nó thêm cho site.
+Mỗi dòng ghi tên addon, mô tả ngắn và nhãn trạng thái. Bấm một dòng để xem addon làm gì, cần gì và nút để cài, ở cột bên phải.
 
 @step Cài một chạm
 Bấm **Cài và kích hoạt**. Cần Mã bản quyền có gồm addon đó.
 
 @step Kích hoạt
-Addon hiện ngay trên thanh bên. Thông báo "Đã cài và kích hoạt …" xác nhận.
+Addon hiện ngay ở tab **Đã cài**; màn riêng của nó mở từ **Addon → Ứng dụng khác**. Thông báo "Đã cài và kích hoạt …" xác nhận.
 
 @step Cài đặt addon
-Cài đặt của nó nằm ở **Cài đặt → Addon & module**.
+Cài đặt của nó nằm ở **Cài đặt → Nâng cao** (ô chọn đầu trang).
 :::
 
 Các addon trong kho và điều kiện của chúng:
@@ -35,6 +35,7 @@ Các addon trong kho và điều kiện của chúng:
 | **Blueky Community** | Mở rộng cổng cộng đồng: khối trải nghiệm, điểm và cấp độ, hành trình thành viên, thẻ, gói trả phí | Cần FluentCommunity |
 | **Blueky SSO** | Một tài khoản cho nhiều app riêng của bạn | Không |
 | **Blueky Languages** | Site nhiều ngôn ngữ không cần WPML hay Polylang | Không |
+| **Blueky Course** | Khoá học online theo chặng và bài: ô bài học cố định sửa trong Block Editor, lưu tiến độ người học, cấp độ mở chặng, về đích mời sản phẩm trả phí | Không |
 
 ### Trạng thái và nút trên mỗi thẻ
 
@@ -53,7 +54,7 @@ Các addon trong kho và điều kiện của chúng:
 
 ## Addon Blueky: addon và module đang chạy
 
-Trang này có hai bảng. Bảng **Addon** gồm các cột **Addon**, **Phiên bản**, **Cài dạng** (**Plugin (cập nhật được)** hoặc **Nạp từ repo**) và **Trang**; cột **Trang** dẫn tới các màn hình của addon. Bảng **Module** (thu gọn, có số đếm) gồm **Module**, **Chức năng**, **Ability MCP** (các ability AI gọi được, xem [MCP](cai-dat-he-thong-ket-noi-mcp)) và **Trạng thái** (**Đang bật**, hoặc **Tắt (filter blueky_modules)** khi lập trình viên đã tắt).
+Trang **Addon** có danh sách bên trái và chi tiết bên phải. Ô chọn **Xem** ở đầu danh sách có ba mục: **Đã cài**, **Kho addon** và **Ứng dụng khác** (kèm số đếm); người không phải Superadmin chỉ thấy **Ứng dụng khác**. Ở tab **Đã cài**, danh sách có nhóm **Addon** và nhóm **Module có sẵn** (thu gọn, kèm số đếm), mỗi dòng có nhãn trạng thái. Bấm một dòng để xem bên phải: với addon là **Phiên bản**, **Bản mới nhất**, **Cài dạng** (**Plugin (cập nhật được)** hoặc **Nạp từ repo**) và **Trạng thái**; với module là **Loại**, **Trạng thái** (**Đang bật**, hoặc **Tắt (filter blueky_modules)** khi lập trình viên đã tắt), **Ability MCP** (số ability AI gọi được, xem [MCP](cai-dat-he-thong-ket-noi-mcp)) và **Tệp**. **Ứng dụng khác** liệt kê các màn riêng của addon, công cụ tiếp thị và mục ít dùng đã rời thanh bên.
 
 Module đi kèm Blueky: Phễu nội dung, Quy trình xuất bản, Thư viện, Nén ảnh, Ảnh trong nội dung, Dọn WordPress, Kết nối site, Blueky Labs và các module Blocksy. Riêng [Kết nối site](cai-dat-he-thong-ket-noi-site) có bài riêng.
 

@@ -32,7 +32,7 @@ Open the article's [Quick edit](noi-dung-sua-nhanh), fill in a **Title** that sa
 If the site has an SEO plugin, the **Search engines** field has an **SEO title** (up to 60 characters) and a **Meta description** (up to 145 characters). Left empty, Blueky uses the article's title and description. If the site has ACF, also fill in the article's **Main keyword**.
 
 @step Add an image and its description
-An article needs a featured image or an image in its content before it can move to the **Edit** column of the [Publishing process](noi-dung-xuat-ban). Open the image in the Library and fill in **Alt text**, see [Image details](thu-vien-hinh-anh-chi-tiet-anh).
+An article needs a featured image or an image in its content before it can move to the **Edit** column of the [Content plan](noi-dung-xuat-ban). Open the image in the Library and fill in **Description for Google and blind visitors**, see [Image details](thu-vien-hinh-anh-chi-tiet-anh).
 
 @step Link to the next point
 A **Know** article picks **Leads to Trust articles**, a **Trust** article picks **Leads to the Love article**, and a **Love** article gets a **Product page**. The chips on the article's row flag what is missing, such as **Not linked to Trust** or **No product page**.
@@ -50,4 +50,4 @@ An article that names the pain and also closes the sale is carrying two stages. 
 
 ## Next steps
 
-Follow an article from idea to publication in the [Publishing process](noi-dung-xuat-ban), or see how the stages connect in the [Content funnel](noi-dung-phieu-bai).
+Follow an article from idea to publication in the [Content plan](noi-dung-xuat-ban), or see how the stages connect in the [Content funnel](noi-dung-phieu-bai).

@@ -1,27 +1,27 @@
 ---
 title: Install and manage addons (Add-on store)
 nav_title: Add-on store
-description: Install, activate and update Blueky addons from the Add-on store, see the addons and modules running on the Blueky Add-ons table, and read each status.
+description: Install, activate and update Blueky addons from the Add-on store, see the addons and modules running on the Blueky Add-ons page, and read each status.
 ---
 
 Addons are separate plugins that add features to Blueky; modules ship inside Blueky, so there is nothing to install. Two pages help you manage them: the **Add-on store** to install new ones and **Blueky Add-ons** to see what runs.
 
 ## Add-on store: install a new addon
 
-Open **Settings → Blueky Add-ons**, then click the **Add-on store** tab (or the **Add an add-on** button in the **On this site** table of the **Dashboard**). The store has no entry in the sidebar. Your License Key decides which addons you can install, so [enter the key first](cai-dat-he-thong-ma-ban-quyen); without one the top of the page shows an **Add your License Key to install add-ons** box.
+Open **Settings**, click **Blueky Add-ons** at the bottom of the column, then pick **Add-on store** in the **Show** select (or click the **Add an add-on** button in the **On this site** table of the [Dashboard](lam-quen-blueky-man-tong-quan)). The store has no entry in the sidebar. Your License Key decides which addons you can install, so [enter the key first](cai-dat-he-thong-ma-ban-quyen); without one the top of the page shows an **Add your License Key to install add-ons** box.
 
 ::: steps
 @step Browse the store
-Each card names the addon, its version and what it adds to your site.
+Each row names the addon, gives a short description and a status label. Click a row to see on the right what the addon does, what it needs and the button to install it.
 
 @step Install in one click
 Click **Install & activate**. Your License Key must include that addon.
 
 @step Activate
-The addon appears in the sidebar right away. A "… is installed and active" notice confirms it.
+The addon shows up right away in the **Installed** tab; its own screens open from **Add-ons → Other apps**. A "… is installed and active" notice confirms it.
 
 @step Set it up
-Its settings are under **Settings → Add-ons & modules**.
+Its settings are under **Settings → Advanced** (the select at the top of the page).
 :::
 
 The addons in the store and their conditions:
@@ -35,6 +35,7 @@ The addons in the store and their conditions:
 | **Blueky Community** | Adds to your community portal: experience blocks, points and levels, member journey, tags, paid plans | Needs FluentCommunity |
 | **Blueky SSO** | One login for your own apps | None |
 | **Blueky Languages** | A multilingual site without WPML or Polylang | None |
+| **Blueky Course** | Online courses in stages and lessons: fixed lesson boxes edited in the block editor, learner progress, levels that unlock stages, a finish line that offers your paid product | None |
 
 ### Status and buttons on each card
 
@@ -53,7 +54,7 @@ The addons in the store and their conditions:
 
 ## Blueky Add-ons: addons and modules that run
 
-This page has two tables. The **Add-ons** table has the columns **Add-on**, **Version**, **Installed as** (**Plugin (updatable)** or **Loaded from repo**) and **Pages**; the **Pages** column links to the addon's screens. The **Modules** table (collapsed, with a count) has **Module**, **What it does**, **MCP abilities** (the abilities AI can call, see [MCP](cai-dat-he-thong-ket-noi-mcp)) and **Status** (**On**, or **Off (blueky_modules filter)** when a developer turned it off).
+The **Add-ons** page has a list on the left and details on the right. The **Show** select at the top of the list has three choices: **Installed**, **Add-on store** and **Other apps** (each with a count); anyone who is not a Superadmin only sees **Other apps**. In the **Installed** tab the list has an **Add-ons** group and a collapsed **Built-in modules** group (with a count), each row with a status label. Click a row to see on the right: for an addon, **Version**, **Latest**, **Installed as** (**Plugin (updatable)** or **Loaded from repo**) and **Status**; for a module, **Type**, **Status** (**On**, or **Off (blueky_modules filter)** when a developer turned it off), **MCP abilities** (how many abilities AI can call, see [MCP](cai-dat-he-thong-ket-noi-mcp)) and **File**. **Other apps** lists the addon screens, marketing tools and rarely used entries that have left the sidebar.
 
 Modules that ship with Blueky: Content funnel, Publishing process, Library, WebP images, Images in content, WordPress clean-up, Site connector, Blueky Labs and the Blocksy modules. [Site connector](cai-dat-he-thong-ket-noi-site) has its own guide.
 

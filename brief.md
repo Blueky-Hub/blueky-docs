@@ -1,7 +1,7 @@
 # Docs brief
 
 Last updated: 2026-12-08
-Matches product version: Blueky 0.3.78 (addon: Languages 0.0.47, Docs 0.1.55, Lite 0.1.28, Support 0.0.72, Community 0.0.82, Booking 0.0.46, SSO 0.0.10)
+Matches product version: Blueky 0.4.6 (addon: Languages 0.0.56, Docs 0.1.69, Lite 0.1.34, Support 0.0.80, Community 0.0.90, Booking 0.0.52, SSO 0.0.15, Course 0.0.4)
 Last audit: never
 
 ## Product
@@ -110,6 +110,7 @@ Cập nhật khi thêm trang: key, title, set, type, languages, status. (Điền
 | thuong-hieu-tien-do-huong-dan | Tiến độ, Hướng dẫn nhanh và video của hồ sơ | blueky | page | vi, en | written |
 | noi-dung | Nội dung | blueky | group | vi, en | written |
 | noi-dung-tong-quan | Tổng quan nhóm Nội dung của Blueky | blueky | page | vi, en | written |
+| noi-dung-trinh-soan | Viết và sửa ngay trong cột chi tiết | blueky | page | vi, en | written |
 | noi-dung-cay | Trang và cấu trúc | blueky | group | vi, en | written |
 | noi-dung-trang | Cấu trúc trang: sắp xếp trang theo vai trò | blueky | page | vi, en | written |
 | noi-dung-sap-xep | Kéo thả để sắp xếp và lồng trang trong cây | blueky | page | vi, en | written |
@@ -150,6 +151,7 @@ Cập nhật khi thêm trang: key, title, set, type, languages, status. (Điền
 | cong-cu-trang-web-cong-cu-noi-dung | Nhân bản trang, bài và thay tệp trong Thư viện | blueky | page | vi, en | written |
 | cong-cu-trang-web-xuat-ban | Link xem trước bản nháp và tự đăng bài lỡ lịch | blueky | page | vi, en | written |
 | cong-cu-trang-web-link-ra-ngoai | Link ra ngoài mở tab mới và thêm nofollow | blueky | page | vi, en | written |
+| cong-cu-trang-web-cua-so-link-ngoai | Cửa sổ giới thiệu trước khi mở link ra ngoài | blueky | page | vi, en | written |
 | cong-cu-trang-web-xem-nhu | Xem trang như khách chưa đăng nhập | blueky | page | vi, en | written |
 | cong-cu-trang-web-thanh-blueky | Thanh Blueky ngoài trang web | blueky | page | vi, en | written |
 | cong-cu-trang-web-bao-ve-superadmin | Bảo vệ superadmin và plugin Blueky | blueky | page | vi, en | written |

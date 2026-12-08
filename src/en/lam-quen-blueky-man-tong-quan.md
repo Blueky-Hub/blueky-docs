@@ -5,7 +5,7 @@ slug: blueky-one-dashboard
 description: The Dashboard is the first Blueky page: what is still missing, your addon, module and update counts, the AI connection and the plugins running on your site.
 ---
 
-The **Dashboard** is the page that opens when you click **Blueky** in the WordPress menu. It tells you what your site still lacks, which Blueky plugins run on it at which version, and whether an update is waiting.
+The **Dashboard** is the summary page of Blueky. It is no longer on the sidebar (clicking **Blueky** in the WordPress menu opens the **Posts** list); you open it with the address `/wp-admin/admin.php?page=blueky&view=overview`. It tells you what your site still lacks, which Blueky plugins run on it at which version, and whether an update is waiting.
 
 ## How to use it
 
@@ -14,7 +14,7 @@ The **Dashboard** is the page that opens when you click **Blueky** in the WordPr
 If a **To do** box is shown, each row is something your site still lacks, with a button to do it right away. Once done, the row disappears; when nothing is left, the whole box is hidden.
 
 @step Finish the brand profile
-While the **Brand Profile** is incomplete, its sidebar entry shows a progress ring with how much is left to fill in. Click it to continue.
+While the **Brand Profile** is incomplete, its entry in **Settings** carries a **Not done** label. Click it to continue.
 
 @step Check what runs here
 The **On this site** table lists each Blueky plugin with its version and status. Click **Open** to go to that plugin's first screen.
@@ -49,7 +49,7 @@ Every number card is a link: **Add-ons** and **Modules** open **Blueky Add-ons**
 Superadmin is a Blueky-only permission above a regular administrator: it manages addons, modules, updates and the License Key. Other administrators can still open the Dashboard but do not see the blocks marked Superadmin.
 :::
 
-## Two buttons on the top bar
+## Two buttons at the top of the page
 
 - **Check for updates** (Superadmin only): asks the Blueky server right now instead of waiting, then opens the **Updates** page.
 - **Changelog**: opens the changelog of every Blueky plugin.

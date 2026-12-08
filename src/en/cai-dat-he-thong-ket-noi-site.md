@@ -19,7 +19,7 @@ Both sites run Blueky 0.1.28 or newer with a valid [License Key](cai-dat-he-thon
 
 ## How to use it
 
-Open **Settings → Site connector**. The card sits in the **Website** group of the Settings page, and in the **Add-ons & modules** group of the left column.
+Open **Settings → Site connector**. The item sits in **Settings → Advanced** (the select at the top of the page).
 
 ::: steps
 @step Shop site: create a code

@@ -14,7 +14,7 @@ Mỗi nguồn có công tắc và danh sách thư riêng, nên kiểm tra thư �
 - Phiếu hỗ trợ: [Email thông báo của phiếu hỗ trợ](ho-tro-khach-hang-email-thong-bao). Sáu công tắc đều có thể đã tắt.
 - Thanh toán và thuê bao: [Khách thấy và nhận gì khi thanh toán](ban-hang-khach-nhan-gi).
 
-Nếu thư thuộc nguồn FunnelKit, xem [Tổng quan Email](email-tong-quan).
+Nếu thư thuộc nguồn Blueky Tự động hoá, xem [Tổng quan Email](email-tong-quan).
 
 ## Cách gửi thư của site
 

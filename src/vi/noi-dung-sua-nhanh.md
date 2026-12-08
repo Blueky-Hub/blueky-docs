@@ -6,6 +6,8 @@ description: Mở ngăn Sửa nhanh để đổi tiêu đề, đường dẫn, �
 
 **Sửa nhanh** là ngăn trượt ra từ bên phải khi bạn bấm tiêu đề (hoặc nút bút chì) của một dòng trong cây. Nó gom các thiết lập hay đổi nhất của trang hoặc bài, nên bạn không phải mở trình soạn thảo đầy đủ chỉ để sửa một chữ trong tiêu đề.
 
+Ở danh sách **Bài viết**, **Trang** hay **Tài liệu**, cùng các trường này nằm sau nút bánh răng (chú giải **Đường dẫn, SEO, ảnh đại diện**) trên thanh trên của cột bên phải. Xem [Viết và sửa ngay trong cột chi tiết](noi-dung-trinh-soan).
+
 ## Các thẻ trong ngăn
 
 - **Cài đặt**: các trường bên dưới.
@@ -37,14 +39,14 @@ Mỗi dòng có cụm nút thao tác. Nút nào hiện phụ thuộc vào trạn
 
 - **Sửa nhanh** (bút chì) và **Sửa bằng Markdown**.
 - **Xem** (mục đã xuất bản) hoặc **Xem trước** (mục nháp), mở ở tab mới.
-- **Nhân bản**: tạo bản nháp có tên kèm "(bản sao)", rồi mở ngay màn sửa của bản sao. Nút này chỉ có khi công tắc **Nhân bản trang, bài** đang bật trong **Cài đặt** › **Dọn WordPress**.
+- **Nhân bản**: tạo bản nháp có tên kèm "(bản sao)", rồi mở ngay màn sửa của bản sao. Nút này chỉ có khi công tắc **Nhân bản trang, bài** đang bật trong **Cài đặt** › **Nâng cao** › **Dọn WordPress**.
 - **Sao chép link xem trước công khai**: cho mục chưa xuất bản (nháp, chờ duyệt, hẹn giờ).
 - **Xuất bản**: xuất bản mục nháp ngay trên dòng.
 - **⋯ Thao tác khác**: **Lồng vào mục trên**, **Ra ngoài một cấp**, **Trang con** và **Xoá (chuyển vào thùng rác)**.
 
 ### Link xem trước công khai
 
-Ai có link đều xem được mục trước khi xuất bản, không cần đăng nhập. Link hết hạn sau số ngày đặt ở công tắc **Link xem trước bản nháp** (**Cài đặt** › **Dọn WordPress**, mặc định 30 ngày) và tự hết hạn ngay khi mục được xuất bản. Link không được công cụ tìm kiếm lập chỉ mục và không lưu trong bộ nhớ đệm. Mục riêng tư không bao giờ có link công khai. Bạn cần quyền sửa và quyền xuất bản mục đó mới tạo được link.
+Ai có link đều xem được mục trước khi xuất bản, không cần đăng nhập. Link hết hạn sau số ngày đặt ở công tắc **Link xem trước bản nháp** (**Cài đặt** › **Nâng cao** › **Dọn WordPress**, mặc định 30 ngày) và tự hết hạn ngay khi mục được xuất bản. Link không được công cụ tìm kiếm lập chỉ mục và không lưu trong bộ nhớ đệm. Mục riêng tư không bao giờ có link công khai. Bạn cần quyền sửa và quyền xuất bản mục đó mới tạo được link.
 
 ### Xoá một mục
 

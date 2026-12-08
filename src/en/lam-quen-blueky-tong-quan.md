@@ -4,14 +4,14 @@ nav_title: Overview
 description: Learn the Blueky admin frame: the sidebar, the Dashboard, the Quick guide, your own profile and where to send a support request to the Blueky team.
 ---
 
-Blueky has its own admin frame in place of the familiar WordPress look: a fixed sidebar on the left, a top bar with buttons for each page and a **Quick guide** box on the right. Read this group of pages to learn where to go, what to click and who to ask when you are stuck.
+Blueky has its own admin frame in place of the familiar WordPress look, laid out like a mailbox in three columns: the sidebar, a list and the details. Each page's buttons sit at the top of the page, and a **Quick guide** box shows on the right when you turn it on. Read this group of pages to learn where to go, what to click and who to ask when you are stuck.
 
 ## What the admin frame is made of
 
-Open **Blueky** in the WordPress menu and you will see three areas:
+Open **Blueky** in the WordPress menu and you land straight on the **Posts** list, with three areas:
 
-1. **The sidebar** on the left: the Blueky pages, groups such as Sales or Content system, the **Settings** entry and the user block at the bottom.
-2. **The top bar**: the name of the open page and its buttons, such as **Check for updates**, **Changelog** and **Guide**.
+1. **The sidebar** on the left: the **Write new** button, groups such as **Content** and **Sales**, the **Settings** entry and the account block at the bottom.
+2. **The top bar**: the name of the open page and its buttons, such as **Check for updates**, **Changelog** and the **?** guide button.
 3. **The content** in the middle, with the **Quick guide** box on the right when the page has one.
 
 Many familiar WordPress screens, such as Pages, Library, Members and Your profile, also open inside this frame, so you never switch between two styles of interface.
@@ -28,8 +28,8 @@ Installing the plugin, entering the License Key and turning on addons are covere
 
 ::: cards 2
 - [](lam-quen-blueky-man-tong-quan) {layout-dashboard} — To-do items, quick numbers, the table of plugins on your site.
-- [](lam-quen-blueky-thanh-ben) {list} — The sidebar groups, the logo menu, hiding the sidebar.
-- [](lam-quen-blueky-thanh-tren) {settings} — Top bar buttons, focus mode, the floating bar on your site.
+- [](lam-quen-blueky-thanh-ben) {list} — The Write new button, the sidebar groups, the logo menu.
+- [](lam-quen-blueky-thanh-tren) {settings} — Top bar buttons, the floating bar on your site.
 - [](lam-quen-blueky-huong-dan-nhanh) {circle-help} — Turn the guide box on or off and read articles in a small window.
 - [](lam-quen-blueky-trang-cai-dat) {wrench} — One-time setup tasks and the settings column.
 - [](lam-quen-blueky-ho-so-cua-ban) {user} — Display name, password, admin language.

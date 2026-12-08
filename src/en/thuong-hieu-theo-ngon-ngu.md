@@ -19,7 +19,7 @@ Click a language name on the bar to edit that profile. The page reloads in that 
 Edit the per-language fields (table below), then **Save Brand Profile**. After saving, the page returns to the language tab you were editing.
 
 @step Remove a language you don't need
-In a secondary profile, click the remove link at the end of the bar; Blueky asks to confirm, that language's texts are deleted and the main profile stays.
+In a secondary profile, click the **Remove …** button (with the language name) at the end of the bar; Blueky asks to confirm, that language's texts are deleted and the main profile stays.
 :::
 
 ## What is separate and what is shared
@@ -28,7 +28,7 @@ In a secondary profile, click the remove link at the end of the bar; Blueky asks
 |---|---|
 | Brand name, Slogan, Site description, Quick intro, Role models | Colors and dark colors |
 | The site creator and co-creators | Logo, favicon |
-| Product, customer, pain, what makes you different, true stories, sales page, Truth vault | Contact (email, phone, address) |
+| Product, customer, pain, what makes you different, true stories, sales page, Guides | Contact (email, phone, address) |
 | Voice: tone, words to use, words to avoid, notes | Industry, featured products, accent color setting |
 
 The bar carries the reminder **Colors, logo and contact are shared**.

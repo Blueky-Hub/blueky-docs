@@ -10,7 +10,7 @@ Trang Hồ sơ thương hiệu tự nói cho bạn biết còn thiếu gì: mộ
 
 ::: steps
 @step Mở khung hướng dẫn
-Bấm **Xem hướng dẫn** ở góc trên bên phải để hiện hoặc ẩn khung **Hướng dẫn nhanh**. Khung liệt kê năm việc: **Bạn là ai**, **Bán gì, cho ai**, **Thương hiệu**, **Website & liên hệ** và **Lưu**. Mục **Thương hiệu** trong khung ứng với bước **Thiết kế** (logo, favicon, màu).
+Bấm nút (?) ở thanh trên, góc phải (chú giải **Xem hướng dẫn**) để hiện hoặc ẩn khung **Hướng dẫn nhanh**. Khung nổi ở góc phải; bấm ra ngoài, nhấn Esc hoặc bấm lại nút để đóng. Khung liệt kê năm việc: **Bạn là ai**, **Bán gì, cho ai**, **Thương hiệu**, **Website & liên hệ** và **Lưu**. Mục **Thương hiệu** trong khung ứng với bước **Thiết kế** (logo, favicon, màu).
 
 @step Chọn cách bắt đầu
 Trong khung có hai nút: **Điền nhanh bằng AI** (xem [Điền nhanh bằng AI](thuong-hieu-dien-nhanh-ai)) và **Hướng dẫn từng bước** (mở hộp hướng dẫn).
@@ -33,7 +33,7 @@ Bấm tên bước trên thanh bước, hoặc dùng nút **Tiếp →** và **Q
 | **Khách hàng mục tiêu**, **Nỗi đau của khách hàng**, **Điểm khác biệt**, **Câu chuyện thật** | Ô tương ứng có chữ |
 | **Logo** | Có logo hoặc favicon |
 | **Trang web** (bắt buộc) | Có trang bán hàng hoặc trang danh sách chờ |
-| **Tài liệu** | Có Kho sự thật |
+| **Tài liệu** | Có Tài liệu hướng dẫn |
 
 Bước kế tiếp chưa xong được tô nổi. Mục còn trống không chặn việc dùng: AI sẽ hỏi bạn thay vì tự đoán. Thiếu mục bắt buộc thì đầu trang hiện **Còn thiếu:** kèm tên mục.
 
@@ -49,6 +49,6 @@ Số đếm kiểu "26/60" dưới các ô chỉ là gợi ý. Dưới mức t�
 
 ## Khi hồ sơ đủ 100%
 
-Hồ sơ điền đủ mọi mục thì mục **Hồ sơ thương hiệu** rời thanh bên và nằm trong **Cài đặt**, nhóm **Trang web**. Khi một mục bị thiếu lại, nó trở về thanh bên với vòng tiến độ. Việc **Điền hồ sơ thương hiệu** (nút **Thiết lập**) cũng nằm trong khung **Bắt đầu từ đây** của trang Cài đặt cho tới khi hồ sơ đủ.
+Hồ sơ điền đủ mọi mục thì nhãn **Chưa xong** cạnh **Hồ sơ thương hiệu** trong danh sách **Cài đặt** biến mất. Việc **Điền hồ sơ thương hiệu** (nút **Thiết lập**) cũng nằm trong khung **Bắt đầu từ đây** của màn Tổng quan cho tới khi hồ sơ đủ.
 
 Bấm **Lưu Hồ sơ thương hiệu** ở thanh dưới cùng; dòng **Có thay đổi chưa lưu** nhắc bạn khi có chỉnh sửa chưa lưu. Muốn biết bước nào cần điền gì, xem [Tổng quan hồ sơ thương hiệu](thuong-hieu-tong-quan) hoặc [bước 2: bán gì, cho ai](thuong-hieu-ban-gi-cho-ai).

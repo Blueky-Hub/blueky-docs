@@ -6,7 +6,9 @@ description: Paste text, a link to your About page or scan the site so AI drafts
 
 **Fill with AI** reads the source you give it (pasted text, links, or this site itself) and drafts the profile fields. The result only lands in the form: you review it, rewrite it in your own words, then click **Save Brand Profile**; the AI never writes straight into the profile. It only copies facts found in the source; fields with no data stay empty.
 
-## Before you start: an AI API key
+## Before you start: advanced mode and an AI API key
+
+AI is an advanced tool: the **Fill with AI** button in the guide box and the **AI settings** entry only show when you turn on **Advanced mode** (**Markdown and AI**). How to turn it on is in [Write in Markdown](noi-dung-markdown).
 
 This button uses the WordPress AI Client, so you need an API key in **AI settings** (Anthropic, Google or OpenAI); every plugin on the site shares it. Without a key the box shows **Add an AI key first** with the **Open AI settings** and **Later** buttons. No key is fine too: connect Claude to the site over [MCP](thuong-hieu-mcp) and ask Claude to fill the profile.
 
@@ -35,7 +37,7 @@ Click **Read & fill**. When done, the page says "AI filled … fields from …".
 |---|---|
 | Who you are | Brand name, slogan, site description, quick intro, About page, and the creator (name, role, introduction, credentials, links, personal About page) |
 | What you sell, to whom | Product name, status, what buyers get, target customer, not for, customer pain, what makes you different, true stories, sales page |
-| Website & contact | Truth vault, email, phone, address |
+| Website & contact | Guides, email, phone, address |
 
 The Design step (logo, colors) is not filled by AI.
 
@@ -48,6 +50,7 @@ The Design step (logo, colors) is not filled by AI.
 | **The AI service is busy right now** | Try again in a minute |
 | **The AI took too long to answer** | Fill one step at a time, or untick "Also scan this site" |
 | **The AI answer could not be read** | Try again, or fill one step at a time |
+| **Too many AI requests in the last hour. Try again later.** | Each person has a limit of 60 AI calls per hour; wait and try again, or fill all 4 steps in one go |
 | **The link answered …** or **The page has almost no readable text** | Facebook, LinkedIn and pages behind a login block reading: copy the text and paste it instead |
 
 ::: caution This is a first draft

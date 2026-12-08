@@ -9,7 +9,7 @@ description: Xem mọi trang của site trong một cây kéo thả, chia thành
 
 ## Mở màn Cấu trúc trang
 
-Trên thanh bên Blueky, vào **Phễu nội dung**, chọn hàng **Trang**. Màn hình mở ra có tên **Cấu trúc trang**. Trên thanh trên có nút **Chế độ xem** (chứa **Danh sách dạng bảng**), **Hoàn tác**, **Làm lại** và **Lưu** (Ctrl+S). Nút (?) **Cách sắp xếp cây** nhắc lại cách kéo thả.
+Cây trang không còn là mục trên thanh bên (thanh bên chỉ có danh sách **Trang** để viết và sửa). Mở cây bằng địa chỉ `admin.php?page=blueky&view=pages`. Màn hình có tên **Cấu trúc trang**. Trên thanh trên có nút **Chế độ xem** (chứa **Danh sách dạng bảng**), **Hoàn tác**, **Làm lại** và **Lưu** (Ctrl+S). Nút (?) **Cách sắp xếp cây** nhắc lại cách kéo thả.
 
 Nếu site dùng Blueky Languages, phía trên cây có thanh **Tất cả · EN · VI**. Chọn **Tất cả** để mỗi trang chỉ chiếm một dòng, bản dịch hiện thành chip ngôn ngữ; chọn một ngôn ngữ để chỉ xem trang của ngôn ngữ đó.
 

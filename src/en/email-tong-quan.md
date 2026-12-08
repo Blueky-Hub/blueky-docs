@@ -1,7 +1,7 @@
 ---
 title: Who sends which email on a Blueky site
 nav_title: Overview
-description: Which source sends which email (Booking, Support, Sales, FunnelKit), the page to read for each, and how to stop bots triggering mail to strange addresses.
+description: Which source sends which email (Booking, Support, Sales, Automations), the page to read for each, and how to stop bots triggering mail to strangers.
 ---
 
 A Blueky site sends email from several sources, and each has its own switches. Knowing where a message comes from is the first step when a customer gets a strange email, gets several at once or gets none.
@@ -13,9 +13,9 @@ A Blueky site sends email from several sources, and each has its own switches. K
 | Blueky Booking | New booking, confirmation, cancellation, quote, invoice, tour-day reminder | [When Blueky Booking sends email and to whom](dat-dich-vu-email) |
 | Customer support | New ticket, reply, status change, assignment | [Support ticket notification emails](ho-tro-khach-hang-email-thong-bao) |
 | Sales (Blueky Lite) | Payment link, receipt, subscription mail | [What customers see and get when they pay](ban-hang-khach-nhan-gi) |
-| FunnelKit Automations | Abandoned-cart email and the automations you build | [Use AI and FunnelKit with Sales](ban-hang-ai-funnelkit) |
+| Blueky Automations | Abandoned-cart email and the automations you build | [Use AI and email automation with Sales](ban-hang-ai-funnelkit) |
 
-Blueky does not send abandoned-cart email. If you get this kind of mail, FunnelKit sent it.
+Abandoned-cart email is sent by the automations in Blueky Automations. If you get this kind of mail, check the automations that are turned on there.
 
 ## Spam sends email to strange addresses
 

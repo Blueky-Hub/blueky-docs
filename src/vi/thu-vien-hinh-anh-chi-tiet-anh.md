@@ -4,7 +4,7 @@ nav_title: Chi tiết ảnh
 description: Xem ảnh toàn màn hình, sửa tiêu đề, mô tả alt và chú thích, sao chép link, tải xuống và thay tệp mà vẫn giữ nguyên ID và đường dẫn.
 ---
 
-Bấm vào một ảnh trong tab **Ảnh** để xem toàn màn hình và sửa thông tin của nó. Việc quan trọng nhất ở đây là điền **Mô tả ảnh (alt)**, để Google và người dùng trình đọc màn hình hiểu ảnh.
+Bấm vào một ảnh trong tab **Ảnh** để xem toàn màn hình và sửa thông tin của nó. Việc quan trọng nhất ở đây là điền **Mô tả cho Google và người khiếm thị** (alt), để Google và người dùng trình đọc màn hình hiểu ảnh.
 
 ## Cách dùng
 
@@ -13,10 +13,10 @@ Bấm vào một ảnh trong tab **Ảnh** để xem toàn màn hình và sửa 
 Bấm vào thẻ ảnh. Dùng nút **Trước** và **Sau**, hoặc phím mũi tên trái và phải, để chuyển ảnh. Phím Esc đóng trình xem, phím I mở hoặc đóng ngăn **Thông tin**, phím Delete xoá ảnh đang xem.
 
 @step Điền thông tin
-Ở ngăn **Thông tin**, sửa **Tiêu đề**, **Mô tả ảnh (alt)** và **Chú thích**. Gõ chỉ đánh dấu "Có thay đổi chưa lưu"; bấm **Lưu** hoặc Ctrl+S mới ghi lại.
+Ở ngăn **Thông tin**, sửa **Tên ảnh**, **Mô tả cho Google và người khiếm thị** và **Chú thích dưới ảnh**. Gõ chỉ đánh dấu "Có thay đổi chưa lưu"; bấm **Lưu** hoặc Ctrl+S mới ghi lại.
 
 @step Lấy link hoặc tải về
-Dùng nút **Sao chép link** ở thanh trên, hoặc ô địa chỉ trong ngăn thông tin. **Tải xuống** lưu tệp về máy.
+Dùng nút **Chép link** ở thanh trên, hoặc ô địa chỉ trong ngăn thông tin. **Tải về** lưu tệp về máy.
 
 @step Chuyển sang ảnh khác
 Nếu còn thay đổi chưa lưu khi bạn sang ảnh khác, hộp thoại hỏi: OK để lưu, Huỷ để bỏ thay đổi.
@@ -26,21 +26,23 @@ Nếu còn thay đổi chưa lưu khi bạn sang ảnh khác, hộp thoại hỏ
 
 | Mục | Ý nghĩa |
 |---|---|
-| **Tiêu đề** | Tên hiển thị của ảnh trong Thư viện, và là thứ ô **Tìm** so khớp |
-| **Mô tả ảnh (alt)** | Tả nội dung ảnh cho Google và người khiếm thị |
-| **Chú thích** | Dòng chú thích kèm ảnh |
+| **Tên ảnh** | Để tìm lại ảnh trong Thư viện, khách hầu như không thấy; ô tìm so khớp tên này |
+| **Mô tả cho Google và người khiếm thị** | Tả ngắn ảnh có gì, ví dụ "Hai du khách đi bộ qua ruộng bậc thang" |
+| **Chú thích dưới ảnh** | Hiện dưới ảnh khi chèn vào bài; để trống nếu không cần |
 | **Kích thước** | Chiều rộng × cao, dung lượng và định dạng |
 | **Ngày tải lên** | Thời điểm ảnh vào site |
 | **Người tải** | Người đã tải ảnh lên |
 | **Gắn với** | Bài hoặc trang mà ảnh được tải lên từ đó (có link tới bài) |
-| **Sửa ảnh** | Mở trang sửa ảnh của WordPress |
+| **Sửa ảnh (cắt, xoay)** | Mở trang sửa ảnh của WordPress |
+| **Đang dùng ở đâu?** | Liệt kê trang và cài đặt đang dùng ảnh; chỉ hiện với người sửa được ảnh |
+| **Mọi thông tin** | Mở màn sửa đầy đủ của ảnh trong WordPress |
 | **Thay tệp** | Đổi tệp ảnh mà không đổi ID và link |
 
 Người chỉ có quyền xem thì thấy các ô ở dạng chỉ đọc và không có nút **Lưu**.
 
 ## Thay tệp mà không đổi link
 
-Nút **Thay tệp** chỉ xuất hiện khi bạn bật công tắc **Thay tệp trong Thư viện** ở nhóm **Công cụ nội dung** của trang Cài đặt > **Dọn WordPress**, và bạn có quyền sửa ảnh đó.
+Nút **Thay tệp** chỉ xuất hiện khi bạn bật công tắc **Thay tệp trong Thư viện** ở nhóm **Công cụ nội dung** của trang **Cài đặt** › **Nâng cao** › **Dọn WordPress**, và bạn có quyền sửa ảnh đó.
 
 1. Bấm **Thay tệp** và chọn tệp mới.
 2. Đọc hộp xác nhận: tệp gốc bị ghi đè và không khôi phục được; link và ID giữ nguyên.

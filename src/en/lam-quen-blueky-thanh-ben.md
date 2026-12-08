@@ -1,76 +1,71 @@
 ---
-title: The Blueky sidebar: groups, logo menu and user block
+title: "The Blueky sidebar: groups, Write new and logo menu"
 nav_title: Sidebar
-description: Understand the Blueky sidebar: the Quick links logo menu, the groups, badges, the user block at the bottom, how to hide the sidebar and switch light or dark.
+description: "Understand the Blueky sidebar: the logo menu, the Write new button, the Content and Sales groups, the account block, the language button and small screens."
 ---
 
-The sidebar is the main menu of the Blueky admin frame. From here you reach every Blueky and addon page, change your admin language, switch light or dark and log out.
+The sidebar is the main menu of the Blueky admin frame. From here you write something new, open your content lists, open Settings, switch your working language and reach your own profile.
 
 ## How to use it
 
 ::: steps
 @step Open the Quick links menu
-Click the Blueky logo at the top of the sidebar. The menu shows **Visit site**, **Back to WP Admin**, and **Go to community** if the site has FluentCommunity.
+Click the Blueky logo (with the site name and version number) at the top of the sidebar. The menu shows **Visit site**, **Back to WP Admin**, **Check for updates** and **Log out**, plus **Go to community** if the site has FluentCommunity.
 
-@step Pick a page
-Click a page name in the list. An item with a small arrow on its right has a sub-list; click the arrow to open it, and only one sub-list stays open at a time.
+@step Write something new
+Click the **Write new** button (or press N) and pick the type of content to create. The menu has a search box, a **Blank** group and a **From a template** group.
 
-@step Watch the badges
-A red number next to an item is work waiting, for example the number of updates or of support tickets waiting for a reply. A **!** next to **Settings** means the site has no License Key yet (inside the Settings column, the **!** sits next to **License Key**).
+@step Pick a list
+Click an item in a group, for example **Posts** or **Pages**. The number on its right is how many items there are.
 
-@step Open Settings or the user block
-At the bottom of the sidebar are the **Settings** entry and the avatar block. Click that block to open the user menu.
+@step Open Settings or your profile
+At the bottom of the sidebar are the **Settings** entry and the account block (photo, name, role). Click that block to open **Your profile**.
 :::
 
 ## The Quick links logo menu
 
-Click the logo (not the version number) to open the menu.
+Click the logo to open the menu.
 
 | Item | What it does |
 |---|---|
 | **Visit site** | Opens your website in a new tab. While you edit a post or a page it opens that very page, if the Blueky Languages addon changes the address by language |
 | **Go to community** | Opens the community portal; only shown when the site has FluentCommunity |
+| **Check for updates** | Superadmin only: asks the Blueky server right now, then opens the **Updates** page. Anyone else sees **What changed**, which opens the changelog |
 | **Back to WP Admin** | Goes back to the WordPress admin dashboard |
 | **Admin language** | Choose **Tiếng Việt** or **English** for the text you see; only shown when the site has more than one choice |
+| **Log out** | Signs you out |
 
 Admin language only changes the text you see in the admin screens. Visitors still see the language of the website. Vietnamese only appears in the list once the site has the Vietnamese language pack installed.
 
-The version number next to the logo is a link: a Superadmin who clicks it goes to the **Updates** page, anyone else goes to the **Changelog** page.
-
 ## The groups on the sidebar
 
-The first part holds the core Blueky pages: **Dashboard** and **Brand Profile**. While the brand profile is incomplete, this item shows a progress ring. Once it is 100% filled in, the item moves into **Settings**.
+The sidebar only keeps everyday work. The groups, in order:
 
-Below come the groups, in this order:
+1. **Content**: **Posts**, **Pages**, **Docs** (when the site uses Blueky Docs). The first group is always open.
+2. **Sales**: **Products** and the entries of WooCommerce or a selling addon, if the site uses them. This group can be folded.
+3. One group for each addon or module that still keeps its own page on the sidebar, named after that addon or module.
 
-1. **Sales**, **Content system**, **Marketing**: they show the entries of WooCommerce, FunnelKit or Fluent if the site uses them, plus **Content funnel** (grouping **Posts**, **Pages** and **Product pages**) and **Library**.
-2. One group for each **addon** that is on, named after the addon.
-3. One group for each **module** that has its own page.
-4. **Other**: the entries that belong to no group.
+Click a group name (except the first group) to fold or open it; the browser remembers your choice. The group that holds the page you are viewing is always open.
 
-Which groups and items show also depends on the plugins that are on and on your permissions: a user without the right permission does not see that item. An item that leads outside the Blueky admin frame has a small diagonal arrow on its right.
+**Dashboard** and **Brand Profile** are no longer on the sidebar: **Brand Profile** lives in **Settings**, and the Dashboard is described in [the Dashboard page](lam-quen-blueky-man-tong-quan). Addon screens, marketing tools and rarely used entries have left the sidebar and open from **Add-ons → Other apps**. When you open Blueky without choosing a page, you land on **Posts**.
 
-## Settings and the user block at the bottom
+Which groups and items show also depends on the plugins that are on and on your permissions: a user without the right permission does not see that item.
 
-**Settings** sits right above the user block. A Superadmin sees a badge with the number of updates, or a **!** when the License Key is missing.
+## Settings, account and buttons at the bottom
 
-Click the avatar block (photo, name, and role or **Superadmin**) to open a floating menu:
+At the bottom of the sidebar, from top to bottom:
 
-- **Log out**.
-- The **Light / dark sidebar** button: changes the sidebar color, and the browser remembers your choice.
-- **Your profile**: see [Your profile](lam-quen-blueky-ho-so-cua-ban).
-- **Blueky Support**: see [Blueky Support](lam-quen-blueky-ho-tro).
+- **Settings**: opens the settings column. A Superadmin sees a badge with the number of updates, or a **!** when the License Key is missing.
+- The account block: photo, name and role (**Super admin** for a Superadmin). Click it to open [Your profile](lam-quen-blueky-ho-so-cua-ban).
+- The language button (flag and language code), only shown when the site has two or more languages (Blueky Languages): one click switches to the next language, and the lists then show only items in your working language. It only changes things for you.
+- The **Blueky Labs** button (Superadmin only): opens [Blueky Labs](blueky-labs-tong-quan).
 
-Click outside or press Esc to close the menu.
+Blueky Support is at the bottom of the **Settings** column: see [Blueky Support](lam-quen-blueky-ho-tro).
 
-## Hiding the sidebar and using a phone
+## Using small screens
 
-- Click the **Hide sidebar** button next to the logo, or press Ctrl+B (⌘B on a Mac), to fold the sidebar and gain room. Press again or click the **Show sidebar** button to bring it back. The browser remembers this choice. The shortcut is ignored while you are typing in a field.
-- On a phone the sidebar becomes a **Menu** button (three bars) that opens a dropdown list; clicking a page closes the menu.
-
-::: tip Need more room for your content?
-To hide the side columns as well, see [Focus mode](lam-quen-blueky-thanh-tren).
-:::
+- Below 1100 px of width the sidebar shows icons only.
+- On a phone the sidebar becomes a horizontally scrolling row at the top; the screen shows one column at a time, with a button to go back to the list.
 
 ## Next steps
 

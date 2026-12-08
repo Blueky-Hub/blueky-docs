@@ -9,7 +9,7 @@ description: Paste the API key of Anthropic, Google or OpenAI once in AI setting
 ## Before you start
 
 ::: note Requirement
-This page is the **Connectors** screen of WordPress, so it only appears when your WordPress has that screen (WordPress 7.0 or newer). Blueky opens it inside the Blueky frame, in the **One-time setup** group. Until a key exists, the **Add AI keys** job in the **Start here** box also leads here.
+This page is the **Connectors** screen of WordPress, so it only appears when your WordPress has that screen (WordPress 7.0 or newer). Blueky opens it inside the Blueky frame, in the **Advanced** item of the Settings column. It only shows when you turn on **Markdown for AI** in [Your profile](lam-quen-blueky-ho-so-cua-ban). Until a key exists, the **Add AI keys** job in the **Start here** box also leads here.
 :::
 
 You need an account and an API key from the provider you choose.

@@ -4,7 +4,7 @@ nav_title: Đường dẫn
 description: Chọn kiểu Tên bài viết cho địa chỉ ngắn dễ đọc, biết khi nào bấm Lưu thay đổi sửa lỗi không tìm thấy trang và vì sao không nên đổi trên site đã có khách.
 ---
 
-**Cấu trúc đường dẫn** là kiểu địa chỉ của bài viết và trang, ví dụ `/tour-sapa/`. Chọn kiểu ngắn, dễ đọc giúp khách và Google hiểu trang nói về gì. Mục này nằm trong nhóm **Hệ thống & nâng cao** (ghi "ít khi cần") của [trang Cài đặt](cai-dat-he-thong-tong-quan), hoặc nhóm **Thiết lập một lần** ở cột bên trái.
+**Cấu trúc đường dẫn** là kiểu địa chỉ của bài viết và trang, ví dụ `/tour-sapa/`. Chọn kiểu ngắn, dễ đọc giúp khách và Google hiểu trang nói về gì. Mục này nằm trong **Cài đặt → Nâng cao** (ô chọn đầu trang), xem [cột Cài đặt](cai-dat-he-thong-tong-quan).
 
 ## Cách dùng
 

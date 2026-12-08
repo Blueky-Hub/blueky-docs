@@ -8,7 +8,7 @@ The **Funnel map** draws the readers' whole path: from a Know article to a Trust
 
 ## Open the map
 
-In the Blueky sidebar, open **Content funnel** and choose **Funnel map**, or use **View modes** › **Funnel map** on the funnel's Structure screen. The map's top bar has **View blog** (opens in a new tab) and **Structure** (back to the tree). With no funnel yet, the screen says "No funnels yet. Create one in Structure."
+Open the funnel's Structure screen and use **View modes** › **Funnel map**, or go straight to `admin.php?page=blueky&view=funnel-map`. The map's top bar has **View blog** (opens in a new tab) and **Structure** (back to the tree). With no funnel yet, the screen says "No funnels yet. Create one in Structure."
 
 ## How to use it
 
@@ -46,4 +46,4 @@ On a narrow screen (under 960 px), the map becomes two columns and does not draw
 
 ## Next steps
 
-Open the [Publishing process](noi-dung-xuat-ban) to take missing articles from idea to draft.
+Open the [Content plan](noi-dung-xuat-ban) to take missing articles from idea to draft.

@@ -8,7 +8,7 @@ Nếu site của bạn chạy theme Blocksy, Blueky cho AI (qua kết nối MCP)
 
 ## Nhóm này có gì
 
-Các tính năng ở đây không có màn hình riêng trong quản trị. Chúng là năm module, mỗi module cung cấp một nhóm ability MCP (tiền tố `blueky-site/`) để AI gọi. Bạn bật hoặc tắt từng module ở bảng Module trong **Cài đặt > Addon & module** (xem [Cài đặt](cai-dat)).
+Các tính năng ở đây không có màn hình riêng trong quản trị. Chúng là năm module, mỗi module cung cấp một nhóm ability MCP (tiền tố `blueky-site/`) để AI gọi. Bạn bật hoặc tắt từng module ở nhóm **Module có sẵn** của màn **Cài đặt** › **Addon Blueky** (xem [Cài đặt](cai-dat)).
 
 | Module | Làm gì | Trang hướng dẫn |
 |---|---|---|

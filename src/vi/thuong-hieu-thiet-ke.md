@@ -16,7 +16,7 @@ Bước **Thiết kế** có một thẻ **Logo & màu** gồm logo, favicon, m�
 Lần đầu chưa lưu màu, Blueky tự lấy màu từ logo (hoặc favicon), ô **Màu chủ đạo** ghi "lấy từ logo". Muốn lấy lại về sau, bấm **Lấy màu theo logo**: Blueky hỏi trước khi thay bảng màu.
 
 @step Chỉnh màu nếu muốn
-Bấm ô màu để chọn màu khác, hoặc sửa mã màu. Có màu thứ hai của thương hiệu thì chọn **Thương hiệu có màu nhấn phụ** và chọn màu đó.
+Bấm ô màu để chọn màu khác, hoặc sửa mã màu. Mã ngắn như #FFF tự đổi thành #FFFFFF khi lưu. Có màu thứ hai của thương hiệu thì chọn **Thương hiệu có màu nhấn phụ** và chọn màu đó.
 
 @step Kiểm tra màu ở chế độ sáng và tối
 Xem **Màu nút ở chế độ sáng và tối** cùng các dòng kiểm tra; sửa tay màu tối nếu cần.

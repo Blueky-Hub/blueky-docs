@@ -10,7 +10,7 @@ Experiment code is only a temporary home. When it works, you send it to the **de
 
 ::: steps
 @step Set the developer (once)
-Press **Developer** in the top bar, fill in the **Name** (shown on the Send button) and the **Emails** that receive notices, then press **Save**. With no email, every other superadmin except the sender is notified.
+Open the **Settings** tab of Labs, **Developer** section: fill in the **Name** (shown on the Send button) and the **Notify emails** (separate several with commas), then press **Save**. With no email, every other superadmin except the sender is notified.
 
 @step Keep the experiment On and press Send to merge
 Press **Send to merge** on its row, or tick several rows and press **Send to merge (n)** in the bottom bar.
@@ -19,7 +19,7 @@ Press **Send to merge** on its row, or tick several rows and press **Send to mer
 Tick at least one place under **Tested on (required)**: **desktop**, **phone**, **visitor (logged out)**, **member**. Add a **Note for the developer** if needed and press **Send**.
 
 @step Follow it
-The experiment moves to the **Waiting to merge** tab. When the developer opens the page the label becomes **Seen**.
+The experiment moves to the **Waiting to merge** view. When the developer opens the page the label becomes **Seen**.
 :::
 
 ## The hand-over states
@@ -37,9 +37,9 @@ Every send, send-back and merge triggers an email (many experiments at once are 
 ## For the developer
 
 - Open the experiment detail page: Labs records **Seen** and shows a **Needs changes** button. Enter **What needs to change (one line)** and press **Send back**; the sender gets an email with the reason.
-- **Copy for LLM** (in the top bar or on each experiment) copies the code, changes, notes, measurements and the spots to fix as text to paste into an LLM that merges it into the addon. **Full** adds every version's diff and instruction.
+- **Copy for LLM** (in the list toolbar, when turned on in the **Settings** tab → **Copy for LLM**, or on each experiment) copies the code, changes, notes, measurements and the spots to fix as text to paste into an LLM that merges it into the addon. **Full** adds every version's diff and instruction.
 - When the addon is updated to a version that contains the code, the site marks the experiment **Merged** by itself, turns the experiment code off and tells the sender.
-- If the update did not mark it: on the **Waiting to merge** tab tick the rows and press **Merged (n)**, or on the detail page press **Merged**, enter the addon and version, then **Turn off and mark merged**.
+- If the update did not mark it: in the **Waiting to merge** view tick the rows and press **Merged (n)**, or on the detail page press **Merged**, enter the addon and version, then **Turn off and mark merged**.
 
 ::: note Experiments for this site only
 An experiment whose target addon is "this site only" is not merged into a plugin and is not listed in Labs. An experiment that is already merged cannot be sent again.

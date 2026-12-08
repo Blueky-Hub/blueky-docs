@@ -49,7 +49,7 @@ Cũng ở **Trang chủ & hiển thị**, bỏ chọn ô ngăn công cụ tìm k
 
 ## Thẻ Cài đặt SEO
 
-Thẻ **Cài đặt SEO** nằm trong nhóm **SEO** của trang Cài đặt (và trong nhóm **Thiết lập một lần** của cột bên trái). Thẻ chỉ hiện khi site đang bật một plugin SEO mà Blueky nhận ra; bấm vào thì trang cài đặt của plugin đó mở trong khung Blueky, kèm khung **Hướng dẫn nhanh** với ba bước:
+Mục **Cài đặt SEO** nằm trong nhóm **Trang web** của cột Cài đặt. Mục chỉ hiện khi site đang bật một plugin SEO mà Blueky nhận ra; bấm vào thì trang cài đặt của plugin đó mở trong khung Blueky, kèm khung **Hướng dẫn nhanh** với ba bước:
 
 ::: steps
 @step Tiêu đề & mô tả

@@ -34,13 +34,13 @@ Mô tả của hai ability chỉ có tiếng Anh vì dành cho AI.
 |---|---|
 | Thương hiệu | `name`, `slogan` (cũng là Tiêu đề và Khẩu hiệu WordPress), `description`, `intro`, `models` |
 | Giọng văn | `voice`, `tone`, `words_use`, `words_avoid` |
-| Nội dung | `content`: tên sản phẩm, trạng thái (`selling` hoặc `waitlist`), người mua nhận được gì, khách hàng, không dành cho, nỗi đau, điểm khác biệt, câu chuyện, tên riêng, ngôn ngữ viết, xưng hô, văn nói (`some` hoặc `limited`), trang bán hàng, trang danh sách chờ, nơi đếm, Kho sự thật, trang phương pháp, trang Câu hỏi thường gặp |
+| Nội dung | `content`: tên sản phẩm, trạng thái (`selling` hoặc `waitlist`), người mua nhận được gì, khách hàng, không dành cho, nỗi đau, điểm khác biệt, câu chuyện, tên riêng, ngôn ngữ viết, xưng hô, văn nói (`some` hoặc `limited`), trang bán hàng, trang danh sách chờ, nơi đếm, Tài liệu hướng dẫn, trang phương pháp, trang Câu hỏi thường gặp |
 | Màu, font, liên hệ | `colors`, `fonts`, `contact` (email, điện thoại, địa chỉ) |
 | Người | `creator` (mã tài khoản), `creator_profile`, `team` |
 | Sản phẩm nổi bật | `featured`: danh sách mã sản phẩm, tối đa 12 |
 | Ngôn ngữ | `lang`: ngôn ngữ của hồ sơ đang ghi |
 
-Trang bán hàng, trang danh sách chờ, Kho sự thật, trang phương pháp và trang Câu hỏi thường gặp là link: URL đầy đủ hoặc đường dẫn bắt đầu bằng "/".
+Trang bán hàng, trang danh sách chờ, Tài liệu hướng dẫn, trang phương pháp và trang Câu hỏi thường gặp là link: URL đầy đủ hoặc đường dẫn bắt đầu bằng "/".
 
 ## Lưu ý khi ghi
 

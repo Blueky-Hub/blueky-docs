@@ -1,7 +1,7 @@
 ---
 title: Giới thiệu Blueky plugin và các addon
 nav_title: Giới thiệu
-description: Blueky plugin là bộ plugin WordPress gồm một plugin chính và bảy addon. Xem nó làm được gì, dành cho ai và nên đọc gì tiếp theo.
+description: Blueky plugin là bộ plugin WordPress gồm một plugin chính và tám addon. Xem nó làm được gì, dành cho ai và nên đọc gì tiếp theo.
 ---
 
 Blueky plugin là bộ plugin WordPress giúp bạn quản lý site ở một chỗ: thương hiệu, nội dung, thư viện ảnh, giao diện và kết nối AI. Khi cần thêm tính năng như đa ngôn ngữ, bán hàng hay đặt tour, bạn bật thêm đúng addon cần dùng, không phải cài cả đống plugin rời.
@@ -10,7 +10,7 @@ Blueky plugin là bộ plugin WordPress giúp bạn quản lý site ở một ch
 
 Bộ này có hai lớp:
 
-- **Plugin chính** (cài đầu tiên): khung quản trị Blueky với thanh bên riêng, màn **Tổng quan**, **Hồ sơ thương hiệu**, **Cài đặt**, kho addon, cập nhật và **Mã bản quyền (License Key)**. Kèm các module có sẵn như **Phễu nội dung**, **Quy trình xuất bản**, **Thư viện**, **Nén ảnh**, **Kết nối site**, **Dọn WordPress**, **Blueky Labs** và các module chỉnh header, footer, màu, font cho giao diện Blocksy.
+- **Plugin chính** (cài đầu tiên): khung quản trị Blueky kiểu ba cột với thanh bên riêng, nút **Viết mới** và danh sách nội dung, **Cài đặt** (gồm **Hồ sơ thương hiệu**), kho addon, cập nhật và **Mã bản quyền (License Key)**. Kèm các module có sẵn như **Phễu nội dung**, **Quy trình xuất bản**, **Thư viện**, **Nén ảnh**, **Kết nối site**, **Dọn WordPress**, **Blueky Labs** và các module chỉnh header, footer, màu, font cho giao diện Blocksy.
 - **Addon**: tính năng thêm, cài từ Kho addon khi bạn cần. Một mã bản quyền dùng cho plugin chính và mọi addon, nhưng mã phải có gồm addon đó thì mới cài được.
 
 | Addon | Làm được gì | Cần có sẵn |
@@ -22,6 +22,7 @@ Bộ này có hai lớp:
 | Blueky Community | Thêm cho cổng cộng đồng: khối trải nghiệm, điểm và cấp độ, hành trình thành viên, thẻ thành viên, gói trả phí | FluentCommunity |
 | Blueky Booking | Đặt tour, đặt bàn nhà hàng, đặt lịch tư vấn online | WooCommerce |
 | Blueky SSO | Dùng tài khoản WordPress của site để đăng nhập vào các app riêng, kèm vai trò | |
+| Blueky Course | Khoá học online theo chặng và bài: lưu tiến độ người học, cấp độ mở chặng, về đích mời sản phẩm trả phí | |
 
 ## Dành cho ai
 
@@ -36,7 +37,7 @@ Cài và nhập mã bản quyền trước, sau đó làm quen với giao diện
 
 ::: cards 2
 - [](cai-dat) {download} — Cài plugin, nhập mã bản quyền, bật addon, kết nối AI.
-- [](lam-quen-blueky-tong-quan) {layout-dashboard} — Thanh bên, màn Tổng quan, Hướng dẫn nhanh và Hỗ trợ Blueky.
+- [](lam-quen-blueky-tong-quan) {layout-dashboard} — Thanh bên, Cài đặt, Hướng dẫn nhanh và Hỗ trợ Blueky.
 - [](da-ngon-ngu-tong-quan) {languages} — Site nhiều ngôn ngữ.
 - [](trang-tai-lieu-tong-quan) {book-open} — Trang tài liệu có tìm kiếm.
 - [](ban-hang-tong-quan) {banknote} — Thanh toán chuyển khoản QR.

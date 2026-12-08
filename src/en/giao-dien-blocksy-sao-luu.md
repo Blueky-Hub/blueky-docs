@@ -15,7 +15,7 @@ Every write ability in the Blocksy theme group saves a copy before it changes an
 | Site-wide options, and the Brand profile save | `blocksy-restore-options` | The values of the keys that were changed |
 | Additional CSS | `blocksy-update-custom-css` with `restore_backup_id` | The whole CSS |
 
-Each store keeps the 10 latest copies; older ones are dropped. Each copy has an id (date and time plus a short code), a time, a note (from the `note` field or the name of the job, for example "Brand Profile") and a list of keys. The read abilities also return the list of backups.
+Each store keeps the 10 latest copies; older ones are dropped. Each copy has an id (date and time plus a short code), a time, a note (from the `note` field, up to 200 characters, or the name of the job, for example "Brand Profile") and a list of keys. The read abilities also return the list of backups.
 
 ## How to restore
 
@@ -30,7 +30,7 @@ Tell AI which copy by its note or time. If you do not pick, the latest is used.
 AI calls the matching restore ability. The current state is backed up first, so the restore itself can be undone (the result returns `undo_backup_id`).
 :::
 
-A key that had never been saved before is removed on restore, which means it goes back to the Blocksy default.
+A key that had never been saved before is removed on restore, which means it goes back to the Blocksy default. Restoring filters just like writing: keys outside the allowed list (header and footer placements, menus, widgets) are skipped, and people without the `unfiltered_html` capability have HTML filtered.
 
 ## CSS refresh after a write
 

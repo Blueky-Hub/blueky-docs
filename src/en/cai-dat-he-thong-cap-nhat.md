@@ -8,7 +8,7 @@ The **Updates** page lists every Blueky plugin (Blueky and its addons) with the 
 
 ## How to use it
 
-Open **Settings → Updates** (the number on the card is how many plugins are waiting).
+Open **Settings → Advanced → Updates** (a number badge next to **Settings** on the sidebar is how many plugins are waiting).
 
 ::: steps
 @step Check for updates

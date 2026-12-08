@@ -10,7 +10,7 @@ The **Content tools** box of [WordPress clean-up](cong-cu-trang-web-don-wordpres
 
 ::: steps
 @step Switch it on
-Go to **Blueky → Settings → WordPress clean-up**, **Content tools** box, choose **Duplicate pages and posts** and click **Save**.
+Go to **Settings → Advanced → WordPress clean-up**, **Content tools** box, choose **Duplicate pages and posts** and click **Save**.
 
 @step Click Duplicate
 A **Duplicate** action appears in the row actions of the Pages and Posts lists, on the top bar while you edit or view a page, in the **Publish** box of the editor, and in Blueky's Pages and Posts trees.

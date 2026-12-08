@@ -15,7 +15,7 @@ Mọi ability ghi của nhóm Giao diện Blocksy tự lưu một bản sao trư
 | Tuỳ chọn toàn site, và lần lưu của Hồ sơ thương hiệu | `blocksy-restore-options` | Giá trị các khoá đã đổi |
 | Additional CSS | `blocksy-update-custom-css` với `restore_backup_id` | Toàn bộ CSS |
 
-Mỗi kho giữ 10 bản gần nhất; bản cũ hơn bị bỏ. Mỗi bản có id (ngày giờ cộng mã ngắn), thời gian, ghi chú (từ trường `note` hoặc tên việc, ví dụ "Brand Profile") và danh sách khoá. Các ability đọc trả luôn danh sách bản sao lưu.
+Mỗi kho giữ 10 bản gần nhất; bản cũ hơn bị bỏ. Mỗi bản có id (ngày giờ cộng mã ngắn), thời gian, ghi chú (từ trường `note`, tối đa 200 ký tự, hoặc tên việc, ví dụ "Brand Profile") và danh sách khoá. Các ability đọc trả luôn danh sách bản sao lưu.
 
 ## Cách khôi phục
 
@@ -30,7 +30,7 @@ Nói với AI bản nào theo ghi chú hoặc thời gian. Không chọn thì l�
 AI gọi ability khôi phục tương ứng. Trạng thái hiện tại được sao lưu trước, nên chính việc khôi phục cũng hoàn tác được (kết quả trả `undo_backup_id`).
 :::
 
-Khoá chưa từng được lưu trước đó thì khi khôi phục sẽ bị gỡ, tức quay về mặc định của Blocksy.
+Khoá chưa từng được lưu trước đó thì khi khôi phục sẽ bị gỡ, tức quay về mặc định của Blocksy. Khôi phục cũng lọc như lúc ghi: khoá nằm ngoài danh sách được phép (vị trí header và footer, menu, widget) bị bỏ qua, và người không có quyền `unfiltered_html` bị lọc HTML.
 
 ## Làm mới CSS sau khi ghi
 

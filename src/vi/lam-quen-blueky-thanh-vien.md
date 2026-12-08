@@ -8,7 +8,7 @@ Trang **Thành viên** cho biết ai đăng nhập được vào quản trị c�
 
 ## Cách dùng
 
-Mở **Cài đặt**, nhóm **Tài khoản & thành viên**, rồi chọn **Thành viên**. Mục này chỉ hiện với người có quyền xem danh sách người dùng.
+Mở **Cài đặt**, nhóm **Tài khoản**, rồi chọn **Thành viên**. Mục này chỉ hiện với người có quyền xem danh sách người dùng.
 
 ::: steps
 @step Xem ai được vào
@@ -40,7 +40,7 @@ Màn thêm và sửa người dùng cũng có khung **Hướng dẫn nhanh**.
 
 ## Superadmin và các vai trò khác
 
-Blueky có một quyền riêng gọi là **Superadmin**, cao hơn quản trị viên thường. Chỉ Superadmin quản lý được addon, module, cập nhật và mã bản quyền, nên khối người dùng ở chân thanh bên ghi **Superadmin** thay cho tên vai trò. Người không có quyền này vẫn dùng được các phần còn lại của Blueky nhưng không thấy các mục đó. Chỉ Superadmin mới sửa, xoá hay đổi vai trò được một tài khoản Superadmin; người khác thử làm sẽ gặp thông báo **Chỉ superadmin Blueky mới làm được việc này.**
+Blueky có một quyền riêng gọi là **Superadmin**, cao hơn quản trị viên thường. Chỉ Superadmin quản lý được addon, module, cập nhật và mã bản quyền, nên khối tài khoản ở chân thanh bên ghi **Super admin** thay cho tên vai trò. Người không có quyền này vẫn dùng được các phần còn lại của Blueky nhưng không thấy các mục đó. Chỉ Superadmin mới sửa, xoá hay đổi vai trò được một tài khoản Superadmin; người khác thử làm sẽ gặp thông báo **Chỉ superadmin Blueky mới làm được việc này.**
 
 ## Cột thêm trong danh sách
 

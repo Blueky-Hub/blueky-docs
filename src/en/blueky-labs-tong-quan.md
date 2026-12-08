@@ -14,11 +14,15 @@ Labs is for marketers and Blueky superadmins. The **Blueky Labs** button sits at
 A new experiment is saved as a FluentSnippets snippet and runs through that plugin. A site without FluentSnippets shows **FluentSnippets is not active** with an **Install FluentSnippets** link. Install and activate it before you create an experiment.
 :::
 
+## The three tabs of Labs
+
+The top of Labs has three tabs: **Experiments**, **Requests** and **Settings** (the developer, the Copy for LLM button, the main site that collects requests). The **New experiment** and **New request** buttons sit side by side at the top of the page.
+
 ## The four steps of an experiment
 
 ::: steps
 @step Try an idea
-Press **New experiment**, paste the code (or ask Claude to write it) and write a one-line description. Press **Save and turn on**: the code runs on the live site right away. See [Create a new experiment](blueky-labs-thu-nghiem-moi).
+Press **New experiment** (the button at the top of Labs), paste the code (or ask Claude to write it) and write a one-line description. Press **Save and turn on**: the code runs on the live site right away. See [Create a new experiment](blueky-labs-thu-nghiem-moi).
 
 @step Look and measure
 Open the page on a computer and a phone. To change something press **Edit**: every save is kept and you can go back to any version. See [Preview, edit and roll back](blueky-labs-chi-tiet) and [Measure results](blueky-labs-do-ket-qua).
@@ -27,14 +31,14 @@ Open the page on a computer and a phone. To change something press **Edit**: eve
 Press **Off** to stop it for now, or **Delete** to drop it for good. Deleting sends nothing to the developer.
 
 @step Worked? Send to merge
-Press **Send to merge**. The developer gets an email and builds the code into the addon; when the addon updates, the experiment turns off by itself and moves to the **Merged** tab. See [Send an experiment to be merged](blueky-labs-gop-vao-addon).
+Press **Send to merge**. The developer gets an email and builds the code into the addon; when the addon updates, the experiment turns off by itself and moves to the **Merged** view. See [Send an experiment to be merged](blueky-labs-gop-vao-addon).
 :::
 
 ## In this group
 
 ::: cards 2
 - [Create a new experiment](blueky-labs-thu-nghiem-moi) {lightbulb} — code type, where it runs, description
-- [The list and its tabs](blueky-labs-danh-sach) {list-checks} — In progress, Waiting to merge, Merged
+- [The list and its views](blueky-labs-danh-sach) {list-checks} — In progress, Waiting to merge, Merged, Hidden
 - [Preview, edit, roll back](blueky-labs-chi-tiet) {eye} — the detail page and history
 - [Measure results](blueky-labs-do-ket-qua) {chart-column} — control group, main event
 - [Send to merge](blueky-labs-gop-vao-addon) {git-branch} — developer, Needs changes, Copy for LLM

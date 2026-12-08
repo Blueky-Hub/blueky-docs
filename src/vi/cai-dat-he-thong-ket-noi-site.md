@@ -19,7 +19,7 @@ Cả hai site cài Blueky 0.1.28 trở lên và có [Mã bản quyền](cai-dat-
 
 ## Cách dùng
 
-Mở **Cài đặt → Kết nối site**. Thẻ này nằm trong nhóm **Trang web** của trang Cài đặt, và trong nhóm **Addon & module** của cột bên trái.
+Mở **Cài đặt → Kết nối site**. Mục này nằm trong **Cài đặt → Nâng cao** (ô chọn đầu trang).
 
 ::: steps
 @step Site bán hàng: tạo mã

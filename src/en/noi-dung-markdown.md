@@ -6,22 +6,22 @@ description: Switch on the Markdown tools, edit each item in the Content (Markdo
 
 Markdown is a fast way to write in plain text, and it suits asking AI to draft an article or reordering dozens of pages in one go. Blueky converts back and forth between Markdown and WordPress blocks, so saved content still opens in the normal editor.
 
-## Switch on the Markdown tools
+## Switch on advanced mode
 
-Markdown is an advanced tool and is hidden by default so newcomers are not confused. Each person switches it on for themselves:
+Markdown belongs to **Advanced mode** (together with AI) and is off by default so newcomers are not confused. Each person switches it on for themselves:
 
 ::: steps
-@step Open Your profile
-Go to **Settings** › **Your profile**.
+@step Open Content settings
+Go to `admin.php?page=blueky&view=content-settings`. The page is called **Content settings**.
 
-@step Find Advanced tools
-Tick **Show the Markdown outline and the Content (Markdown) tab** on the **Markdown for AI** line.
+@step Turn on Markdown and AI
+Under **Advanced mode**, on the **Markdown and AI** line, tick **Turn on for people who write with AI in Markdown**.
 
-@step Save your profile
-From now on the tree has the Markdown button and the Quick edit drawer has a **Content (Markdown)** tab.
+@step Save
+Press **Save**. From now on the tree has the Markdown button and the Quick edit drawer has a **Content (Markdown)** tab. This mode also shows **AI settings** and the **Fill with AI** button in the brand profile.
 :::
 
-When Blueky upgraded to the version with this tool, existing administrators were switched on once. Turning the tool off only hides the interface; the MCP abilities that write Markdown keep working.
+New sites start with it off. On sites that already had posts when Blueky upgraded to the version with this tool, existing administrators were switched on once. Turning it off only hides the interface; the MCP abilities that write Markdown keep working. The **Write in Markdown** button in the [in-place editor](noi-dung-trinh-soan) does not depend on this mode.
 
 ## Edit one item's content
 

@@ -16,7 +16,7 @@ The Brand Profile is where you tell the site once who you are, what you sell, to
 
 ## Where to open it
 
-Go to Blueky and choose **Brand Profile** in the sidebar. When the profile is 100% filled, the entry moves into **Settings**, group **Website**; if something goes missing it comes back to the sidebar with a progress ring. See [progress and the quick guide](thuong-hieu-tien-do-huong-dan).
+Go to **Settings** (at the foot of the Blueky sidebar), group **Website**, and choose **Brand Profile**: it is the first entry in the list. While the profile is incomplete the entry carries a **Not done** label. See [progress and the quick guide](thuong-hieu-tien-do-huong-dan).
 
 ## The four steps of the profile
 
@@ -25,7 +25,7 @@ Go to Blueky and choose **Brand Profile** in the sidebar. When the profile is 10
 | 1. **Who you are** | Name, slogan, industry, description, intro, the person behind the site | [Brand](thuong-hieu-ban-la-ai), [Site creator](thuong-hieu-nguoi-tao-site) |
 | 2. **What you sell, to whom** | Product, target customer, pain, what makes you different, true stories | [What you sell, to whom](thuong-hieu-ban-gi-cho-ai) |
 | 3. **Design** | Logo, favicon, main color, accent color | [Logo and colors](thuong-hieu-thiet-ke) |
-| 4. **Website & contact** | Sales page, Truth vault, email, phone, address | [Website and contact](thuong-hieu-website-lien-he) |
+| 4. **Website & contact** | Sales page, Guides, email, phone, address | [Website and contact](thuong-hieu-website-lien-he) |
 
 Two sections are required: **Product** (name and status) and the **Sales page**. Everything else can stay empty and the profile still works.
 
@@ -44,7 +44,7 @@ A multilingual site can have a separate profile for each language; colors, logo 
 - [](thuong-hieu-nguoi-tao-site) {user} — The person behind the site and co-creators
 - [](thuong-hieu-ban-gi-cho-ai) {tag} — Featured products, customer, pain, what makes you different
 - [](thuong-hieu-thiet-ke) {palette} — Logo, favicon, main color, dark mode
-- [](thuong-hieu-website-lien-he) {globe} — Sales page, Truth vault, contact
+- [](thuong-hieu-website-lien-he) {globe} — Sales page, Guides, contact
 - [](thuong-hieu-dien-nhanh-ai) {sparkles} — AI reads text, links or the site to draft the profile
 - [](thuong-hieu-mau-nhap-xuat) {download} — .md and .docx templates, Copy Markdown, JSON export and import
 - [](thuong-hieu-theo-ngon-ngu) {languages} — A separate profile for each language

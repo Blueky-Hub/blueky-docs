@@ -8,7 +8,7 @@ Mã bản quyền (License Key) là chìa khoá để site nhận cập nhật c
 
 ## Nhập mã lần đầu
 
-Mở **Blueky → Cài đặt → Mã bản quyền** (trong nhóm **Addon & module**). Nếu chưa có mã, thẻ này mang dấu "!" và khung **Việc cần làm** ở **Tổng quan** cũng có nút **Nhập mã bản quyền**.
+Mở **Cài đặt → Nâng cao → Mã bản quyền** (chọn ở ô chọn đầu trang). Nếu chưa có mã, dấu "!" hiện cạnh **Cài đặt** trên thanh bên, và khung **Việc cần làm** ở màn [Tổng quan](lam-quen-blueky-man-tong-quan) cũng có nút **Nhập mã bản quyền**.
 
 ::: steps
 @step Nhận mã

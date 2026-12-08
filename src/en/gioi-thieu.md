@@ -1,7 +1,7 @@
 ---
 title: Introduction to the Blueky plugin and its addons
 nav_title: Introduction
-description: The Blueky plugin is a WordPress suite made of one main plugin and seven addons. See what it does, who it is for and what to read next.
+description: The Blueky plugin is a WordPress suite made of one main plugin and eight addons. See what it does, who it is for and what to read next.
 ---
 
 The Blueky plugin is a WordPress suite that lets you run your site from one place: brand, content, media library, design and AI connection. When you need more, such as several languages, selling or tour booking, you turn on the one addon you need instead of installing a pile of separate plugins.
@@ -10,7 +10,7 @@ The Blueky plugin is a WordPress suite that lets you run your site from one plac
 
 The suite has two layers:
 
-- **The main plugin** (installed first): the Blueky admin frame with its own sidebar, the **Dashboard**, **Brand Profile**, **Settings**, the add-on store, updates and the **License Key**. It ships with built-in modules such as **Content funnel**, **Publishing process**, **Library**, **WebP images**, **Site connector**, **WordPress clean-up**, **Blueky Labs** and modules that edit the header, footer, colors and fonts of the Blocksy theme.
+- **The main plugin** (installed first): the Blueky admin frame, laid out in three columns, with its own sidebar, the **Write new** button and content lists, **Settings** (which holds **Brand Profile**), the add-on store, updates and the **License Key**. It ships with built-in modules such as **Content funnel**, **Publishing process**, **Library**, **WebP images**, **Site connector**, **WordPress clean-up**, **Blueky Labs** and modules that edit the header, footer, colors and fonts of the Blocksy theme.
 - **Addons**: extra features you install from the Addon store when you need them. One License Key covers the main plugin and every addon, but the key has to include an addon before you can install it.
 
 | Addon | What it does | Needs |
@@ -22,6 +22,7 @@ The suite has two layers:
 | Blueky Community | Adds to your community portal: experience blocks, points and levels, member journey, member tags, paid plans | FluentCommunity |
 | Blueky Booking | Online booking for tours, restaurant tables and appointments | WooCommerce |
 | Blueky SSO | Use your site's WordPress accounts to sign in to your own apps, with roles passed along | |
+| Blueky Course | Online courses in stages and lessons: learner progress, levels that unlock stages, a finish line that offers your paid product | |
 
 ## Who it is for
 
@@ -36,7 +37,7 @@ Install and enter your License Key first, then get to know the admin screens, th
 
 ::: cards 2
 - [](cai-dat) {download} — Install the plugin, enter the License Key, turn on addons, connect AI.
-- [](lam-quen-blueky-tong-quan) {layout-dashboard} — Sidebar, Dashboard, Quick guide and Blueky Support.
+- [](lam-quen-blueky-tong-quan) {layout-dashboard} — Sidebar, Settings, Quick guide and Blueky Support.
 - [](da-ngon-ngu-tong-quan) {languages} — A multilingual site.
 - [](trang-tai-lieu-tong-quan) {book-open} — Documentation pages with search.
 - [](ban-hang-tong-quan) {banknote} — QR bank transfer payments.

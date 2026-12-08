@@ -10,7 +10,7 @@ Khung **Công cụ nội dung** của [Dọn WordPress](cong-cu-trang-web-don-wo
 
 ::: steps
 @step Bật công tắc
-Vào **Blueky → Cài đặt → Dọn WordPress**, khung **Công cụ nội dung**, chọn **Nhân bản trang, bài** rồi bấm **Lưu**.
+Vào **Cài đặt → Nâng cao → Dọn WordPress**, khung **Công cụ nội dung**, chọn **Nhân bản trang, bài** rồi bấm **Lưu**.
 
 @step Bấm Nhân bản
 Nút **Nhân bản** xuất hiện ở hàng thao tác của danh sách Trang và Bài viết, trên thanh quản trị khi bạn đang sửa hoặc xem một trang, trong khung **Đăng** của màn sửa, và trong cây Trang, Bài viết của Blueky.

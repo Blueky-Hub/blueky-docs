@@ -6,7 +6,9 @@ description: Dán văn bản, link trang giới thiệu hoặc quét chính site
 
 **Điền nhanh bằng AI** đọc nguồn bạn đưa (văn bản dán vào, link, hoặc chính site này) và điền nháp vào các ô của hồ sơ. Kết quả chỉ nằm trên form: bạn xem lại, sửa bằng lời của mình rồi bấm **Lưu Hồ sơ thương hiệu**, AI không ghi thẳng vào hồ sơ. AI chỉ lấy điều có trong nguồn; ô không có dữ liệu để trống.
 
-## Trước khi dùng: cần khoá API AI
+## Trước khi dùng: bật chế độ nâng cao và có khoá API AI
+
+AI là công cụ nâng cao: nút **Điền nhanh bằng AI** trong hộp hướng dẫn và mục **Cài đặt AI** chỉ hiện khi bạn bật **Chế độ nâng cao** (**Markdown và AI**). Cách bật ở [Soạn bằng Markdown](noi-dung-markdown).
 
 Nút này dùng AI Client của WordPress, nên cần một khoá API trong **Cài đặt AI** (Anthropic, Google hoặc OpenAI); mọi plugin trên site dùng chung khoá này. Chưa có khoá thì hộp hiện **Cần khoá API AI trước** với nút **Mở Cài đặt AI** và **Để sau**. Chưa có khoá cũng được: kết nối Claude với site qua [MCP](thuong-hieu-mcp) rồi nhờ Claude điền hồ sơ.
 
@@ -35,7 +37,7 @@ Bấm **Đọc & điền**. Khi xong, trang báo "AI đã điền … ô từ �
 |---|---|
 | Bạn là ai | Tên thương hiệu, slogan, mô tả site, giới thiệu nhanh, trang giới thiệu, và phần người tạo (tên, vai trò, giới thiệu, chứng nhận, liên kết, trang giới thiệu cá nhân) |
 | Bán gì, cho ai | Tên sản phẩm, trạng thái, người mua nhận được gì, khách hàng mục tiêu, không dành cho, nỗi đau, điểm khác biệt, câu chuyện thật, trang bán hàng |
-| Website & liên hệ | Kho sự thật, email, điện thoại, địa chỉ |
+| Website & liên hệ | Tài liệu hướng dẫn, email, điện thoại, địa chỉ |
 
 Bước Thiết kế (logo, màu) không do AI điền.
 
@@ -48,6 +50,7 @@ Bước Thiết kế (logo, màu) không do AI điền.
 | **Máy chủ AI đang quá tải** | Thử lại sau một phút |
 | **AI trả lời quá lâu** | Điền từng bước một, hoặc bỏ chọn "Quét cả site này" |
 | **Không đọc được câu trả lời của AI** | Thử lại, hoặc điền từng bước một |
+| **Đã gọi AI quá nhiều trong một giờ qua. Thử lại sau.** | Mỗi người có hạn mức 60 lượt gọi AI mỗi giờ; đợi rồi thử lại, hoặc điền cả 4 bước trong một lần |
 | **Link trả lỗi …** hoặc **Trang gần như không có chữ đọc được** | Facebook, LinkedIn và trang cần đăng nhập chặn việc đọc: copy nội dung rồi dán vào ô văn bản |
 
 ::: caution Đây chỉ là bản nháp

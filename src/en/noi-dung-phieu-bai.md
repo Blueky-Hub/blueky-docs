@@ -20,7 +20,7 @@ The **Love** stage holds one article, the one that sells. Know articles link to 
 
 ## Open the Structure screen
 
-In the Blueky sidebar, open **Content funnel** (the **Articles** row). Each funnel is a tab with its article count; inside are three boxes, Know, Trust and Love. The Love box shows a count like "n / 1" because it takes a single article. Buttons on the top bar:
+Open the funnel's Structure screen at `admin.php?page=blueky&view=posts` (the sidebar only keeps the **Posts** list for writing and editing). Each funnel is a tab with its article count; inside are three boxes, Know, Trust and Love. The Love box shows a count like "n / 1" because it takes a single article. Buttons on the top bar:
 
 - **New funnel**: type a funnel name and confirm. It needs permission to manage categories.
 - **Import from blog**: moves the default WordPress posts into the funnel. It shows only while blog posts remain and you can manage categories and edit other people’s posts.
@@ -70,4 +70,4 @@ On each row, chips show the state: **Not linked to Trust**, "→ n Trust", **No 
 
 ## Next steps
 
-Check an article against the [Customer-first SEO article standard](noi-dung-bai-seo) before publishing, follow it from idea to publication in the [Publishing process](noi-dung-xuat-ban), or open the [Table view](noi-dung-bang) to filter articles by funnel.
+Check an article against the [Customer-first SEO article standard](noi-dung-bai-seo) before publishing, follow it from idea to publication in the [Content plan](noi-dung-xuat-ban), or open the [Table view](noi-dung-bang) to filter articles by funnel.

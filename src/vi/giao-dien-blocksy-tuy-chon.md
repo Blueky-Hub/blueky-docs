@@ -13,7 +13,7 @@ Module **Tuỳ chọn Blocksy** đọc và ghi các tuỳ chọn Customizer toà
 Nhờ AI tra bằng `blocksy-list-options` ([Danh mục, CSS và extension](giao-dien-blocksy-tuy-chinh)) để biết id, kiểu và mặc định.
 
 @step Đọc giá trị hiện tại
-AI gọi `blocksy-get-options` với `keys`. Khoá chưa từng lưu trả `null` (Blocksy dùng mặc định). Không truyền `keys` thì nhận danh sách các khoá đã lưu.
+AI gọi `blocksy-get-options` với `keys`. Khoá chưa từng lưu trả `null` (Blocksy dùng mặc định). Mỗi lần đọc tối đa 100 khoá. Không truyền `keys` thì nhận danh sách các khoá đã lưu.
 
 @step Ghi giá trị mới
 AI gọi `blocksy-update-options` với `values` (khoá và giá trị) và/hoặc `remove` (danh sách khoá đặt lại về mặc định của Blocksy). Có thể kèm `note` để ghi chú vào bản sao lưu.

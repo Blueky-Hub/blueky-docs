@@ -13,7 +13,7 @@ The **Brand in admin** box of [WordPress clean-up](cong-cu-trang-web-don-wordpre
 The logo is your site logo and the main color comes from the Brand Profile. With no logo set, the logo switch has nothing to show.
 
 @step Open the Brand in admin box
-Go to **Blueky → Settings → WordPress clean-up** and find the **Brand in admin** box.
+Go to **Settings → Advanced → WordPress clean-up** and find the **Brand in admin** box.
 
 @step Switch on and type the footer text
 Choose the switches below. Under **Admin footer text**, type the line you want in the **Footer text** field, or leave it empty.

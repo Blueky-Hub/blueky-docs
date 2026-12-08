@@ -6,6 +6,8 @@ description: Open the Quick edit drawer to change title, URL, cover image, statu
 
 **Quick edit** is the drawer that slides in from the right when you click the title (or the pencil button) of a row in the tree. It gathers the settings you change most for a page or article, so you do not need the full editor just to fix a word in a title.
 
+In the **Posts**, **Pages** or **Docs** list, the same fields sit behind the gear button (tooltip **Address, SEO, featured image**) on the top bar of the right column. See [Write and edit in the detail column](noi-dung-trinh-soan).
+
 ## The tabs in the drawer
 
 - **Settings**: the fields below.
@@ -37,14 +39,14 @@ Each row has a group of action buttons. Which ones show depends on the status an
 
 - **Quick edit** (pencil) and **Edit as Markdown**.
 - **View** (published item) or **Preview** (draft item), opening in a new tab.
-- **Duplicate**: creates a draft whose name ends with "(copy)", then opens the copy's edit screen. This button exists only when the **Duplicate pages and posts** switch is on in **Settings** › **WordPress clean-up**.
+- **Duplicate**: creates a draft whose name ends with "(copy)", then opens the copy's edit screen. This button exists only when the **Duplicate pages and posts** switch is on in **Settings** › **Advanced** › **WordPress clean-up**.
 - **Copy public preview link**: for items that are not published yet (draft, pending, scheduled).
 - **Publish**: publishes a draft item right on the row.
 - **⋯ More actions**: **Nest under the item above**, **Move out one level**, **Sub-page** and **Move to trash**.
 
 ### The public preview link
 
-Anyone with the link can view the item before it is published, with no login. The link expires after the number of days set in the **Draft preview links** switch (**Settings** › **WordPress clean-up**, default 30 days) and ends as soon as the item is published. The link is not indexed by search engines and is never cached. A private item never gets a public link. You need permission to edit and to publish the item to create one.
+Anyone with the link can view the item before it is published, with no login. The link expires after the number of days set in the **Draft preview links** switch (**Settings** › **Advanced** › **WordPress clean-up**, default 30 days) and ends as soon as the item is published. The link is not indexed by search engines and is never cached. A private item never gets a public link. You need permission to edit and to publish the item to create one.
 
 ### Deleting an item
 

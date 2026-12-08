@@ -15,8 +15,8 @@ The bar shows for people who can edit posts (`edit_posts`) on every page of the 
 | **Blueky logo ▾** (labelled **Blueky menu**) | Opens a menu: **Back to admin**, **Support tickets** (when tickets are waiting, with the count), **Customize** (opens the Customizer on the page you are viewing), **Log out**. When something waits, the button shows a dot and "n waiting". |
 | **Edit this page ▾** | **Visual** (or **Edit this page**) opens the block editor; **Markdown** opens the Markdown editor right on the page. Category and tag pages show **Edit** with the kind of item. |
 | **View as** | **Admin**, **Member** (needs Blueky Community), **Visitor**. See [View as](cong-cu-trang-web-xem-nhu). |
-| **Language** | The translations of this page, when the site has Blueky Languages and two or more languages. |
 | **Computer / Phone** | **Phone** opens this page in a 390 px frame inside the tab, so you can preview on a phone and share the screen. **Computer** goes back to the normal view. |
+| **Refresh this page** | Clears the LiteSpeed cache of the page you are viewing only; shown only when the site has LiteSpeed Cache. |
 | **First visit** | Clears what the chat remembers: invite already shown, gift already tapped, open tab, so you can test as a new visitor. |
 | **Hide bar** | Collapses the bar into a round button with the logo; click it to bring the bar back. Your browser remembers the choice. |
 

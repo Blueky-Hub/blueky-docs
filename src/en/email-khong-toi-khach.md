@@ -14,7 +14,7 @@ Each source has its own switches and list of emails, so check that the email is 
 - Support tickets: [Support ticket notification emails](ho-tro-khach-hang-email-thong-bao). All six switches may be off.
 - Payments and subscriptions: [What customers see and get when they pay](ban-hang-khach-nhan-gi).
 
-If the mail comes from FunnelKit, see [Email overview](email-tong-quan).
+If the mail comes from Blueky Automations, see [Email overview](email-tong-quan).
 
 ## How the site sends mail
 

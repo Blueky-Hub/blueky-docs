@@ -17,7 +17,7 @@ Name it in lowercase with dashes, for example `tour-sapa.jpg`.
 Open the [Library](thu-vien-hinh-anh-anh) and drag images onto the screen. On WordPress's **Add New Media File** screen, drag files into the dashed box or click **Select Files**.
 
 @step Add a description
-Open the image in the Library and describe it in one short sentence in the **Alt text** field, see [Image details](thu-vien-hinh-anh-chi-tiet-anh).
+Open the image in the Library and describe it in one short sentence in the **Description for Google and blind visitors** field, see [Image details](thu-vien-hinh-anh-chi-tiet-anh).
 :::
 
 ::: tip Keep images under 200 KB
@@ -26,7 +26,7 @@ Big images slow the whole site. Reduce the size before uploading and let WebP im
 
 ## Turn on and tune WebP images
 
-Open **Settings > WebP images** (administrators only).
+Open **Settings** › **Advanced** › **WebP images** (administrators only).
 
 ::: steps
 @step Turn on conversion

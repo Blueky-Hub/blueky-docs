@@ -49,7 +49,7 @@ Under **Permalinks** choose **Post name** and save. Do this before you have traf
 
 ## The SEO settings card
 
-The **SEO settings** card sits in the **SEO** group of the Settings page (and in the **One-time setup** group of the left column). It only shows when the site has an SEO plugin on that Blueky recognizes; clicking it opens that plugin's settings inside the Blueky frame, with a **Quick guide** box of three steps:
+The **SEO settings** item sits in the **Website** group of the Settings column. It only shows when the site has an SEO plugin on that Blueky recognizes; clicking it opens that plugin's settings inside the Blueky frame, with a **Quick guide** box of three steps:
 
 ::: steps
 @step Titles & metas

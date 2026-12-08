@@ -8,7 +8,7 @@ description: Edit your display name, bio, password, admin colors and language, a
 
 ## How to use it
 
-Open the page by clicking the avatar block at the bottom of the sidebar, then choose **Your profile**. You can also reach it through the card in **Settings**, under **Account & members**.
+Open the page by clicking the account block (photo, name, role) at the bottom of the sidebar. You can also reach it through **Settings**, under **Account**.
 
 ::: steps
 @step Set your name

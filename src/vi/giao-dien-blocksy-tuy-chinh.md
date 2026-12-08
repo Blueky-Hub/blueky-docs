@@ -26,6 +26,7 @@ Kết quả có dòng `write_with` cho biết ghi bằng ability nào: toàn sit
 - `blocksy-update-custom-css` thay hẳn (`mode` là `replace`, mặc định) hoặc nối thêm (`append`) vào Additional CSS. Có thể truyền `restore_backup_id` để khôi phục một bản thay vì ghi mới.
 - Trước mỗi lần ghi hay khôi phục, CSS hiện tại được sao lưu.
 - Cần thêm quyền `edit_css` (trên multisite chỉ super admin). CSS không được chứa `</`.
+- Additional CSS tối đa 500 KB, tính cả sau khi nối thêm ở chế độ `append`; quá mức thì ability báo lỗi và không ghi. Ghi chú sao lưu (`note`) tối đa 200 ký tự.
 
 ::: tip Ưu tiên tuỳ chọn có sẵn
 Với màu, dùng biến của bảng màu như `var(--theme-palette-color-1)` hoặc tuỳ chọn Customizer, chỉ viết CSS khi tuỳ chọn không đáp ứng được.

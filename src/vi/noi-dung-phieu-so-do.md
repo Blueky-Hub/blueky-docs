@@ -8,7 +8,7 @@ description: Xem mọi phễu trên một màn hình, bài nào nối tới bài
 
 ## Mở sơ đồ
 
-Trên thanh bên Blueky, mở **Phễu nội dung** rồi chọn **Sơ đồ phễu**, hoặc dùng **Chế độ xem** › **Sơ đồ phễu** ở màn Cấu trúc của phễu. Thanh trên của sơ đồ có **Xem trang Blog** (mở ở tab mới) và **Cấu trúc** (quay lại cây). Chưa có phễu nào thì màn hình báo "Chưa có phễu. Tạo phễu ở màn Cấu trúc."
+Mở màn Cấu trúc của phễu rồi dùng **Chế độ xem** › **Sơ đồ phễu**, hoặc vào thẳng địa chỉ `admin.php?page=blueky&view=funnel-map`. Thanh trên của sơ đồ có **Xem trang Blog** (mở ở tab mới) và **Cấu trúc** (quay lại cây). Chưa có phễu nào thì màn hình báo "Chưa có phễu. Tạo phễu ở màn Cấu trúc."
 
 ## Cách dùng
 
@@ -46,4 +46,4 @@ Khi màn hình hẹp (dưới 960 px), sơ đồ xếp thành hai cột và khô
 
 ## Bước tiếp theo
 
-Mở [Quy trình xuất bản](noi-dung-xuat-ban) để đưa bài còn thiếu từ ý tưởng tới bản nháp.
+Mở [Kế hoạch nội dung](noi-dung-xuat-ban) để đưa bài còn thiếu từ ý tưởng tới bản nháp.

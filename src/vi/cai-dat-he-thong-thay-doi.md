@@ -8,7 +8,7 @@ Trang **Thay đổi** cho bạn biết mỗi phiên bản của Blueky và các 
 
 ## Cách mở
 
-Có ba đường: bấm nút **Thay đổi** ở góc trên của trang **Tổng quan**, bấm **Xem thay đổi** ở trang [Cập nhật](cai-dat-he-thong-cap-nhat), hoặc bấm số phiên bản cạnh logo Blueky ở đầu thanh bên (người không phải Superadmin được đưa tới trang này, Superadmin tới trang Cập nhật). Nút tên addon trên thanh trên của một trang addon cũng mở trang này và nhảy tới đúng addon đó.
+Có ba đường: bấm nút **Thay đổi** ở đầu màn [Tổng quan](lam-quen-blueky-man-tong-quan), bấm **Xem thay đổi** ở trang [Cập nhật](cai-dat-he-thong-cap-nhat), hoặc bấm logo Blueky ở đầu thanh bên rồi chọn **Xem thay đổi** (menu này chỉ có mục đó với người không phải Superadmin; Superadmin thấy **Kiểm tra cập nhật**). Nút tên addon trên thanh trên của một trang addon cũng mở trang này và nhảy tới đúng addon đó.
 
 ## Cách dùng
 

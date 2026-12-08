@@ -10,12 +10,12 @@ This group covers everything about images and videos on your site: a **Library**
 
 | Feature | Where | What it does |
 |---|---|---|
-| **Library** tab **Photos** | Content system > **Library** | Image grid, search, month filter, upload, multi-select |
+| **Library** tab **Photos** | **Library** (at `admin.php?page=blueky&view=media`) | Image grid, accent-free search, filters (month, type, usage, language), upload, multi-select |
 | Image details | Click an image | Edit title, alt text and caption; replace the file; delete |
-| **Clean up unused** | Button on the Photos tab toolbar | Scan for images nothing uses, then delete them or move them to the trash |
+| **Clean up unused** | Button on the Photos tab toolbar | Scan for images nothing uses, then move them to the trash, where you can restore them |
 | **Library** tab **Videos** | Same Library screen | Collect YouTube, TikTok, Facebook and Instagram Reel videos; follow channels |
-| Connect accounts | **Add video** dialog | Let the site read your own videos on TikTok, Facebook and Instagram |
-| **WebP images** | Settings > **WebP images** | JPG and PNG uploads are converted to WebP |
+| Connect accounts | **Add video link** dialog | Let the site read your own videos on TikTok, Facebook and Instagram |
+| **WebP images** | **Settings** › **Advanced** › **WebP images** | JPG and PNG uploads are converted to WebP |
 | Images in content | Runs in the background, no screen | Images inserted by URL are still optimized when shown |
 | **Media album** block | Block editor, Blueky group | One large frame with a row of thumbnails to pick from |
 

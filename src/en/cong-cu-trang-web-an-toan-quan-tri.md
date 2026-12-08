@@ -10,7 +10,7 @@ The first three boxes of [WordPress clean-up](cong-cu-trang-web-don-wordpress-to
 
 ::: steps
 @step Open WordPress clean-up
-Go to **Blueky → Settings → WordPress clean-up**.
+Go to **Settings → Advanced → WordPress clean-up**.
 
 @step Switch on what you need
 Pick from the three boxes in the tables below. Enter the revision number in the small field next to **Limit revisions**.

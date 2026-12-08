@@ -10,7 +10,7 @@ description: Dọn WordPress là trang cài đặt gom các công tắc an toàn
 
 ::: steps
 @step Mở trang
-Vào **Blueky → Cài đặt → Dọn WordPress**.
+Vào **Cài đặt → Nâng cao → Dọn WordPress**.
 
 @step Bật hoặc tắt công tắc
 Mỗi công tắc là một ô tròn có dấu chọn. Rê chuột vào dấu **?** bên cạnh để đọc mô tả đầy đủ. Công tắc có thêm ô nhập (số bản sửa, số ngày, chữ chân trang) thì chỉnh ngay cạnh nó.
